@@ -248,6 +248,7 @@ ro.vendor.fingerprint.sensor_location=540|2109|93
 ro.vendor.fingerprint.type=udfps_optical
 
 # Graphics
+debug.hwui.initialize_gl_always=1
 # Use Ganesh Vulkan through SurfaceFlinger's capability check.
 debug.renderengine.graphite=false
 debug.renderengine.vulkan=true
