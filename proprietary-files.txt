@@ -1319,7 +1319,6 @@ vendor/lib64/liburee_meta_drmkeyinstall.so
 # Wi-Fi
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/vintf/manifest/CommandService.xml
-vendor/etc/wifi/wpa_supplicant.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/etc/wifi/p2p_supplicant_overlay.conf
 vendor/etc/wifi/nvram/wfnv_desc_data_soc70.bin
@@ -1330,4 +1329,3 @@ vendor/lib64/libwifical.so
 vendor/lib64/libwifinvram.so
 vendor/lib64/libwifinvramdata.so
 vendor/lib64/libwpa_client.so
-vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
