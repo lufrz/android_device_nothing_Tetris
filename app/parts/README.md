@@ -91,31 +91,26 @@ an atomic compare-and-swap against external writers. Other limiters can narrow
 the result or resolve a conflicting range according to driver priorities. A
 powered-down GPU shows idle, rather than presenting a stale clock as active.
 
-PowerHAL requests earlier GPU upshifts through GED's loading-based DVFS margin.
-The upshift thresholds are 43% GPU load during app launch (1500 ms), 47% during
-expensive rendering, and 52% during interaction. Rendering follows the hint's
-lifetime; interaction follows the display-idle handler with a bounded timeout
-fallback. When these hints end, the idle threshold returns to 70%.
+PowerHAL requests a 1 GHz minimum during interaction, app launch and expensive
+rendering through `GpuUiMinFreq`. Launch requests last 1500 ms; rendering follows
+the hint's lifetime, and interaction follows the display-idle handler with a
+bounded timeout fallback. GED's launch/rendering margin and step requests remain
+separate from this minimum.
 
-Each interaction hint also starts a 120 ms GPU margin request with a 30% upshift
-threshold. Its separate hint keeps this timeout independent of the interaction
-fallback's 500–1500 ms timeout. New interaction hints renew the short request;
-after it expires, the strongest remaining margin applies. This targets the first
-frames after idle, but still relies on GED's next loading-policy evaluation and
-needs validation on the device.
-
-PowerHAL also requests a 700 MHz minimum during interaction, app launch and
-expensive rendering. The kernel maps 700000 kHz to the lowest supported working
+The kernel maps 1000000 kHz to the lowest supported working
 OPP at or above that value, rather than assuming an OPP index or changing the
-frequency table. The request uses the same hint lifetimes as the margin above.
-Overlapping hints share one floor; the final release writes `boost 0`, and PowerHAL
+frequency table. Overlapping hints share one floor; the final release writes
+`boost 0`, and PowerHAL
 initialization releases any stale UI request.
 
 The matching `mtk_gpufreq_wrapper.ko` implements the `boost <kHz>` command in
 `/proc/gpufreqv2/limit_table`. It combines the UI request with existing APIBOOST
 requests and restores the latest non-UI request on release. A manual DEBUG range
-suspends the UI floor. This leaves frequency ceilings and the driver's limiter
-arbitration in place; it does not fix the GPU at one clock or change its maximum.
+suspends the UI floor before applying the user's limits; returning to automatic
+control resumes any UI request still active. PowerHAL does not enter fixed-OPP
+mode during launch or write Parts' DEBUG row. This leaves frequency ceilings and
+the driver's limiter arbitration in place; it does not fix the GPU at one clock
+or change its maximum.
 The updated kernel module and powerhint configuration must ship together. Actual
 clocks and frame timing still require validation on the phone.
 
