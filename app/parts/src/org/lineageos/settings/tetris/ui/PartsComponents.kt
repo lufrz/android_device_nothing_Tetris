@@ -5,115 +5,76 @@
 
 package org.lineageos.settings.tetris.ui
 
-import androidx.compose.animation.animateColorAsState
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.RowScope
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.filled.ArrowForwardIos
 import androidx.compose.material.icons.outlined.Info
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.LargeTopAppBar
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.ReadOnlyComposable
-import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.input.nestedscroll.nestedScroll
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import org.lineageos.settings.tetris.R
+import com.android.settingslib.spa.framework.compose.LocalNavController
+import com.android.settingslib.spa.framework.compose.NavControllerWrapper
+import com.android.settingslib.spa.framework.theme.SettingsDimension
+import com.android.settingslib.spa.framework.theme.SettingsShape
+import com.android.settingslib.spa.widget.preference.Preference
+import com.android.settingslib.spa.widget.preference.PreferenceModel
+import com.android.settingslib.spa.widget.preference.SwitchPreference
+import com.android.settingslib.spa.widget.preference.SwitchPreferenceModel
+import com.android.settingslib.spa.widget.scaffold.SettingsScaffold
+import com.android.settingslib.spa.widget.ui.Category
+import com.android.settingslib.spa.widget.ui.CategoryTitle
 
 val PartsPageGutter = 16.dp
 
+// The device banner and specifications keep their existing shape.
 val PartsGroupShape: Shape
     @Composable @ReadOnlyComposable get() = RoundedCornerShape(20.dp)
 
-private val PartsItemShape = RoundedCornerShape(4.dp)
+private val LocalPartsCategory = staticCompositionLocalOf { false }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PartsScaffold(
     title: String,
-    onBack: (() -> Unit)? = null,
-    expandedHeight: Dp = TopAppBarDefaults.LargeAppBarExpandedHeight,
-    actions: @Composable RowScope.() -> Unit = {},
-    floatingActionButton: @Composable () -> Unit = {},
+    onBack: () -> Unit,
     content: @Composable (PaddingValues) -> Unit,
 ) {
-    val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior()
-
-    Scaffold(
-        modifier = Modifier.nestedScroll(scrollBehavior.nestedScrollConnection),
-        topBar = {
-            LargeTopAppBar(
-                title = {
-                    Text(
-                        text = title,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                },
-                navigationIcon = {
-                    if (onBack != null) {
-                        IconButton(onClick = onBack) {
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                                contentDescription = stringResource(R.string.navigate_up),
-                            )
-                        }
-                    }
-                },
-                actions = actions,
-                expandedHeight = expandedHeight,
-                scrollBehavior = scrollBehavior,
-                colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = MaterialTheme.colorScheme.surfaceContainer,
-                    scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer,
-                ),
-            )
-        },
-        floatingActionButton = floatingActionButton,
-        containerColor = MaterialTheme.colorScheme.surfaceContainer,
-        contentWindowInsets = WindowInsets.safeDrawing,
-        content = content,
-    )
+    val navigation = remember(onBack) {
+        object : NavControllerWrapper {
+            override fun navigate(route: String, popUpCurrent: Boolean) = Unit
+            override fun navigateBack() = onBack()
+        }
+    }
+    CompositionLocalProvider(LocalNavController provides navigation) {
+        SettingsScaffold(title = title, content = content)
+    }
 }
 
 @Composable
@@ -122,45 +83,16 @@ fun PartsPreferenceGroup(
     modifier: Modifier = Modifier,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    Column(
-        modifier = modifier.padding(
-            horizontal = PartsPageGutter,
-            vertical = if (title == null) 6.dp else 8.dp,
-        ),
-    ) {
-        if (title != null) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.padding(start = 8.dp, top = 12.dp, bottom = 8.dp),
-            )
-        }
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .clip(PartsGroupShape),
-            verticalArrangement = Arrangement.spacedBy(2.dp),
-            content = content,
-        )
+    CompositionLocalProvider(LocalPartsCategory provides true) {
+        Category(title = title, modifier = modifier.fillMaxWidth(), content = content)
     }
 }
 
 @Composable
-fun PartsCategoryTitle(
-    title: String,
-    modifier: Modifier = Modifier,
-) {
-    Text(
-        text = title,
-        style = MaterialTheme.typography.labelLarge,
-        color = MaterialTheme.colorScheme.primary,
-        modifier = modifier.padding(
-            start = PartsPageGutter + 8.dp,
-            top = 20.dp,
-            bottom = 8.dp,
-        ),
-    )
+fun PartsCategoryTitle(title: String, modifier: Modifier = Modifier) {
+    Box(modifier.padding(horizontal = PartsPageGutter)) {
+        CategoryTitle(title)
+    }
 }
 
 @Composable
@@ -176,141 +108,95 @@ fun PartsPreference(
     destructive: Boolean = false,
     trailing: (@Composable () -> Unit)? = null,
 ) {
-    val normalColor = MaterialTheme.colorScheme.surfaceBright
-    val selectedColor = MaterialTheme.colorScheme.secondaryContainer
-    val containerColor by animateColorAsState(
-        targetValue = if (selected) selectedColor else normalColor,
-        animationSpec = Motion.defaultEffectsSpec(),
-        label = "preferenceBackground",
-    )
+    val preferenceTitle = title
+    val summaryText = summary.orEmpty()
+    val isEnabled = enabled
+    val onPreferenceClick = onClick
+    val leadingIcon: (@Composable () -> Unit)? = if (icon != null || iconBitmap != null) {
+        { PartsPreferenceIcon(icon, iconBitmap, destructive) }
+    } else null
 
-    val content: @Composable () -> Unit = {
-        PartsPreferenceContent(
-            title = title,
-            summary = summary,
-            icon = icon,
-            iconBitmap = iconBitmap,
-            enabled = enabled,
-            destructive = destructive,
-            trailing = trailing ?: if (onClick != null) {
-                {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowForwardIos,
-                        contentDescription = null,
-                        modifier = Modifier.size(16.dp),
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-            } else null,
-        )
+    if (trailing == null && !selected && !destructive) {
+        Box(modifier.fillMaxWidth()) {
+            Preference(object : PreferenceModel {
+                override val title = preferenceTitle
+                override val summary = { summaryText }
+                override val icon = leadingIcon
+                override val enabled = { isEnabled }
+                override val onClick = onPreferenceClick
+            })
+        }
+        return
     }
 
+    // Keep independent trailing actions accessible, using the same layout as Settings rows.
+    val content: @Composable () -> Unit = {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = SettingsDimension.preferenceMinHeight)
+                .alpha(if (enabled) 1f else 0.38f)
+                .semantics(mergeDescendants = true) {}
+                .padding(
+                    horizontal = SettingsDimension.itemPaddingStart,
+                    vertical = SettingsDimension.itemPaddingVertical,
+                ),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(16.dp),
+        ) {
+            leadingIcon?.invoke()
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = if (destructive) MaterialTheme.colorScheme.error
+                        else MaterialTheme.colorScheme.onSurface,
+                )
+                if (summaryText.isNotBlank()) {
+                    Text(
+                        text = summaryText,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+            trailing?.invoke()
+        }
+    }
+    val shape = if (LocalPartsCategory.current) SettingsShape.CornerExtraSmall2
+        else SettingsShape.CornerLarge2
+    val color = if (selected) MaterialTheme.colorScheme.secondaryContainer
+        else MaterialTheme.colorScheme.surfaceBright
     if (onClick != null) {
         Surface(
             onClick = onClick,
             enabled = enabled,
             modifier = modifier.fillMaxWidth(),
-            shape = PartsItemShape,
-            color = containerColor,
+            shape = shape,
+            color = color,
             content = content,
         )
     } else {
-        Surface(
-            modifier = modifier.fillMaxWidth(),
-            shape = PartsItemShape,
-            color = containerColor,
-            content = content,
-        )
+        Surface(modifier = modifier.fillMaxWidth(), shape = shape, color = color, content = content)
     }
 }
 
 @Composable
-private fun PartsPreferenceContent(
-    title: String,
-    summary: String?,
+private fun PartsPreferenceIcon(
     icon: ImageVector?,
-    iconBitmap: ImageBitmap?,
-    enabled: Boolean,
-    destructive: Boolean,
-    trailing: (@Composable () -> Unit)?,
+    iconBitmap: ImageBitmap? = null,
+    destructive: Boolean = false,
 ) {
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .heightIn(min = 72.dp)
-            .alpha(if (enabled) 1f else 0.38f)
-            .semantics(mergeDescendants = true) {}
-            .padding(horizontal = 16.dp, vertical = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        if (icon != null || iconBitmap != null) {
-            Box(
-                modifier = Modifier
-                    .size(40.dp)
-                    .clip(CircleShape),
-                contentAlignment = Alignment.Center,
-            ) {
-                Surface(
-                    modifier = Modifier.size(40.dp),
-                    shape = CircleShape,
-                    color = if (destructive) {
-                        MaterialTheme.colorScheme.errorContainer
-                    } else {
-                        MaterialTheme.colorScheme.primaryContainer
-                    },
-                ) {}
-                if (iconBitmap != null) {
-                    Image(
-                        bitmap = iconBitmap,
-                        contentDescription = null,
-                        modifier = Modifier.size(40.dp),
-                    )
-                } else if (icon != null) {
-                    Icon(
-                        imageVector = icon,
-                        contentDescription = null,
-                        modifier = Modifier.size(22.dp),
-                        tint = if (destructive) {
-                            MaterialTheme.colorScheme.onErrorContainer
-                        } else {
-                            MaterialTheme.colorScheme.onPrimaryContainer
-                        },
-                    )
-                }
-            }
-            Spacer(Modifier.width(16.dp))
-        }
-
-        Column(
-            modifier = Modifier.weight(1f),
-            verticalArrangement = Arrangement.spacedBy(2.dp),
-        ) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.bodyLarge,
-                color = if (destructive) {
-                    MaterialTheme.colorScheme.error
-                } else {
-                    MaterialTheme.colorScheme.onSurface
-                },
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
-            )
-            if (!summary.isNullOrBlank()) {
-                Text(
-                    text = summary,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    maxLines = 3,
-                    overflow = TextOverflow.Ellipsis,
-                )
-            }
-        }
-
-        if (trailing != null) {
-            Spacer(Modifier.width(16.dp))
-            trailing()
-        }
+    if (iconBitmap != null) {
+        Image(bitmap = iconBitmap, contentDescription = null, modifier = Modifier.size(32.dp))
+    } else if (icon != null) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            modifier = Modifier.size(SettingsDimension.itemIconSize),
+            tint = if (destructive) MaterialTheme.colorScheme.error
+                else MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
 }
 
@@ -323,20 +209,20 @@ fun PartsSwitchPreference(
     icon: ImageVector? = null,
     enabled: Boolean = true,
 ) {
-    PartsPreference(
-        title = title,
-        summary = summary,
-        icon = icon,
-        enabled = enabled,
-        onClick = { onCheckedChange(!checked) },
-        trailing = {
-            Switch(
-                checked = checked,
-                enabled = enabled,
-                onCheckedChange = onCheckedChange,
-            )
-        },
-    )
+    val preferenceTitle = title
+    val summaryText = summary.orEmpty()
+    val isChecked = checked
+    val isEnabled = enabled
+    val onChange = onCheckedChange
+    val leadingIcon: (@Composable () -> Unit)? = icon?.let { { PartsPreferenceIcon(it) } }
+    SwitchPreference(object : SwitchPreferenceModel {
+        override val title = preferenceTitle
+        override val summary = { summaryText }
+        override val icon = leadingIcon
+        override val checked = { isChecked }
+        override val changeable = { isEnabled }
+        override val onCheckedChange = onChange
+    })
 }
 
 @Composable
@@ -353,9 +239,7 @@ fun PartsSelectionPreference(
         icon = icon,
         selected = selected,
         onClick = onClick,
-        trailing = {
-            RadioButton(selected = selected, onClick = null)
-        },
+        trailing = { RadioButton(selected = selected, onClick = null) },
     )
 }
 

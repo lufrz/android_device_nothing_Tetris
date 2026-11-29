@@ -10,7 +10,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Brightness6
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -29,7 +28,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.lineageos.settings.tetris.R
 import org.lineageos.settings.tetris.ui.PartsInfoCard
-import org.lineageos.settings.tetris.ui.PartsPreference
+import org.lineageos.settings.tetris.ui.PartsSwitchPreference
 import org.lineageos.settings.tetris.ui.PartsPreferenceGroup
 import org.lineageos.settings.tetris.ui.PartsScaffold
 
@@ -55,31 +54,27 @@ fun DisplayScreen(onBack: () -> Unit) {
         ) {
             item("display_brightness") {
                 PartsPreferenceGroup(title = stringResource(R.string.display_brightness_section)) {
-                    PartsPreference(
+                    PartsSwitchPreference(
                         title = stringResource(R.string.display_legacy_slider_title),
                         summary = stringResource(R.string.display_legacy_slider_summary),
                         icon = Icons.Filled.Brightness6,
-                        trailing = {
-                            Switch(
-                                checked = legacyCurve,
-                                enabled = !busy,
-                                onCheckedChange = { enabled ->
-                                    if (enabled == legacyCurve) return@Switch
-                                    busy = true
-                                    scope.launch {
-                                        val result = withContext(Dispatchers.IO) {
-                                            DisplayRepository.setLegacyBrightnessCurveEnabled(enabled)
-                                        }
-                                        applyFailed = result.isFailure
-                                        result.getOrNull()?.let {
-                                            legacyCurve = it
-                                            rebootFailed = false
-                                            showRebootDialog = true
-                                        }
-                                        busy = false
-                                    }
-                                },
-                            )
+                        checked = legacyCurve,
+                        enabled = !busy,
+                        onCheckedChange = { enabled ->
+                            if (busy || enabled == legacyCurve) return@PartsSwitchPreference
+                            busy = true
+                            scope.launch {
+                                val result = withContext(Dispatchers.IO) {
+                                    DisplayRepository.setLegacyBrightnessCurveEnabled(enabled)
+                                }
+                                applyFailed = result.isFailure
+                                result.getOrNull()?.let {
+                                    legacyCurve = it
+                                    rebootFailed = false
+                                    showRebootDialog = true
+                                }
+                                busy = false
+                            }
                         },
                     )
                 }

@@ -13,7 +13,7 @@ import org.lineageos.settings.tetris.consent.TermsActivity
 private const val PAGE = "org.lineageos.settings.tetris.PAGE"
 private const val PENDING_REVIEW = "pending_review"
 private val proposalKey = AdaptiveService.EXTRA_PROPOSAL_ID
-private val pages = listOf("cpu", "gpu", "memory", "battery", "temperature", "adaptive", "network")
+private val pages = listOf("cpu", "gpu", "memory", "battery", "temperature", "adaptive", "network", "display")
 private var cases = 0
 
 private fun test(name: String, body: () -> Unit) {
@@ -82,6 +82,11 @@ fun main() {
         val activity = home()
         expect(ScreenProbe.page == "home", "Home not rendered")
         expect(activity.launched.isEmpty() && activity.finishCount == 0, "Unexpected navigation")
+    }
+    test("Home toolbar returns to Settings without opening another page") {
+        val activity = home()
+        ScreenProbe.back!!()
+        expect(activity.finishCount == 1 && activity.launched.isEmpty(), "Toolbar did not finish Home")
     }
     for (page in pages) {
         test("Home launches $page in the current task") {

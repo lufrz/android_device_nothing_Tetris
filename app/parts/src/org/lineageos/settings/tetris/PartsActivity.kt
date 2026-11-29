@@ -46,7 +46,7 @@ class PartsActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             TetrisPartsTheme {
-                PartsHomeScreen { route ->
+                PartsHomeScreen(onBack = ::finish) { route ->
                     PartsPage.fromRoute(route)?.let { page ->
                         if (!pageLaunchPending) {
                             pageLaunchPending = true
