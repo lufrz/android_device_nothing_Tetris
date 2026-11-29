@@ -65,13 +65,15 @@ fun DisplayScreen(onBack: () -> Unit) {
                             busy = true
                             scope.launch {
                                 val result = withContext(Dispatchers.IO) {
-                                    DisplayRepository.setLegacyBrightnessCurveEnabled(enabled)
+                                    DisplayRepository.setLegacyBrightnessCurveEnabled(enabled).mapCatching {
+                                        it to DisplayRepository.isRebootRequired()
+                                    }
                                 }
                                 applyFailed = result.isFailure
-                                result.getOrNull()?.let {
-                                    legacyCurve = it
+                                result.getOrNull()?.let { (savedCurve, needsReboot) ->
+                                    legacyCurve = savedCurve
                                     rebootFailed = false
-                                    showRebootDialog = true
+                                    showRebootDialog = needsReboot
                                 }
                                 busy = false
                             }
