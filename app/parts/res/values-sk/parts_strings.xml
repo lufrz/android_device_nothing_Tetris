@@ -8,8 +8,8 @@
     <string name="battery_health">Stav batérie</string>
     <string name="battery_temperature">Teplota</string>
     <string name="battery_voltage">Napätie</string>
-    <string name="battery_current">Aktuálne</string>
-    <string name="battery_charge">Zostávajúci poplatok</string>
+    <string name="battery_current">Elektrický prúd</string>
+    <string name="battery_charge">Zostávajúci náboj batérie</string>
     <string name="battery_about">O týchto čítaniach</string>
     <string name="battery_about_summary">Hodnoty sú hlásené Android a závisia od podpory ovládača. Kladný prúd znamená nabíjanie; záporný prúd znamená vybíjanie. Zostávajúce nabitie nie je plná kapacita batérie. Zdravie je stav hlásený Android, nie meranie opotrebovania batérie.</string>
     <string name="battery_unavailable">"Nie je k dispozícii"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">O pamäti</string>
     <string name="memory_about_summary">K dispozícii RAM zahŕňa pamäť Android, ktorú možno získať späť. Android automaticky spravuje aplikácie uložené vo vyrovnávacej pamäti. Podrobnosti o výmene a zRAM sa zobrazujú iba vtedy, keď sú čitateľné.</string>
     <string name="memory_background_apps">Aplikácie na pozadí uložené vo vyrovnávacej pamäti</string>
-    <string name="memory_clean">Vyčistite aplikácie na pozadí</string>
+    <string name="memory_clean">Zastavte aplikácie na pozadí</string>
     <string name="memory_clean_summary">Požiadajte, aby Android zastavilo aplikácie uložené vo vyrovnávacej pamäti uvedené nižšie. Aktívne aplikácie, systémové aplikácie, trvalé aplikácie a aplikácie zdieľajúce UID sú vylúčené.</string>
     <string name="memory_app_summary">%1$s\n Klepnutím požiadate o zastavenie na pozadí</string>
     <string name="memory_apps_unavailable">Správa aplikácií na pozadí nie je k dispozícii</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">Maximálne CPU</string>
     <string name="temperature_gpu_max">Maximálne GPU</string>
     <string name="temperature_battery">Batéria</string>
-    <string name="temperature_skin_max">Kožné maximum</string>
+    <string name="temperature_skin_max">Najvyššia teplota krytu</string>
     <string name="temperature_loading">Čítanie dostupných snímačov teploty…</string>
     <string name="temperature_no_sensors">Nie sú k dispozícii žiadne údaje o teplote. Chýbajúce senzory sa nikdy nezobrazia ako nula.</string>
     <string name="temperature_framework">Android tepelných senzorov</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Stav tepelného vypnutia</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Koža</string>
+    <string name="temperature_type_skin">Kryt telefónu</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Rádiový výkonový zosilňovač</string>
     <string name="temperature_type_npu">NPU</string>

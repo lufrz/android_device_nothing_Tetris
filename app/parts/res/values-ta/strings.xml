@@ -2,9 +2,9 @@
 <resources>
     <string name="display_title">Display</string>
     <string name="display_brightness_section">Brightness</string>
-    <string name="display_legacy_curve_title">Use legacy brightness curve</string>
-    <string name="display_legacy_curve_summary">Restore the previous brightness response curve</string>
-    <string name="display_about_title">About display controls</string>
+    <string name="display_legacy_curve_title">முந்தைய பிரகாச வளைவைப் பயன்படுத்து</string>
+    <string name="display_legacy_curve_summary">முந்தைய பிரகாச மறுமொழி வளைவை மீட்டமை</string>
+    <string name="display_about_title">திரைக் கட்டுப்பாடுகள் பற்றி</string>
     <string name="parts_display_title">Display</string>
     <string name="parts_display_summary">Brightness</string>
 </resources>

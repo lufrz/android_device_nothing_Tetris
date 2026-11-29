@@ -8,8 +8,8 @@
     <string name="battery_health">Kesihatan bateri</string>
     <string name="battery_temperature">Suhu</string>
     <string name="battery_voltage">Voltan</string>
-    <string name="battery_current">semasa</string>
-    <string name="battery_charge">Baki caj</string>
+    <string name="battery_current">Arus elektrik</string>
+    <string name="battery_charge">Baki cas bateri</string>
     <string name="battery_about">Mengenai bacaan ini</string>
     <string name="battery_about_summary">Nilai dilaporkan oleh Android dan bergantung pada sokongan pemandu. Arus positif bermaksud pengecasan; arus negatif bermaksud nyahcas. Baki cas bukan kapasiti penuh bateri. Kesihatan ialah status yang dilaporkan oleh Android, bukan ukuran kehausan bateri.</string>
     <string name="battery_unavailable">"Tiada"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Tentang ingatan</string>
     <string name="memory_about_summary">Tersedia RAM termasuk memori Android boleh menuntut semula. Android mengurus apl cache secara automatik. Butiran swap dan zRAM ditunjukkan hanya apabila boleh dibaca.</string>
     <string name="memory_background_apps">Apl latar belakang dicache</string>
-    <string name="memory_clean">Apl latar belakang bersih</string>
+    <string name="memory_clean">Hentikan apl latar belakang</string>
     <string name="memory_clean_summary">Minta Android menghentikan apl cache yang disenaraikan di bawah. Apl aktif, apl sistem, apl berterusan dan apl yang berkongsi UID dikecualikan.</string>
     <string name="memory_app_summary">%1$s\nKetik untuk meminta hentian latar belakang</string>
     <string name="memory_apps_unavailable">Pengurusan apl latar belakang tidak tersedia</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimum</string>
     <string name="temperature_gpu_max">GPU maksimum</string>
     <string name="temperature_battery">Bateri</string>
-    <string name="temperature_skin_max">Kulit maksimum</string>
+    <string name="temperature_skin_max">Suhu maksimum badan telefon</string>
     <string name="temperature_loading">Membaca penderia suhu yang tersedia…</string>
     <string name="temperature_no_sensors">Tiada bacaan suhu tersedia. Penderia yang hilang tidak pernah ditunjukkan sebagai sifar.</string>
     <string name="temperature_framework">Android penderia haba</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Status penutupan haba</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">kulit</string>
+    <string name="temperature_type_skin">Badan telefon</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Penguat kuasa radio</string>
     <string name="temperature_type_npu">NPU</string>

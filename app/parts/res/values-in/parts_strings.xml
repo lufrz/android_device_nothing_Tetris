@@ -8,8 +8,8 @@
     <string name="battery_health">Kesehatan baterai</string>
     <string name="battery_temperature">Suhu</string>
     <string name="battery_voltage">Tegangan</string>
-    <string name="battery_current">Saat ini</string>
-    <string name="battery_charge">Biaya yang tersisa</string>
+    <string name="battery_current">Arus listrik</string>
+    <string name="battery_charge">Sisa muatan baterai</string>
     <string name="battery_about">Tentang bacaan ini</string>
     <string name="battery_about_summary">Nilai dilaporkan oleh Android dan bergantung pada dukungan pengemudi. Arus positif berarti mengisi daya; arus negatif berarti pemakaian. Sisa daya bukan merupakan kapasitas penuh baterai. Kesehatan adalah status yang dilaporkan oleh Android, bukan pengukuran pemakaian baterai.</string>
     <string name="battery_unavailable">"Tidak tersedia"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Tentang memori</string>
     <string name="memory_about_summary">Tersedia RAM termasuk memori Android dapat diperoleh kembali. Android mengelola aplikasi cache secara otomatis. Detail swap dan zRAM hanya ditampilkan jika dapat dibaca.</string>
     <string name="memory_background_apps">Aplikasi latar belakang yang di-cache</string>
-    <string name="memory_clean">Bersihkan aplikasi latar belakang</string>
+    <string name="memory_clean">Hentikan aplikasi latar belakang</string>
     <string name="memory_clean_summary">Minta Android menghentikan aplikasi cache yang tercantum di bawah. Aplikasi aktif, aplikasi sistem, aplikasi persisten, dan aplikasi yang berbagi UID tidak termasuk.</string>
     <string name="memory_app_summary">%1$s\nKetuk untuk meminta penghentian di latar belakang</string>
     <string name="memory_apps_unavailable">Manajemen aplikasi latar belakang tidak tersedia</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimal</string>
     <string name="temperature_gpu_max">GPU maksimal</string>
     <string name="temperature_battery">Baterai</string>
-    <string name="temperature_skin_max">Kulit maksimal</string>
+    <string name="temperature_skin_max">Suhu casing tertinggi</string>
     <string name="temperature_loading">Membaca sensor suhu yang tersedia…</string>
     <string name="temperature_no_sensors">Tidak ada pembacaan suhu yang tersedia. Sensor yang hilang tidak pernah ditampilkan sebagai nol.</string>
     <string name="temperature_framework">Android sensor termal</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Status penghentian termal</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Kulit</string>
+    <string name="temperature_type_skin">Casing ponsel</string>
     <string name="temperature_type_usb">USB pelabuhan</string>
     <string name="temperature_type_radio">Penguat daya radio</string>
     <string name="temperature_type_npu">NPU</string>

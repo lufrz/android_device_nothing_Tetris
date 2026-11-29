@@ -8,8 +8,8 @@
     <string name="battery_health">Batterihälsa</string>
     <string name="battery_temperature">Temperatur</string>
     <string name="battery_voltage">Spänning</string>
-    <string name="battery_current">Aktuell</string>
-    <string name="battery_charge">Återstående avgift</string>
+    <string name="battery_current">Strömstyrka</string>
+    <string name="battery_charge">Återstående batteriladdning</string>
     <string name="battery_about">Om dessa läsningar</string>
     <string name="battery_about_summary">Värden rapporteras av Android och beror på förarstöd. Positiv ström betyder laddning; negativ ström betyder urladdning. Återstående laddning är inte batteriets fulla kapacitet. Hälsa är statusen som rapporteras av Android, inte ett mått på batterislitage.</string>
     <string name="battery_unavailable">"Inte tillgänglig"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Om minnet</string>
     <string name="memory_about_summary">Tillgängligt RAM inkluderar minne Android kan återvinnas. Android hanterar cachade appar automatiskt. Swap och zRAM detaljer visas endast när de är läsbara.</string>
     <string name="memory_background_apps">Cachade bakgrundsappar</string>
-    <string name="memory_clean">Rengör bakgrundsappar</string>
+    <string name="memory_clean">Stoppa bakgrundsappar</string>
     <string name="memory_clean_summary">Begär att Android stoppar de cachade apparna som anges nedan. Aktiva appar, systemappar, beständiga appar och appar som delar ett UID är undantagna.</string>
     <string name="memory_app_summary">%1$s\nKnacka för att begära ett bakgrundsstopp</string>
     <string name="memory_apps_unavailable">Bakgrundsapphantering är inte tillgänglig</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU max</string>
     <string name="temperature_gpu_max">GPU max</string>
     <string name="temperature_battery">Batteri</string>
-    <string name="temperature_skin_max">Hud maximalt</string>
+    <string name="temperature_skin_max">Högsta höljestemperatur</string>
     <string name="temperature_loading">Läser de tillgängliga temperatursensorerna...</string>
     <string name="temperature_no_sensors">Inga temperaturavläsningar är tillgängliga. Saknade sensorer visas aldrig som noll.</string>
     <string name="temperature_framework">Android termiska sensorer</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termisk avstängningsstatus</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Hud</string>
+    <string name="temperature_type_skin">Telefonhölje</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Radio effektförstärkare</string>
     <string name="temperature_type_npu">NPU</string>

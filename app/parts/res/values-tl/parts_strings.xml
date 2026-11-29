@@ -8,8 +8,8 @@
     <string name="battery_health">Kalusugan ng baterya</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Boltahe</string>
-    <string name="battery_current">Kasalukuyan</string>
-    <string name="battery_charge">Natitirang bayad</string>
+    <string name="battery_current">Kuryente</string>
+    <string name="battery_charge">Natitirang karga ng baterya</string>
     <string name="battery_about">Tungkol sa mga pagbasang ito</string>
     <string name="battery_about_summary">Ang mga halaga ay iniulat ng Android at nakadepende sa suporta ng driver. Positibong kasalukuyang ay nangangahulugan ng pagsingil; Ang negatibong kasalukuyang ay nangangahulugan ng paglabas. Ang natitirang singil ay hindi buong kapasidad ng baterya. Ang kalusugan ay ang status na iniulat ng Android, hindi isang sukatan ng pagkasira ng baterya.</string>
     <string name="battery_unavailable">"Hindi available"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Tungkol sa memorya</string>
     <string name="memory_about_summary">Ang available na RAM ay may kasamang memorya na Android ay maaaring i-reclaim. Awtomatikong namamahala ang Android ng mga naka-cache na app. Ang mga detalye ng swap at zRAM ay ipinapakita lamang kapag nababasa.</string>
     <string name="memory_background_apps">Mga naka-cache na apps sa background</string>
-    <string name="memory_clean">Malinis na background apps</string>
+    <string name="memory_clean">Ihinto ang mga background app</string>
     <string name="memory_clean_summary">Hilingin na Android ihinto ang mga naka-cache na app na nakalista sa ibaba. Ang mga aktibong app, system app, paulit-ulit na app at app na nagbabahagi ng UID ay hindi kasama.</string>
     <string name="memory_app_summary">%1$s\nI-tap para humiling ng background stop</string>
     <string name="memory_apps_unavailable">Hindi available ang pamamahala sa background app</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maximum</string>
     <string name="temperature_gpu_max">GPU maximum</string>
     <string name="temperature_battery">Baterya</string>
-    <string name="temperature_skin_max">Pinakamataas na balat</string>
+    <string name="temperature_skin_max">Pinakamataas na temperatura ng kaha</string>
     <string name="temperature_loading">Binabasa ang mga available na sensor ng temperatura...</string>
     <string name="temperature_no_sensors">Walang available na pagbabasa ng temperatura. Ang mga nawawalang sensor ay hindi kailanman ipinapakita bilang zero.</string>
     <string name="temperature_framework">Android mga thermal sensor</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Status ng thermal shutdown</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Balat</string>
+    <string name="temperature_type_skin">Kaha ng telepono</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Pampalakas ng signal ng radyo</string>
     <string name="temperature_type_npu">NPU</string>

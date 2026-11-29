@@ -8,8 +8,8 @@
     <string name="battery_health">ສຸຂະພາບຫມໍ້ໄຟ</string>
     <string name="battery_temperature">ອຸນຫະພູມ</string>
     <string name="battery_voltage">ແຮງດັນ</string>
-    <string name="battery_current">ປະຈຸບັນ</string>
-    <string name="battery_charge">ຄ່າໃຊ້ຈ່າຍທີ່ຍັງເຫຼືອ</string>
+    <string name="battery_current">ກະແສໄຟຟ້າ</string>
+    <string name="battery_charge">ປະຈຸແບັດເຕີຣີທີ່ຍັງເຫຼືອ</string>
     <string name="battery_about">ກ່ຽວກັບການອ່ານເຫຼົ່ານີ້</string>
     <string name="battery_about_summary">ມູນຄ່າແມ່ນລາຍງານໂດຍ Android ແລະຂຶ້ນກັບການຊ່ວຍເຫຼືອຄົນຂັບ. ປະຈຸບັນທາງບວກຫມາຍເຖິງການສາກໄຟ; ກະແສລົບຫມາຍເຖິງການໄຫຼອອກ. ການສາກທີ່ຍັງເຫຼືອບໍ່ແມ່ນຄວາມຈຸຂອງແບັດເຕີຣີເຕັມ. ສຸຂະພາບແມ່ນສະຖານະທີ່ລາຍງານໂດຍ Android, ບໍ່ແມ່ນການວັດແທກການສວມໃສ່ຂອງແບັດເຕີຣີ.</string>
     <string name="battery_unavailable">"ບໍ່ພ້ອມໃຊ້"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">ກ່ຽວກັບຄວາມຊົງຈໍາ</string>
     <string name="memory_about_summary">ມີ RAM ລວມມີ ໜ່ວຍຄວາມຈຳ Android ສາມາດຄືນໄດ້. Android ຈັດການແອັບທີ່ແຄດໄວ້ໂດຍອັດຕະໂນມັດ. Swap ແລະ zRAM ລາຍລະອຽດແມ່ນສະແດງເມື່ອສາມາດອ່ານໄດ້ເທົ່ານັ້ນ.</string>
     <string name="memory_background_apps">ແອັບພື້ນຫຼັງທີ່ເກັບໄວ້</string>
-    <string name="memory_clean">ລ້າງແອັບພື້ນຫຼັງ</string>
+    <string name="memory_clean">ຢຸດແອັບພື້ນຫຼັງ</string>
     <string name="memory_clean_summary">ຮ້ອງຂໍໃຫ້ Android ຢຸດແອັບທີ່ເກັບໄວ້ໃນບ່ອນເກັບຂໍ້ມູນຂ້າງລຸ່ມນີ້. ແອັບທີ່ໃຊ້ງານຢູ່, ແອັບລະບົບ, ແອັບທີ່ຄົງຄ້າງ ແລະແອັບທີ່ແບ່ງປັນ UID ແມ່ນບໍ່ລວມເອົາ.</string>
     <string name="memory_app_summary">%1$s\nແຕະເພື່ອຮ້ອງຂໍການຢຸດພື້ນຫຼັງ</string>
     <string name="memory_apps_unavailable">ການຈັດການແອັບໃນພື້ນຫຼັງບໍ່ສາມາດໃຊ້ໄດ້</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU ສູງສຸດ</string>
     <string name="temperature_gpu_max">GPU ສູງສຸດ</string>
     <string name="temperature_battery">ແບັດເຕີຣີ</string>
-    <string name="temperature_skin_max">ສູງສຸດຂອງຜິວຫນັງ</string>
+    <string name="temperature_skin_max">ອຸນຫະພູມສູງສຸດຂອງຕົວເຄື່ອງ</string>
     <string name="temperature_loading">ກຳລັງອ່ານເຊັນເຊີອຸນຫະພູມທີ່ມີຢູ່...</string>
     <string name="temperature_no_sensors">ບໍ່ມີການອ່ານອຸນຫະພູມ. ເຊັນເຊີທີ່ຂາດຫາຍໄປແມ່ນບໍ່ເຄີຍສະແດງເປັນສູນ.</string>
     <string name="temperature_framework">Androidເຊັນເຊີຄວາມຮ້ອນ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">ສະຖານະການປິດຄວາມຮ້ອນ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ຜິວໜັງ</string>
+    <string name="temperature_type_skin">ຕົວເຄື່ອງໂທລະສັບ</string>
     <string name="temperature_type_usb">USBພອດ</string>
     <string name="temperature_type_radio">ເຄື່ອງຂະຫຍາຍສຽງວິທະຍຸ</string>
     <string name="temperature_type_npu">NPU</string>

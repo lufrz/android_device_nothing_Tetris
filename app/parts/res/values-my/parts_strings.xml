@@ -8,8 +8,8 @@
     <string name="battery_health">ဘက်ထရီကျန်းမာရေး</string>
     <string name="battery_temperature">အပူချိန်</string>
     <string name="battery_voltage">ဓာတ်အား</string>
-    <string name="battery_current">လက်ရှိ</string>
-    <string name="battery_charge">လက်ကျန်အခကြေးငွေ</string>
+    <string name="battery_current">လျှပ်စီးကြောင်း</string>
+    <string name="battery_charge">ကျန်ရှိသော ဘက်ထရီအား</string>
     <string name="battery_about">ဤစာဖတ်ခြင်းအကြောင်း</string>
     <string name="battery_about_summary">တန်ဖိုးများကို Android မှ အစီရင်ခံပြီး ယာဉ်မောင်းပံ့ပိုးမှုအပေါ် မူတည်ပါသည်။ Positive current သည် အားသွင်းခြင်းကို ဆိုလိုသည်။ negative current ဆိုသည်မှာ discharge ကို ဆိုလိုသည်။ လက်ကျန်အားသွင်းမှုသည် ဘက်ထရီ၏ စွမ်းဆောင်ရည်အပြည့်မဟုတ်ပါ။ ကျန်းမာရေးသည် Android မှ အစီရင်ခံသည့် အနေအထားဖြစ်ပြီး ဘက်ထရီ ဝတ်ဆင်မှု တိုင်းတာခြင်းမဟုတ်ပါ။</string>
     <string name="battery_unavailable">"မရရှိနိုင်ပါ"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">မှတ်ဉာဏ်အကြောင်း</string>
     <string name="memory_about_summary">RAM ရရှိနိုင်သော memory Android ပါဝင်ပြီး ပြန်ဖြစ်နိုင်ပါသည်။ Android ကက်ရှ်အက်ပ်များကို အလိုအလျောက် စီမံခန့်ခွဲသည်။ Swap နှင့် zRAM အသေးစိတ်များကို ဖတ်နိုင်သည့်အခါမှသာ ပြသပါသည်။</string>
     <string name="memory_background_apps">သိမ်းဆည်းထားသော နောက်ခံအက်ပ်များ</string>
-    <string name="memory_clean">နောက်ခံအက်ပ်များကို သန့်ရှင်းပါ။</string>
+    <string name="memory_clean">နောက်ခံအက်ပ်များကို ရပ်ပါ။</string>
     <string name="memory_clean_summary">Android အောက်တွင်ဖော်ပြထားသော ကက်ရှ်အက်ပ်များကို ရပ်တန့်ရန် တောင်းဆိုပါ။ အသက်ဝင်သောအက်ပ်များ၊ စနစ်အက်ပ်များ၊ မြဲမြံသောအက်ပ်များနှင့် UID တစ်ခုမျှဝေသည့်အက်ပ်များကို ဖယ်ထုတ်ထားသည်။</string>
     <string name="memory_app_summary">%1$s\n နောက်ခံရပ်တန့်ရန် တောင်းဆိုရန် တို့ပါ။</string>
     <string name="memory_apps_unavailable">နောက်ခံအက်ပ်စီမံခန့်ခွဲမှုကို မရရှိနိုင်ပါ။</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU အများဆုံး</string>
     <string name="temperature_gpu_max">GPU အများဆုံး</string>
     <string name="temperature_battery">ဘက်ထရီ</string>
-    <string name="temperature_skin_max">အရေပြားအများဆုံး</string>
+    <string name="temperature_skin_max">ကိုယ်ထည်၏ အမြင့်ဆုံးအပူချိန်</string>
     <string name="temperature_loading">ရရှိနိုင်သော အပူချိန်အာရုံခံကိရိယာများကို ဖတ်နေသည်...</string>
     <string name="temperature_no_sensors">အပူချိန် ဖတ်ရှုခြင်းများကို မရရှိနိုင်ပါ။ ပျောက်နေသော အာရုံခံကိရိယာများကို သုညအဖြစ် ဘယ်တော့မှ မပြပါ။</string>
     <string name="temperature_framework">Android အပူအာရုံခံကိရိယာများ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">အပူပိုင်းပိတ်မှုအခြေအနေ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">အရေပြား</string>
+    <string name="temperature_type_skin">ဖုန်းကိုယ်ထည်</string>
     <string name="temperature_type_usb">USB ဆိပ်ကမ်း</string>
     <string name="temperature_type_radio">ရေဒီယိုပါဝါအသံချဲ့စက်</string>
     <string name="temperature_type_npu">NPU</string>

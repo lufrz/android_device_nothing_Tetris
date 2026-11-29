@@ -6,7 +6,7 @@
     <string name="battery_charge">Carga restante</string>
     <string name="battery_charging">Cargando</string>
     <string name="battery_condition_section">Condición de la batería</string>
-    <string name="battery_current">Corriente</string>
+    <string name="battery_current">Corriente eléctrica</string>
     <string name="battery_discharging">Descargando</string>
     <string name="battery_full">Llena</string>
     <string name="battery_health">Salú de la batería</string>
@@ -85,7 +85,7 @@
     <string name="memory_apps_unavailable">La xestión d\'aplicaciones en segundu planu nun ta disponible</string>
     <string name="memory_available">RAM disponible</string>
     <string name="memory_background_apps">Aplicaciones na caché en segundu planu</string>
-    <string name="memory_clean">Llimpiar aplicaciones en segundu planu</string>
+    <string name="memory_clean">Parar aplicaciones en segundu planu</string>
     <string name="memory_clean_summary">Pide a Android que pare les aplicaciones na caché de la llista d\'abaxo. Esclúyense les aplicaciones actives, del sistema, persistentes y les que comparten un UID.</string>
     <string name="memory_confirm_many">¿Pidir a Android que pare %1$d aplicaciones na caché? Pue perdese\'l trabayu ensin guardar en segundu planu. Les aplicaciones puen volver arrancar automáticamente. Saltaránse les aplicaciones que se volvieren actives.</string>
     <string name="memory_confirm_one">¿Pidir a Android que pare %1$s en segundu planu? Pue perdese\'l trabayu ensin guardar en segundu planu. L\'aplicación pue volver arrancar automáticamente. Saltaránse les aplicaciones que se volvieren actives.</string>
@@ -151,7 +151,7 @@
     <string name="temperature_severity_none">Nun s\'informa de nenguna llende térmica</string>
     <string name="temperature_severity_severe">Llimitación térmica grave</string>
     <string name="temperature_severity_shutdown">Estáu d\'apagáu térmicu</string>
-    <string name="temperature_skin_max">Máximu de la superficie</string>
+    <string name="temperature_skin_max">Temperatura máxima de la carcasa</string>
     <string name="temperature_sources_summary">Los nomes de los sensores vienen d\'Android y del kernel. La HAL de Tetris informa del mesmu máximu del SoC como CPU, GPU, NPU, TPU y SoC; nun son midíes independientes. Les tarxetes de CPU y GPU dan preferencia a les zones identificaes del kernel cuando tán disponibles. L\'estáu térmicu d\'Android ye l\'estáu del que informa\'l sistema, non una comprobación de seguranza independiente, y pue nun reflexar los controles térmicos anulaos.</string>
     <string name="temperature_sources_title">Tocante a estes llectures</string>
     <string name="temperature_system_status">Estáu térmicu d\'Android</string>
@@ -166,7 +166,7 @@
     <string name="temperature_type_npu">NPU</string>
     <string name="temperature_type_pogo">Conector d\'accesorios</string>
     <string name="temperature_type_radio">Amplificador de potencia de radio</string>
-    <string name="temperature_type_skin">Superficie</string>
+    <string name="temperature_type_skin">Carcasa del teléfonu</string>
     <string name="temperature_type_soc">SoC</string>
     <string name="temperature_type_speaker">Altavoz</string>
     <string name="temperature_type_tpu">TPU</string>
@@ -203,9 +203,9 @@
     <string name="thermal_unknown_retry">El perfil activu ye desconocíu. Vuelve intentar desactivar les llendes térmiques o restaura\'l perfil anterior abaxo.</string>
     <string name="display_title">Display</string>
     <string name="display_brightness_section">Brightness</string>
-    <string name="display_legacy_curve_title">Use legacy brightness curve</string>
-    <string name="display_legacy_curve_summary">Restore the previous brightness response curve</string>
-    <string name="display_about_title">About display controls</string>
+    <string name="display_legacy_curve_title">Usar la curva de brillu anterior</string>
+    <string name="display_legacy_curve_summary">Restaurar la curva de respuesta del brillu anterior</string>
+    <string name="display_about_title">Tocante a los controles de pantalla</string>
     <string name="parts_display_title">Display</string>
     <string name="parts_display_summary">Brightness</string>
 </resources>

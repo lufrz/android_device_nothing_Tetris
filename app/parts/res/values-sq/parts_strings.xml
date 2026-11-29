@@ -8,8 +8,8 @@
     <string name="battery_health">Shëndeti i baterisë</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Tensioni</string>
-    <string name="battery_current">Aktuale</string>
-    <string name="battery_charge">Ngarkesa e mbetur</string>
+    <string name="battery_current">Rryma elektrike</string>
+    <string name="battery_charge">Ngarkesa e mbetur e baterisë</string>
     <string name="battery_about">Rreth këtyre leximeve</string>
     <string name="battery_about_summary">Vlerat raportohen nga Android dhe varen nga mbështetja e drejtuesit. Rryma pozitive nënkupton karikim; rrymë negative do të thotë shkarkim. Ngarkimi i mbetur nuk është kapaciteti i plotë i baterisë. Shëndeti është statusi i raportuar nga Android, jo një matje e konsumit të baterisë.</string>
     <string name="battery_unavailable">"Nuk ofrohet"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Rreth kujtesës</string>
     <string name="memory_about_summary">Në dispozicion RAM përfshin memorie Android mund të rikuperohet. Android menaxhon automatikisht aplikacionet e memorizuara. Detajet e këmbimit dhe zRAM shfaqen vetëm kur janë të lexueshme.</string>
     <string name="memory_background_apps">Aplikacionet e sfondit të memorizuara</string>
-    <string name="memory_clean">Pastroni aplikacionet e sfondit</string>
+    <string name="memory_clean">Ndalo aplikacionet e sfondit</string>
     <string name="memory_clean_summary">Kërko që Android të ndalojë aplikacionet e ruajtura në memorie të listuara më poshtë. Aplikacionet aktive, aplikacionet e sistemit, aplikacionet e vazhdueshme dhe aplikacionet që ndajnë një UID janë të përjashtuara.</string>
     <string name="memory_app_summary">%1$s\nTrokit për të kërkuar ndalimin e sfondit</string>
     <string name="memory_apps_unavailable">Menaxhimi i aplikacionit në sfond nuk ofrohet</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimale</string>
     <string name="temperature_gpu_max">GPU maksimale</string>
     <string name="temperature_battery">Bateri</string>
-    <string name="temperature_skin_max">Maksimumi i lëkurës</string>
+    <string name="temperature_skin_max">Temperatura maksimale e trupit</string>
     <string name="temperature_loading">Po lexon sensorët e disponueshëm të temperaturës…</string>
     <string name="temperature_no_sensors">Nuk ka lexime të temperaturës. Sensorët që mungojnë nuk tregohen kurrë si zero.</string>
     <string name="temperature_framework">Android sensorë termik</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Statusi i mbylljes termike</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Lëkura</string>
+    <string name="temperature_type_skin">Trupi i telefonit</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Përforcues i fuqisë së radios</string>
     <string name="temperature_type_npu">NPU</string>

@@ -21,7 +21,9 @@ authored Asturian and Norwegian Nynorsk translations. Selected technical wording
 review and corrections. These translations have not received complete
 native-speaker review. `tests/check-localizations.py` checks product coverage,
 string completeness, formatting placeholders, units, brands and XML structure;
-it cannot establish linguistic accuracy. Its companion
+it cannot establish linguistic accuracy. Use `--allow-fallback` to audit existing
+translations while explicitly reporting missing strings that Android displays in English.
+Its companion
 `tests/localization-expectations.json` records the product-to-resource mapping.
 
 Page navigation uses a separate internal **PartsSubActivity**, matching Settings'

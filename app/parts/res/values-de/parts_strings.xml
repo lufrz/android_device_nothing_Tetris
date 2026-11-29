@@ -8,8 +8,8 @@
     <string name="battery_health">Batteriezustand</string>
     <string name="battery_temperature">Temperatur</string>
     <string name="battery_voltage">Spannung</string>
-    <string name="battery_current">Aktuell</string>
-    <string name="battery_charge">Restladung</string>
+    <string name="battery_current">Stromstärke</string>
+    <string name="battery_charge">Verbleibende Akkuladung</string>
     <string name="battery_about">Über diese Lesungen</string>
     <string name="battery_about_summary">Werte werden von Android gemeldet und hängen von der Treiberunterstützung ab. Positiver Strom bedeutet Laden; Negativer Strom bedeutet Entladen. Die verbleibende Ladung entspricht nicht der vollen Kapazität des Akkus. Der Zustand ist der von Android gemeldete Status, kein Maß für den Batterieverschleiß.</string>
     <string name="battery_unavailable">"Nicht verfügbar"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Über Erinnerung</string>
     <string name="memory_about_summary">Verfügbar RAM umfasst Speicher Android kann zurückgefordert werden. Android verwaltet zwischengespeicherte Apps automatisch. Swap- und zRAM-Details werden nur angezeigt, wenn sie lesbar sind.</string>
     <string name="memory_background_apps">Zwischengespeicherte Hintergrund-Apps</string>
-    <string name="memory_clean">Bereinigen Sie Hintergrund-Apps</string>
+    <string name="memory_clean">Stoppen Sie Hintergrund-Apps</string>
     <string name="memory_clean_summary">Fordern Sie Android auf, die unten aufgeführten zwischengespeicherten Apps zu stoppen. Ausgenommen sind aktive Apps, System-Apps, persistente Apps und Apps mit gemeinsamer UID.</string>
     <string name="memory_app_summary">%1$s\nTippen Sie hier, um einen Hintergrundstopp anzufordern</string>
     <string name="memory_apps_unavailable">Die App-Verwaltung im Hintergrund ist nicht verfügbar</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maximal</string>
     <string name="temperature_gpu_max">GPU maximal</string>
     <string name="temperature_battery">Batterie</string>
-    <string name="temperature_skin_max">Hautmaximum</string>
+    <string name="temperature_skin_max">Höchste Gehäusetemperatur</string>
     <string name="temperature_loading">Auslesen der verfügbaren Temperatursensoren…</string>
     <string name="temperature_no_sensors">Es liegen keine Temperaturwerte vor. Fehlende Sensoren werden nie als Null angezeigt.</string>
     <string name="temperature_framework">Android Wärmesensoren</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Status der thermischen Abschaltung</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Haut</string>
+    <string name="temperature_type_skin">Telefongehäuse</string>
     <string name="temperature_type_usb">USB Port</string>
     <string name="temperature_type_radio">Funk-Leistungsverstärker</string>
     <string name="temperature_type_npu">NPU</string>

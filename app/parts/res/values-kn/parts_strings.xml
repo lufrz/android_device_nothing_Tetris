@@ -8,8 +8,8 @@
     <string name="battery_health">ಬ್ಯಾಟರಿ ಆರೋಗ್ಯ</string>
     <string name="battery_temperature">ತಾಪಮಾನ</string>
     <string name="battery_voltage">ವೋಲ್ಟೇಜ್</string>
-    <string name="battery_current">ಪ್ರಸ್ತುತ</string>
-    <string name="battery_charge">ಉಳಿದ ಶುಲ್ಕ</string>
+    <string name="battery_current">ವಿದ್ಯುತ್ ಪ್ರವಾಹ</string>
+    <string name="battery_charge">ಬ್ಯಾಟರಿಯ ಉಳಿದ ಚಾರ್ಜ್</string>
     <string name="battery_about">ಈ ವಾಚನಗೋಷ್ಠಿಗಳ ಬಗ್ಗೆ</string>
     <string name="battery_about_summary">ಮೌಲ್ಯಗಳನ್ನು Android ಮೂಲಕ ವರದಿ ಮಾಡಲಾಗಿದೆ ಮತ್ತು ಚಾಲಕ ಬೆಂಬಲವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ. ಪಾಸಿಟಿವ್ ಕರೆಂಟ್ ಎಂದರೆ ಚಾರ್ಜ್ ಮಾಡುವುದು; ಋಣಾತ್ಮಕ ಪ್ರವಾಹ ಎಂದರೆ ವಿಸರ್ಜನೆ. ಉಳಿದ ಚಾರ್ಜ್ ಬ್ಯಾಟರಿಯ ಪೂರ್ಣ ಸಾಮರ್ಥ್ಯವಲ್ಲ. ಆರೋಗ್ಯವು Android ಮೂಲಕ ವರದಿ ಮಾಡಲಾದ ಸ್ಥಿತಿಯಾಗಿದೆ, ಬ್ಯಾಟರಿ ಸವೆತದ ಮಾಪನವಲ್ಲ.</string>
     <string name="battery_unavailable">"ಲಭ್ಯವಿಲ್ಲ"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">ನೆನಪಿನ ಬಗ್ಗೆ</string>
     <string name="memory_about_summary">ಲಭ್ಯವಿರುವ RAM ಮೆಮೊರಿಯನ್ನು ಒಳಗೊಂಡಿದೆ Android ಹಿಂಪಡೆಯಬಹುದು. Android ಕ್ಯಾಶ್ ಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿರ್ವಹಿಸುತ್ತದೆ. ಸ್ವಾಪ್ ಮತ್ತು zRAM ವಿವರಗಳನ್ನು ಓದಬಹುದಾದಾಗ ಮಾತ್ರ ತೋರಿಸಲಾಗುತ್ತದೆ.</string>
     <string name="memory_background_apps">ಕ್ಯಾಶ್ ಮಾಡಿದ ಹಿನ್ನೆಲೆ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು</string>
-    <string name="memory_clean">ಹಿನ್ನೆಲೆ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ</string>
+    <string name="memory_clean">ಹಿನ್ನೆಲೆ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಿ</string>
     <string name="memory_clean_summary">ಕೆಳಗೆ ಪಟ್ಟಿ ಮಾಡಲಾದ ಕ್ಯಾಶ್ ಮಾಡಿದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಲು Android ವಿನಂತಿಸಿ. ಸಕ್ರಿಯ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು, ಸಿಸ್ಟಮ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು, ನಿರಂತರ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಮತ್ತು UID ಅನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಹೊರತುಪಡಿಸಲಾಗಿದೆ.</string>
     <string name="memory_app_summary">ಹಿನ್ನೆಲೆ ನಿಲುಗಡೆಗೆ ವಿನಂತಿಸಲು %1$s\n ಟ್ಯಾಪ್ ಮಾಡಿ</string>
     <string name="memory_apps_unavailable">ಹಿನ್ನೆಲೆ ಅಪ್ಲಿಕೇಶನ್ ನಿರ್ವಹಣೆ ಲಭ್ಯವಿಲ್ಲ</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU ಗರಿಷ್ಠ</string>
     <string name="temperature_gpu_max">GPU ಗರಿಷ್ಠ</string>
     <string name="temperature_battery">ಬ್ಯಾಟರಿ</string>
-    <string name="temperature_skin_max">ಸ್ಕಿನ್ ಗರಿಷ್ಠ</string>
+    <string name="temperature_skin_max">ಹೊರಕವಚದ ಗರಿಷ್ಠ ತಾಪಮಾನ</string>
     <string name="temperature_loading">ಲಭ್ಯವಿರುವ ತಾಪಮಾನ ಸಂವೇದಕಗಳನ್ನು ಓದಲಾಗುತ್ತಿದೆ...</string>
     <string name="temperature_no_sensors">ಯಾವುದೇ ತಾಪಮಾನ ವಾಚನಗೋಷ್ಠಿಗಳು ಲಭ್ಯವಿಲ್ಲ. ಕಾಣೆಯಾದ ಸಂವೇದಕಗಳನ್ನು ಎಂದಿಗೂ ಶೂನ್ಯವಾಗಿ ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.</string>
     <string name="temperature_framework">Android ಉಷ್ಣ ಸಂವೇದಕಗಳು</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">ಉಷ್ಣ ಸ್ಥಗಿತ ಸ್ಥಿತಿ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ಚರ್ಮ</string>
+    <string name="temperature_type_skin">ಫೋನ್ ಹೊರಕವಚ</string>
     <string name="temperature_type_usb">USB ಪೋರ್ಟ್</string>
     <string name="temperature_type_radio">ರೇಡಿಯೋ ಪವರ್ ಆಂಪ್ಲಿಫಯರ್</string>
     <string name="temperature_type_npu">NPU</string>

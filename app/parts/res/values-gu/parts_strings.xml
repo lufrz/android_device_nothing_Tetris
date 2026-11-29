@@ -8,8 +8,8 @@
     <string name="battery_health">બેટરી આરોગ્ય</string>
     <string name="battery_temperature">તાપમાન</string>
     <string name="battery_voltage">વોલ્ટેજ</string>
-    <string name="battery_current">વર્તમાન</string>
-    <string name="battery_charge">બાકી ચાર્જ</string>
+    <string name="battery_current">વિદ્યુત પ્રવાહ</string>
+    <string name="battery_charge">બેટરીનો બાકી ચાર્જ</string>
     <string name="battery_about">આ વાંચન વિશે</string>
     <string name="battery_about_summary">મૂલ્યોની જાણ Android દ્વારા કરવામાં આવે છે અને ડ્રાઇવર સપોર્ટ પર આધાર રાખે છે. હકારાત્મક વર્તમાન એટલે ચાર્જિંગ; નકારાત્મક પ્રવાહ એટલે ડિસ્ચાર્જિંગ. બાકીનો ચાર્જ એ બેટરીની સંપૂર્ણ ક્ષમતા નથી. આરોગ્ય એ Android દ્વારા નોંધાયેલ સ્થિતિ છે, બેટરીના વસ્ત્રોનું માપન નથી.</string>
     <string name="battery_unavailable">"અનુપલબ્ધ"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">મેમરી વિશે</string>
     <string name="memory_about_summary">ઉપલબ્ધ RAM મેમરી સમાવે છે Android ફરી દાવો કરી શકે છે. Android કૅશ્ડ ઍપ ઑટોમૅટિક રીતે મેનેજ કરે છે. સ્વેપ અને zRAM વિગતો જ્યારે વાંચી શકાય ત્યારે જ બતાવવામાં આવે છે.</string>
     <string name="memory_background_apps">કેશ્ડ પૃષ્ઠભૂમિ એપ્લિકેશન્સ</string>
-    <string name="memory_clean">પૃષ્ઠભૂમિ એપ્લિકેશનો સાફ કરો</string>
+    <string name="memory_clean">પૃષ્ઠભૂમિ એપ્લિકેશન્સ રોકો</string>
     <string name="memory_clean_summary">વિનંતી કરો કે Android નીચે સૂચિબદ્ધ કેશ્ડ એપ્સ બંધ કરો. સક્રિય એપ્લિકેશન્સ, સિસ્ટમ એપ્લિકેશન્સ, સતત એપ્લિકેશન્સ અને UID શેર કરતી એપ્લિકેશનોને બાકાત રાખવામાં આવી છે.</string>
     <string name="memory_app_summary">%1$s\n પૃષ્ઠભૂમિ સ્ટોપની વિનંતી કરવા માટે ટૅપ કરો</string>
     <string name="memory_apps_unavailable">પૃષ્ઠભૂમિ એપ્લિકેશન સંચાલન અનુપલબ્ધ છે</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU મહત્તમ</string>
     <string name="temperature_gpu_max">GPU મહત્તમ</string>
     <string name="temperature_battery">બેટરી</string>
-    <string name="temperature_skin_max">ત્વચા મહત્તમ</string>
+    <string name="temperature_skin_max">આવરણનું મહત્તમ તાપમાન</string>
     <string name="temperature_loading">ઉપલબ્ધ તાપમાન સેન્સર વાંચી રહ્યાં છીએ...</string>
     <string name="temperature_no_sensors">કોઈ તાપમાન રીડિંગ ઉપલબ્ધ નથી. ગુમ થયેલ સેન્સર ક્યારેય શૂન્ય તરીકે દર્શાવાતા નથી.</string>
     <string name="temperature_framework">Android થર્મલ સેન્સર્સ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">થર્મલ શટડાઉન સ્થિતિ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ત્વચા</string>
+    <string name="temperature_type_skin">ફોનનું આવરણ</string>
     <string name="temperature_type_usb">USB પોર્ટ</string>
     <string name="temperature_type_radio">રેડિયો પાવર એમ્પ્લીફાયર</string>
     <string name="temperature_type_npu">NPU</string>

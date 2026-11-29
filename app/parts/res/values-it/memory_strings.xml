@@ -14,7 +14,7 @@
     <string name="memory_about">Informazioni sulla memoria</string>
     <string name="memory_about_summary">La RAM disponibile include la memoria che Android può recuperare. Android gestisce automaticamente le app in cache. I dettagli di swap e zRAM sono mostrati solo se leggibili.</string>
     <string name="memory_background_apps">App in cache in background</string>
-    <string name="memory_clean">Libera le app in background</string>
+    <string name="memory_clean">Arresta le app in background</string>
     <string name="memory_clean_summary">Richiedi ad Android di arrestare le app in cache elencate sotto. Sono escluse le app attive, di sistema, persistenti e quelle che condividono un UID.</string>
     <string name="memory_app_summary">%1$s\nTocca per richiedere l\'arresto in background</string>
     <string name="memory_apps_unavailable">Gestione delle app in background non disponibile</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">Salut de la bateria</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Tensió</string>
-    <string name="battery_current">Actual</string>
-    <string name="battery_charge">Càrrec restant</string>
+    <string name="battery_current">Corrent elèctric</string>
+    <string name="battery_charge">Càrrega restant</string>
     <string name="battery_about">Sobre aquestes lectures</string>
     <string name="battery_about_summary">Els valors es reporten per Android i depenen del suport del controlador. El corrent positiu significa la càrrega; corrent negatiu significa descàrrega. La càrrega restant no és la capacitat total de la bateria. La salut és l\'estat que informa Android, no una mesura del desgast de la bateria.</string>
     <string name="battery_unavailable">"No disponible"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Sobre la memòria</string>
     <string name="memory_about_summary">Disponible RAM inclou memòria Android es pot recuperar. Android gestiona les aplicacions a la memòria cau automàticament. Els detalls d\'intercanvi i zRAM només es mostren quan es poden llegir.</string>
     <string name="memory_background_apps">Aplicacions de fons a la memòria cau</string>
-    <string name="memory_clean">Neteja les aplicacions de fons</string>
+    <string name="memory_clean">Atura les aplicacions en segon pla</string>
     <string name="memory_clean_summary">Sol·liciteu que Android aturi les aplicacions emmagatzemades a la memòria cau que es mostren a continuació. S\'exclouen les aplicacions actives, les aplicacions del sistema, les aplicacions persistents i les que comparteixen un UID.</string>
     <string name="memory_app_summary">%1$s\nToqueu per sol·licitar una parada en segon pla</string>
     <string name="memory_apps_unavailable">La gestió d\'aplicacions en segon pla no està disponible</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU màxim</string>
     <string name="temperature_gpu_max">GPU màxim</string>
     <string name="temperature_battery">Bateria</string>
-    <string name="temperature_skin_max">Pell màxim</string>
+    <string name="temperature_skin_max">Temperatura màxima de la carcassa</string>
     <string name="temperature_loading">Llegint els sensors de temperatura disponibles...</string>
     <string name="temperature_no_sensors">No hi ha lectures de temperatura disponibles. Els sensors que falten mai es mostren com a zero.</string>
     <string name="temperature_framework">Android sensors tèrmics</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Estat d\'aturada tèrmica</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Pell</string>
+    <string name="temperature_type_skin">Carcassa del telèfon</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Amplificador de potència de ràdio</string>
     <string name="temperature_type_npu">NPU</string>

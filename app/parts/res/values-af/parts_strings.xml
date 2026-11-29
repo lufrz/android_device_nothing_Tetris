@@ -8,8 +8,8 @@
     <string name="battery_health">Battery gesondheid</string>
     <string name="battery_temperature">Temperatuur</string>
     <string name="battery_voltage">Spanning</string>
-    <string name="battery_current">Huidige</string>
-    <string name="battery_charge">Oorblywende lading</string>
+    <string name="battery_current">Elektriese stroom</string>
+    <string name="battery_charge">Oorblywende batterylading</string>
     <string name="battery_about">Oor hierdie lesings</string>
     <string name="battery_about_summary">Waardes word deur Android gerapporteer en hang af van bestuurderondersteuning. Positiewe stroom beteken laai; negatiewe stroom beteken ontlading. Oorblywende lading is nie die battery se volle kapasiteit nie. Gesondheid is die status wat deur Android gerapporteer word, nie \'n meting van batteryslytasie nie.</string>
     <string name="battery_unavailable">"Onbeskikbaar"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Oor geheue</string>
     <string name="memory_about_summary">Beskikbaar RAM sluit geheue in Android kan terugeis. Android bestuur gekaste programme outomaties. Ruil- en zRAM-besonderhede word slegs gewys wanneer dit leesbaar is.</string>
     <string name="memory_background_apps">Agtergrondtoepassings in die kas</string>
-    <string name="memory_clean">Maak agtergrondtoepassings skoon</string>
+    <string name="memory_clean">Stop agtergrondprogramme</string>
     <string name="memory_clean_summary">Versoek dat Android die kasprogramme wat hieronder gelys word stop. Aktiewe toepassings, stelseltoepassings, aanhoudende toepassings en toepassings wat \'n UID deel, word uitgesluit.</string>
     <string name="memory_app_summary">%1$s\nTik om \'n agtergrondstop te versoek</string>
     <string name="memory_apps_unavailable">Agtergrondprogrambestuur is nie beskikbaar nie</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimum</string>
     <string name="temperature_gpu_max">GPU maksimum</string>
     <string name="temperature_battery">Battery</string>
-    <string name="temperature_skin_max">Vel maksimum</string>
+    <string name="temperature_skin_max">Hoogste omhulseltemperatuur</string>
     <string name="temperature_loading">Lees tans die beskikbare temperatuursensors …</string>
     <string name="temperature_no_sensors">Geen temperatuurlesings is beskikbaar nie. Ontbrekende sensors word nooit as nul gewys nie.</string>
     <string name="temperature_framework">Android termiese sensors</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termiese afskakelstatus</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Vel</string>
+    <string name="temperature_type_skin">Foonomhulsel</string>
     <string name="temperature_type_usb">USB poort</string>
     <string name="temperature_type_radio">Radio krag versterker</string>
     <string name="temperature_type_npu">NPU</string>

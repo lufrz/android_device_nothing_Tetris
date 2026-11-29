@@ -8,8 +8,8 @@
     <string name="battery_health">ബാറ്ററി ആരോഗ്യം</string>
     <string name="battery_temperature">താപനില</string>
     <string name="battery_voltage">വോൾട്ടേജ്</string>
-    <string name="battery_current">നിലവിലുള്ളത്</string>
-    <string name="battery_charge">ശേഷിക്കുന്ന ചാർജ്</string>
+    <string name="battery_current">വൈദ്യുത പ്രവാഹം</string>
+    <string name="battery_charge">ബാറ്ററിയിൽ ശേഷിക്കുന്ന ചാർജ്</string>
     <string name="battery_about">ഈ വായനകളെ കുറിച്ച്</string>
     <string name="battery_about_summary">മൂല്യങ്ങൾ Android റിപ്പോർട്ട് ചെയ്യുന്നു, അത് ഡ്രൈവർ പിന്തുണയെ ആശ്രയിച്ചിരിക്കുന്നു. പോസിറ്റീവ് കറൻ്റ് എന്നാൽ ചാർജ്ജിംഗ് എന്നാണ്; നെഗറ്റീവ് കറൻ്റ് എന്നാൽ ഡിസ്ചാർജ് എന്നാണ്. ശേഷിക്കുന്ന ചാർജ് ബാറ്ററിയുടെ പൂർണ്ണ ശേഷിയല്ല. ആരോഗ്യം എന്നത് Android റിപ്പോർട്ട് ചെയ്ത നിലയാണ്, ബാറ്ററിയുടെ ശോഷണത്തിൻ്റെ അളവുകോലല്ല.</string>
     <string name="battery_unavailable">"ലഭ്യമല്ല"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">ഓർമ്മയെക്കുറിച്ച്</string>
     <string name="memory_about_summary">ലഭ്യമായ RAM മെമ്മറി ഉൾപ്പെടുന്നു Android വീണ്ടെടുക്കാൻ കഴിയും. Android കാഷെ ചെയ്‌ത ആപ്പുകൾ സ്വയമേവ മാനേജ് ചെയ്യുന്നു. സ്വാപ്പും zRAM വിശദാംശങ്ങളും വായിക്കാനാകുന്ന സമയത്ത് മാത്രമേ കാണിക്കൂ.</string>
     <string name="memory_background_apps">കാഷെ ചെയ്ത പശ്ചാത്തല ആപ്പുകൾ</string>
-    <string name="memory_clean">പശ്ചാത്തല ആപ്പുകൾ വൃത്തിയാക്കുക</string>
+    <string name="memory_clean">പശ്ചാത്തല ആപ്പുകൾ നിർത്തുക</string>
     <string name="memory_clean_summary">ചുവടെ ലിസ്റ്റുചെയ്‌തിരിക്കുന്ന കാഷെ ചെയ്‌ത അപ്ലിക്കേഷനുകൾ Android നിർത്താൻ അഭ്യർത്ഥിക്കുക. സജീവ ആപ്പുകൾ, സിസ്റ്റം ആപ്പുകൾ, പെർസിസ്റ്റൻ്റ് ആപ്പുകൾ, യുഐഡി പങ്കിടുന്ന ആപ്പുകൾ എന്നിവ ഒഴിവാക്കിയിരിക്കുന്നു.</string>
     <string name="memory_app_summary">പശ്ചാത്തല സ്റ്റോപ്പ് അഭ്യർത്ഥിക്കാൻ %1$s\n ടാപ്പ് ചെയ്യുക</string>
     <string name="memory_apps_unavailable">പശ്ചാത്തല ആപ്പ് മാനേജ്മെൻ്റ് ലഭ്യമല്ല</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">പരമാവധി CPU</string>
     <string name="temperature_gpu_max">പരമാവധി GPU</string>
     <string name="temperature_battery">ബാറ്ററി</string>
-    <string name="temperature_skin_max">തൊലി പരമാവധി</string>
+    <string name="temperature_skin_max">പുറംചട്ടയുടെ പരമാവധി താപനില</string>
     <string name="temperature_loading">ലഭ്യമായ താപനില സെൻസറുകൾ വായിക്കുന്നു...</string>
     <string name="temperature_no_sensors">താപനില റീഡിംഗുകളൊന്നും ലഭ്യമല്ല. നഷ്‌ടമായ സെൻസറുകൾ ഒരിക്കലും പൂജ്യമായി കാണിക്കില്ല.</string>
     <string name="temperature_framework">Android തെർമൽ സെൻസറുകൾ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">തെർമൽ ഷട്ട്ഡൗൺ നില</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">തൊലി</string>
+    <string name="temperature_type_skin">ഫോണിന്റെ പുറംചട്ട</string>
     <string name="temperature_type_usb">USB പോർട്ട്</string>
     <string name="temperature_type_radio">റേഡിയോ പവർ ആംപ്ലിഫയർ</string>
     <string name="temperature_type_npu">NPU</string>

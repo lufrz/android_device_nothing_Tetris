@@ -8,8 +8,8 @@
     <string name="battery_health">バッテリーの状態</string>
     <string name="battery_temperature">温度</string>
     <string name="battery_voltage">電圧</string>
-    <string name="battery_current">現在</string>
-    <string name="battery_charge">充電残量</string>
+    <string name="battery_current">電流</string>
+    <string name="battery_charge">バッテリー残存電荷</string>
     <string name="battery_about">これらの測定値について</string>
     <string name="battery_about_summary">値は Android によって報告され、ドライバーのサポートに応じて異なります。正の電流は充電を意味します。マイナス電流は放電を意味します。充電残量はバッテリーの全容量ではありません。健全性は、Android によって報告されるステータスであり、バッテリーの消耗度の測定値ではありません。</string>
     <string name="battery_unavailable">"ご利用いただけません"</string>
@@ -36,7 +36,7 @@
     <string name="cpu_operation_title">最後の操作</string>
     <string name="cpu_efficiency_cluster">効率コア · Cortex-A55 (0 ～ 3)</string>
     <string name="cpu_performance_cluster">パフォーマンス コア · Cortex-A78 (4 ～ 7)</string>
-    <string name="cpu_current_frequency">電流周波数</string>
+    <string name="cpu_current_frequency">現在の周波数</string>
     <string name="cpu_minimum_frequency">最小周波数</string>
     <string name="cpu_maximum_frequency">最大周波数</string>
     <string name="cpu_loading">CPU 状態を読み取り中…</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">記憶について</string>
     <string name="memory_about_summary">利用可能な RAM には、再利用できるメモリ Android が含まれます。 Android はキャッシュされたアプリを自動的に管理します。スワップと zRAM の詳細は、読み取り可能な場合にのみ表示されます。</string>
     <string name="memory_background_apps">キャッシュされたバックグラウンド アプリ</string>
-    <string name="memory_clean">バックグラウンドアプリをクリーンアップ</string>
+    <string name="memory_clean">バックグラウンドアプリを停止する</string>
     <string name="memory_clean_summary">以下にリストされているキャッシュされたアプリを Android 停止するようにリクエストします。アクティブなアプリ、システム アプリ、永続的なアプリ、および UID を共有するアプリは除外されます。</string>
     <string name="memory_app_summary">%1$s\nタップしてバックグラウンド停止をリクエストします</string>
     <string name="memory_apps_unavailable">バックグラウンドでのアプリ管理は利用できません</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">最大CPU</string>
     <string name="temperature_gpu_max">最大GPU</string>
     <string name="temperature_battery">バッテリー</string>
-    <string name="temperature_skin_max">スキンマキシマム</string>
+    <string name="temperature_skin_max">筐体の最高温度</string>
     <string name="temperature_loading">利用可能な温度センサーを読み取り中…</string>
     <string name="temperature_no_sensors">温度測定値はありません。欠落しているセンサーがゼロとして表示されることはありません。</string>
     <string name="temperature_framework">Android 熱センサー</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">サーマルシャットダウンステータス</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">皮膚</string>
+    <string name="temperature_type_skin">端末の筐体</string>
     <string name="temperature_type_usb">USBポート</string>
     <string name="temperature_type_radio">ラジオパワーアンプ</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,7 +8,7 @@
     <string name="battery_health">Saúde da bateria</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Tensão</string>
-    <string name="battery_current">Atual</string>
+    <string name="battery_current">Corrente elétrica</string>
     <string name="battery_charge">Carga restante</string>
     <string name="battery_about">Sobre estas leituras</string>
     <string name="battery_about_summary">Os valores são reportados por Android e dependem do suporte do driver. Corrente positiva significa carregamento; corrente negativa significa descarga. A carga restante não é a capacidade total da bateria. A saúde é o estado reportado por Android, não uma medida do desgaste da bateria.</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Sobre memória</string>
     <string name="memory_about_summary">Disponível RAM inclui memória Android que pode ser recuperada. Android gere as aplicações em cache automaticamente. Os detalhes de troca e zRAM são mostrados apenas quando legíveis.</string>
     <string name="memory_background_apps">Aplicações em segundo plano em cache</string>
-    <string name="memory_clean">Limpar aplicações em segundo plano</string>
+    <string name="memory_clean">Pare as aplicações em segundo plano</string>
     <string name="memory_clean_summary">Solicite que Android interrompa as aplicações em cache listadas abaixo. As aplicações ativas, aplicações de sistema, aplicações persistentes e aplicações que partilham um UID são excluídos.</string>
     <string name="memory_app_summary">%1$s\nToque para solicitar uma paragem em segundo plano</string>
     <string name="memory_apps_unavailable">A gestão de aplicações em segundo plano não está disponível</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU máximo</string>
     <string name="temperature_gpu_max">GPU máximo</string>
     <string name="temperature_battery">Bateria</string>
-    <string name="temperature_skin_max">Pele máxima</string>
+    <string name="temperature_skin_max">Temperatura máxima da estrutura</string>
     <string name="temperature_loading">Lendo os sensores de temperatura disponíveis…</string>
     <string name="temperature_no_sensors">Nenhuma leitura de temperatura está disponível. Os sensores em falta nunca são mostrados como zero.</string>
     <string name="temperature_framework">Android sensores térmicos</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Estado de desligamento térmico</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Pele</string>
+    <string name="temperature_type_skin">Estrutura do telefone</string>
     <string name="temperature_type_usb">USB porta</string>
     <string name="temperature_type_radio">Amplificador de potência de rádio</string>
     <string name="temperature_type_npu">NPU</string>

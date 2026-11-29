@@ -8,8 +8,8 @@
     <string name="battery_health">電池健康狀況</string>
     <string name="battery_temperature">溫度</string>
     <string name="battery_voltage">電壓</string>
-    <string name="battery_current">目前</string>
-    <string name="battery_charge">剩餘電量</string>
+    <string name="battery_current">電流</string>
+    <string name="battery_charge">電池剩餘電荷量</string>
     <string name="battery_about">關於這些讀物</string>
     <string name="battery_about_summary">值由 Android 報告並取決於驅動程式支援。正電流表示充電；負電流意味著放電。剩餘電量並非電池的全部容量。健康狀況是Android報告的狀態，而不是電池磨損的衡量標準。</string>
     <string name="battery_unavailable">"無法使用"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">關於記憶體</string>
     <string name="memory_about_summary">可用的RAM包括可以回收的記憶體Android。 Android 自動管理快取的應用程式。交換和zRAM詳細資訊僅在可讀時顯示。</string>
     <string name="memory_background_apps">快取的後台應用程式</string>
-    <string name="memory_clean">清理後台應用程式</string>
+    <string name="memory_clean">停止後台應用程式</string>
     <string name="memory_clean_summary">請求Android停止下面列出的快取應用程式。不包括活動應用程式、系統應用程式、持久性應用程式和共享 UID 的應用程式。</string>
     <string name="memory_app_summary">%1$s\n點選請求後台停止</string>
     <string name="memory_apps_unavailable">後台應用程式管理不可用</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU最大</string>
     <string name="temperature_gpu_max">GPU最大</string>
     <string name="temperature_battery">電池</string>
-    <string name="temperature_skin_max">皮膚最大</string>
+    <string name="temperature_skin_max">外殼最高溫度</string>
     <string name="temperature_loading">讀取可用的溫度感測器...</string>
     <string name="temperature_no_sensors">沒有可用的溫度讀數。遺失的感測器永遠不會顯示為零。</string>
     <string name="temperature_framework">Android 熱感測器</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">熱關斷狀態</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">皮膚</string>
+    <string name="temperature_type_skin">手機外殼</string>
     <string name="temperature_type_usb">USB端口</string>
     <string name="temperature_type_radio">無線電功率放大器</string>
     <string name="temperature_type_npu">NPU</string>

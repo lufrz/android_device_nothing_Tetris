@@ -8,8 +8,8 @@
     <string name="battery_health">Υγεία μπαταρίας</string>
     <string name="battery_temperature">Θερμοκρασία</string>
     <string name="battery_voltage">Τάση</string>
-    <string name="battery_current">Τρέχον</string>
-    <string name="battery_charge">Υπόλοιπη χρέωση</string>
+    <string name="battery_current">Ηλεκτρικό ρεύμα</string>
+    <string name="battery_charge">Υπολειπόμενο φορτίο μπαταρίας</string>
     <string name="battery_about">Σχετικά με αυτές τις αναγνώσεις</string>
     <string name="battery_about_summary">Οι τιμές αναφέρονται με Android και εξαρτώνται από την υποστήριξη του προγράμματος οδήγησης. Θετικό ρεύμα σημαίνει φόρτιση. αρνητικό ρεύμα σημαίνει εκφόρτιση. Η εναπομένουσα φόρτιση δεν είναι η πλήρης χωρητικότητα της μπαταρίας. Η υγεία είναι η κατάσταση που αναφέρεται από το Android, όχι μια μέτρηση της φθοράς της μπαταρίας.</string>
     <string name="battery_unavailable">"Μη διαθέσιμη"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Σχετικά με τη μνήμη</string>
     <string name="memory_about_summary">Διαθέσιμο RAM περιλαμβάνει μνήμη Android δυνατότητα ανάκτησης. Το Android διαχειρίζεται αυτόματα τις αποθηκευμένες εφαρμογές. Τα στοιχεία Swap και zRAM εμφανίζονται μόνο όταν είναι αναγνώσιμα.</string>
     <string name="memory_background_apps">Αποθηκευμένες στην κρυφή μνήμη εφαρμογές φόντου</string>
-    <string name="memory_clean">Καθαρίστε τις εφαρμογές φόντου</string>
+    <string name="memory_clean">Διακοπή εφαρμογών φόντου</string>
     <string name="memory_clean_summary">Ζητήστε να Android διακόψετε τις εφαρμογές προσωρινής αποθήκευσης που αναφέρονται παρακάτω. Οι ενεργές εφαρμογές, οι εφαρμογές συστήματος, οι μόνιμες εφαρμογές και οι εφαρμογές που μοιράζονται ένα UID εξαιρούνται.</string>
     <string name="memory_app_summary">%1$s\nΠατήστε για να ζητήσετε διακοπή στο παρασκήνιο</string>
     <string name="memory_apps_unavailable">Η διαχείριση εφαρμογών στο παρασκήνιο δεν είναι διαθέσιμη</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU μέγιστο</string>
     <string name="temperature_gpu_max">GPU μέγιστο</string>
     <string name="temperature_battery">Μπαταρία</string>
-    <string name="temperature_skin_max">Δέρμα μέγιστο</string>
+    <string name="temperature_skin_max">Μέγιστη θερμοκρασία περιβλήματος</string>
     <string name="temperature_loading">Ανάγνωση των διαθέσιμων αισθητήρων θερμοκρασίας…</string>
     <string name="temperature_no_sensors">Δεν υπάρχουν διαθέσιμες ενδείξεις θερμοκρασίας. Οι αισθητήρες που λείπουν δεν εμφανίζονται ποτέ ως μηδέν.</string>
     <string name="temperature_framework">Android θερμικοί αισθητήρες</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Κατάσταση θερμικής απενεργοποίησης</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Δέρμα</string>
+    <string name="temperature_type_skin">Περίβλημα τηλεφώνου</string>
     <string name="temperature_type_usb">USB λιμάνι</string>
     <string name="temperature_type_radio">Ραδιοενισχυτής ισχύος</string>
     <string name="temperature_type_npu">NPU</string>

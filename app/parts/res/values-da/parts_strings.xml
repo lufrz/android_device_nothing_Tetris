@@ -8,8 +8,8 @@
     <string name="battery_health">Batteriets sundhed</string>
     <string name="battery_temperature">Temperatur</string>
     <string name="battery_voltage">Spænding</string>
-    <string name="battery_current">Nuværende</string>
-    <string name="battery_charge">Resterende afgift</string>
+    <string name="battery_current">Elektrisk strøm</string>
+    <string name="battery_charge">Resterende batteriladning</string>
     <string name="battery_about">Om disse læsninger</string>
     <string name="battery_about_summary">Værdier rapporteres af Android og afhænger af driversupport. Positiv strøm betyder opladning; negativ strøm betyder afladning. Resterende opladning er ikke batteriets fulde kapacitet. Sundhed er status rapporteret af Android, ikke en måling af batterislid.</string>
     <string name="battery_unavailable">"Ikke tilgængelig"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Om hukommelsen</string>
     <string name="memory_about_summary">Tilgængelig RAM inkluderer hukommelse Android kan genvindes. Android administrerer cachelagrede apps automatisk. Swap og zRAM detaljer vises kun, når de kan læses.</string>
     <string name="memory_background_apps">Cachelagrede baggrundsapps</string>
-    <string name="memory_clean">Rens baggrundsapps</string>
+    <string name="memory_clean">Stop baggrundsapps</string>
     <string name="memory_clean_summary">Anmod om, at Android stopper de cachelagrede apps, der er anført nedenfor. Aktive apps, systemapps, persistente apps og apps, der deler et UID, er udelukket.</string>
     <string name="memory_app_summary">%1$s\nTryk for at anmode om et baggrundsstop</string>
     <string name="memory_apps_unavailable">Baggrundsappadministration er ikke tilgængelig</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimum</string>
     <string name="temperature_gpu_max">GPU maksimum</string>
     <string name="temperature_battery">Batteri</string>
-    <string name="temperature_skin_max">Hud maksimalt</string>
+    <string name="temperature_skin_max">Højeste kabinettemperatur</string>
     <string name="temperature_loading">Læser de tilgængelige temperatursensorer...</string>
     <string name="temperature_no_sensors">Der er ingen tilgængelige temperaturaflæsninger. Manglende sensorer vises aldrig som nul.</string>
     <string name="temperature_framework">Android termiske sensorer</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termisk nedlukningsstatus</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Hud</string>
+    <string name="temperature_type_skin">Telefonkabinet</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Radio effektforstærker</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">ਬੈਟਰੀ ਦੀ ਸਿਹਤ</string>
     <string name="battery_temperature">ਤਾਪਮਾਨ</string>
     <string name="battery_voltage">ਵੋਲਟੇਜ</string>
-    <string name="battery_current">ਵਰਤਮਾਨ</string>
-    <string name="battery_charge">ਬਾਕੀ ਚਾਰਜ</string>
+    <string name="battery_current">ਬਿਜਲੀ ਦਾ ਪ੍ਰਵਾਹ</string>
+    <string name="battery_charge">ਬੈਟਰੀ ਦਾ ਬਾਕੀ ਚਾਰਜ</string>
     <string name="battery_about">ਇਹਨਾਂ ਰੀਡਿੰਗਾਂ ਬਾਰੇ</string>
     <string name="battery_about_summary">ਮੁੱਲ Android ਦੁਆਰਾ ਰਿਪੋਰਟ ਕੀਤੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਡਰਾਈਵਰ ਸਹਾਇਤਾ \'ਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹਨ। ਸਕਾਰਾਤਮਕ ਵਰਤਮਾਨ ਦਾ ਅਰਥ ਹੈ ਚਾਰਜ ਕਰਨਾ; ਨਕਾਰਾਤਮਕ ਕਰੰਟ ਦਾ ਮਤਲਬ ਹੈ ਡਿਸਚਾਰਜ ਕਰਨਾ। ਬਾਕੀ ਚਾਰਜ ਬੈਟਰੀ ਦੀ ਪੂਰੀ ਸਮਰੱਥਾ ਨਹੀਂ ਹੈ। ਸਿਹਤ Android ਦੁਆਰਾ ਰਿਪੋਰਟ ਕੀਤੀ ਗਈ ਸਥਿਤੀ ਹੈ, ਨਾ ਕਿ ਬੈਟਰੀ ਪਹਿਨਣ ਦਾ ਮਾਪ।</string>
     <string name="battery_unavailable">"ਅਣਉਪਲਬਧ"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">ਮੈਮੋਰੀ ਬਾਰੇ</string>
     <string name="memory_about_summary">ਉਪਲਬਧ RAM ਵਿੱਚ ਮੈਮੋਰੀ ਸ਼ਾਮਲ ਹੈ Android ਮੁੜ ਦਾਅਵਾ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ। Android ਕੈਸ਼ ਕੀਤੀਆਂ ਐਪਾਂ ਦਾ ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਪ੍ਰਬੰਧਨ ਕਰਦਾ ਹੈ। ਸਵੈਪ ਅਤੇ zRAM ਵੇਰਵੇ ਸਿਰਫ਼ ਪੜ੍ਹਨਯੋਗ ਹੋਣ \'ਤੇ ਹੀ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ।</string>
     <string name="memory_background_apps">ਕੈਸ਼ਡ ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਸ</string>
-    <string name="memory_clean">ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਸ ਨੂੰ ਸਾਫ਼ ਕਰੋ</string>
+    <string name="memory_clean">ਬੈਕਗ੍ਰਾਊਂਡ ਐਪਸ ਨੂੰ ਰੋਕੋ</string>
     <string name="memory_clean_summary">ਬੇਨਤੀ ਕਰੋ ਕਿ Android ਹੇਠਾਂ ਸੂਚੀਬੱਧ ਕੈਸ਼ ਕੀਤੀਆਂ ਐਪਾਂ ਨੂੰ ਬੰਦ ਕਰੋ। ਕਿਰਿਆਸ਼ੀਲ ਐਪਾਂ, ਸਿਸਟਮ ਐਪਾਂ, ਨਿਰੰਤਰ ਐਪਾਂ ਅਤੇ UID ਸਾਂਝਾ ਕਰਨ ਵਾਲੀਆਂ ਐਪਾਂ ਨੂੰ ਬਾਹਰ ਰੱਖਿਆ ਗਿਆ ਹੈ।</string>
     <string name="memory_app_summary">%1$s\nਬੈਕਗ੍ਰਾਊਂਡ ਸਟਾਪ ਦੀ ਬੇਨਤੀ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ</string>
     <string name="memory_apps_unavailable">ਬੈਕਗ੍ਰਾਊਂਡ ਐਪ ਪ੍ਰਬੰਧਨ ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU ਅਧਿਕਤਮ</string>
     <string name="temperature_gpu_max">GPU ਅਧਿਕਤਮ</string>
     <string name="temperature_battery">ਬੈਟਰੀ</string>
-    <string name="temperature_skin_max">ਵੱਧ ਤੋਂ ਵੱਧ ਚਮੜੀ</string>
+    <string name="temperature_skin_max">ਬਾਹਰੀ ਢਾਂਚੇ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਤਾਪਮਾਨ</string>
     <string name="temperature_loading">ਉਪਲਬਧ ਤਾਪਮਾਨ ਸੈਂਸਰਾਂ ਨੂੰ ਪੜ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ...</string>
     <string name="temperature_no_sensors">ਕੋਈ ਤਾਪਮਾਨ ਰੀਡਿੰਗ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਗੁੰਮ ਹੋਏ ਸੈਂਸਰਾਂ ਨੂੰ ਕਦੇ ਵੀ ਜ਼ੀਰੋ ਵਜੋਂ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।</string>
     <string name="temperature_framework">Android ਥਰਮਲ ਸੈਂਸਰ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">ਥਰਮਲ ਬੰਦ ਸਥਿਤੀ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ਚਮੜੀ</string>
+    <string name="temperature_type_skin">ਫ਼ੋਨ ਦਾ ਬਾਹਰੀ ਢਾਂਚਾ</string>
     <string name="temperature_type_usb">USB ਪੋਰਟ</string>
     <string name="temperature_type_radio">ਰੇਡੀਓ ਪਾਵਰ ਐਂਪਲੀਫਾਇਰ</string>
     <string name="temperature_type_npu">NPU</string>

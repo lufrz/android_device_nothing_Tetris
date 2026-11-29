@@ -8,8 +8,8 @@
     <string name="battery_health">سلامت باتری</string>
     <string name="battery_temperature">دما</string>
     <string name="battery_voltage">ولتاژ</string>
-    <string name="battery_current">فعلی</string>
-    <string name="battery_charge">شارژ باقی مانده</string>
+    <string name="battery_current">جریان الکتریکی</string>
+    <string name="battery_charge">شارژ باقی‌ماندهٔ باتری</string>
     <string name="battery_about">درباره این قرائت ها</string>
     <string name="battery_about_summary">مقادیر با Android گزارش می‌شوند و به پشتیبانی راننده بستگی دارند. جریان مثبت یعنی شارژ. جریان منفی یعنی تخلیه. شارژ باقی مانده ظرفیت کامل باتری نیست. سلامت وضعیتی است که توسط Android گزارش می‌شود، نه اندازه‌گیری فرسودگی باتری.</string>
     <string name="battery_unavailable">"در دسترس نیست"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">در مورد حافظه</string>
     <string name="memory_about_summary">موجود RAM شامل حافظه Android قابل بازیابی است. Android برنامه‌های کش شده را به صورت خودکار مدیریت می‌کند. جزئیات تعویض و zRAM فقط در صورت خواندن نشان داده می‌شوند.</string>
     <string name="memory_background_apps">برنامه های پس زمینه ذخیره شده در حافظه پنهان</string>
-    <string name="memory_clean">برنامه های پس زمینه را تمیز کنید</string>
+    <string name="memory_clean">توقف برنامه های پس زمینه</string>
     <string name="memory_clean_summary">درخواست کنید Android برنامه‌های ذخیره‌شده در فهرست زیر را متوقف کنید. برنامه‌های فعال، برنامه‌های سیستم، برنامه‌های دائمی و برنامه‌هایی که UID به اشتراک می‌گذارند مستثنی هستند.</string>
     <string name="memory_app_summary">%1$s\nبرای درخواست توقف پس‌زمینه ضربه بزنید</string>
     <string name="memory_apps_unavailable">مدیریت برنامه پس‌زمینه در دسترس نیست</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU حداکثر</string>
     <string name="temperature_gpu_max">GPU حداکثر</string>
     <string name="temperature_battery">باتری</string>
-    <string name="temperature_skin_max">حداکثر پوست</string>
+    <string name="temperature_skin_max">بیشترین دمای بدنه</string>
     <string name="temperature_loading">خواندن سنسورهای دمای موجود…</string>
     <string name="temperature_no_sensors">هیچ خوانش دما در دسترس نیست. سنسورهای از دست رفته هرگز به صورت صفر نشان داده نمی شوند.</string>
     <string name="temperature_framework">Android سنسورهای حرارتی</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">وضعیت خاموش شدن حرارتی</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">پوست</string>
+    <string name="temperature_type_skin">بدنهٔ تلفن</string>
     <string name="temperature_type_usb">USB پورت</string>
     <string name="temperature_type_radio">تقویت کننده قدرت رادیویی</string>
     <string name="temperature_type_npu">NPU</string>

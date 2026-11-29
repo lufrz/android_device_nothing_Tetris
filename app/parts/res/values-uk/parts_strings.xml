@@ -8,8 +8,8 @@
     <string name="battery_health">Справність батареї</string>
     <string name="battery_temperature">Температура</string>
     <string name="battery_voltage">Напруга</string>
-    <string name="battery_current">поточний</string>
-    <string name="battery_charge">Залишок заряду</string>
+    <string name="battery_current">Сила струму</string>
+    <string name="battery_charge">Залишок заряду акумулятора</string>
     <string name="battery_about">Про ці читання</string>
     <string name="battery_about_summary">Значення позначаються Android та залежать від підтримки драйвера. Позитивний струм означає зарядку; негативний струм означає розрядку. Залишок заряду не відповідає повній ємності акумулятора. Справність – це стан, який повідомляє Android, а не міра зносу батареї.</string>
     <string name="battery_unavailable">"Недоступно"</string>
@@ -36,7 +36,7 @@
     <string name="cpu_operation_title">Остання операція</string>
     <string name="cpu_efficiency_cluster">Ефективні ядра · Cortex-A55 (0–3)</string>
     <string name="cpu_performance_cluster">Продуктивні ядра · Cortex-A78 (4–7)</string>
-    <string name="cpu_current_frequency">Частота струму</string>
+    <string name="cpu_current_frequency">Поточна частота</string>
     <string name="cpu_minimum_frequency">Мінімальна частота</string>
     <string name="cpu_maximum_frequency">Максимальна частота</string>
     <string name="cpu_loading">Читання стану CPU…</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Про пам\'ять</string>
     <string name="memory_about_summary">Доступний RAM включає пам’ять Android, яку можна відновити. Android автоматично керує кешованими програмами. Деталі місцями та zRAM відображаються лише тоді, коли їх можна прочитати.</string>
     <string name="memory_background_apps">Кешовані фонові програми</string>
-    <string name="memory_clean">Очистити фонові програми</string>
+    <string name="memory_clean">Зупинити фонові програми</string>
     <string name="memory_clean_summary">Попросіть Android зупинити кешовані програми, перелічені нижче. Виключаються активні програми, системні програми, постійні програми та програми, які мають спільний UID.</string>
     <string name="memory_app_summary">%1$s\nТоркніться, щоб подати запит на фонову зупинку</string>
     <string name="memory_apps_unavailable">Керування програмами у фоновому режимі недоступне</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU максимум</string>
     <string name="temperature_gpu_max">GPU максимум</string>
     <string name="temperature_battery">Акумулятор</string>
-    <string name="temperature_skin_max">Шкіра максимум</string>
+    <string name="temperature_skin_max">Максимальна температура корпуса</string>
     <string name="temperature_loading">Зчитування доступних датчиків температури…</string>
     <string name="temperature_no_sensors">Немає даних про температуру. Відсутні датчики ніколи не відображаються як нуль.</string>
     <string name="temperature_framework">Android термодатчики</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Статус теплового відключення</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Шкіра</string>
+    <string name="temperature_type_skin">Корпус телефона</string>
     <string name="temperature_type_usb">порт USB</string>
     <string name="temperature_type_radio">Радіопідсилювач потужності</string>
     <string name="temperature_type_npu">NPU</string>

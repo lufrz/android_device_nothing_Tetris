@@ -8,8 +8,8 @@
     <string name="battery_health">Bateria osasuna</string>
     <string name="battery_temperature">Tenperatura</string>
     <string name="battery_voltage">Tentsioa</string>
-    <string name="battery_current">Oraingoa</string>
-    <string name="battery_charge">Gainerako karga</string>
+    <string name="battery_current">Korronte elektrikoa</string>
+    <string name="battery_charge">Geratzen den bateria-karga</string>
     <string name="battery_about">Irakurketa hauei buruz</string>
     <string name="battery_about_summary">Balioak Android arabera ematen dira eta gidariaren laguntzaren araberakoak dira. Korronte positiboak kargatzea esan nahi du; korronte negatiboak deskargatzea esan nahi du. Gainerako karga ez da bateriaren ahalmen osoa. Osasuna Android-k jakinarazitako egoera da, ez bateriaren higaduraren neurketa.</string>
     <string name="battery_unavailable">"Ez dago erabilgarri"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Memoriari buruz</string>
     <string name="memory_about_summary">Eskuragarri RAM memoria barne hartzen du Android berreskuratu daiteke. Android cacheko aplikazioak automatikoki kudeatzen ditu. Trukatu eta zRAM xehetasunak irakur daitezkeenean soilik erakusten dira.</string>
     <string name="memory_background_apps">Atzeko planoan gordetako aplikazioak</string>
-    <string name="memory_clean">Garbitu atzeko planoko aplikazioak</string>
+    <string name="memory_clean">Gelditu atzeko planoko aplikazioak</string>
     <string name="memory_clean_summary">Eskatu Android behean zerrendatutako cache-ko aplikazioak gelditzeko. Aplikazio aktiboak, sistemaren aplikazioak, aplikazio iraunkorrak eta UID bat partekatzen duten aplikazioak baztertuta daude.</string>
     <string name="memory_app_summary">%1$s\nUkitu atzeko planoko geldialdia eskatzeko</string>
     <string name="memory_apps_unavailable">Atzeko planoko aplikazioen kudeaketa ez dago erabilgarri</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU gehienez</string>
     <string name="temperature_gpu_max">GPU gehienez</string>
     <string name="temperature_battery">Bateria</string>
-    <string name="temperature_skin_max">Azala gehienez</string>
+    <string name="temperature_skin_max">Karkasaren tenperatura maximoa</string>
     <string name="temperature_loading">Eskuragarri dauden tenperatura-sentsoreak irakurtzen...</string>
     <string name="temperature_no_sensors">Ez dago tenperatura irakurketarik eskuragarri. Falta diren sentsoreak ez dira inoiz zero gisa erakusten.</string>
     <string name="temperature_framework">Android sentsore termikoak</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Itzaltze termikoaren egoera</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Azala</string>
+    <string name="temperature_type_skin">Telefonoaren karkasa</string>
     <string name="temperature_type_usb">USB portua</string>
     <string name="temperature_type_radio">Irrati-potentzia-anplifikadorea</string>
     <string name="temperature_type_npu">NPU</string>

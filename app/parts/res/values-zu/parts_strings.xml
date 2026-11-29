@@ -8,8 +8,8 @@
     <string name="battery_health">Impilo yebhethri</string>
     <string name="battery_temperature">Izinga lokushisa</string>
     <string name="battery_voltage">Amandla kagesi</string>
-    <string name="battery_current">Okwamanje</string>
-    <string name="battery_charge">Inkokhelo esele</string>
+    <string name="battery_current">Ugesi ogeleza ebhethrini</string>
+    <string name="battery_charge">Ishaji yebhethri esele</string>
     <string name="battery_about">Mayelana nalokhu kufundwa</string>
     <string name="battery_about_summary">Amanani abikwa ngu-Android futhi ancike ekusekelweni komshayeli. I-positive current isho ukushaja; i-negative current isho ukukhipha. Ishaja esele akuwona umthamo ogcwele webhethri. Impilo yisimo esibikwe ngu-Android, hhayi isilinganiso sokuguga kwebhethri.</string>
     <string name="battery_unavailable">"Ayitholakali"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Mayelana nenkumbulo</string>
     <string name="memory_about_summary">Itholakala RAM ihlanganisa inkumbulo Android ingafuna futhi. Android iphatha izinhlelo zokusebenza ezigcinwe kunqolobane ngokuzenzakalela. Shintsha kanye nemininingwane zRAM iboniswa kuphela uma ifundeka.</string>
     <string name="memory_background_apps">Izinhlelo zokusebenza ezingemuva ezifakwe kunqolobane</string>
-    <string name="memory_clean">Hlanza izinhlelo zokusebenza zangemuva</string>
+    <string name="memory_clean">Misa izinhlelo zokusebenza zasemuva</string>
     <string name="memory_clean_summary">Cela ukuthi Android kumiswe izinhlelo zokusebenza ezifakwe kunqolobane ezisohlwini olungezansi. Izinhlelo zokusebenza ezisebenzayo, izinhlelo zokusebenza zesistimu, izinhlelo zokusebenza eziphikelelayo nezinhlelo zokusebenza ezabelana nge-UID azifakiwe.</string>
     <string name="memory_app_summary">%1$s\nThepha ukuze ucele isitobhi sangemuva</string>
     <string name="memory_apps_unavailable">Ukuphathwa kohlelo lokusebenza okungemuva akutholakali</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU ubuningi</string>
     <string name="temperature_gpu_max">GPU ubuningi</string>
     <string name="temperature_battery">Ibhethri</string>
-    <string name="temperature_skin_max">Ubuningi besikhumba</string>
+    <string name="temperature_skin_max">Izinga lokushisa eliphezulu legobolondo</string>
     <string name="temperature_loading">Ifunda izinzwa zezinga lokushisa ezitholakalayo...</string>
     <string name="temperature_no_sensors">Akukho ukufundwa kwezinga lokushisa okutholakalayo. Izinzwa ezingekho azilokothi ziboniswe njengoziro.</string>
     <string name="temperature_framework">Android izinzwa ezishisayo</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Isimo sokuvala okushisayo</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Isikhumba</string>
+    <string name="temperature_type_skin">Igobolondo lefoni</string>
     <string name="temperature_type_usb">USB imbobo</string>
     <string name="temperature_type_radio">Isikhulisi samandla omsakazo</string>
     <string name="temperature_type_npu">NPU</string>

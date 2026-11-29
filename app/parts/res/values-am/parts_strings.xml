@@ -8,8 +8,8 @@
     <string name="battery_health">የባትሪ ጤና</string>
     <string name="battery_temperature">የሙቀት</string>
     <string name="battery_voltage">ቮልቴጅ</string>
-    <string name="battery_current">የአሁኑ</string>
-    <string name="battery_charge">ቀሪ ክፍያ</string>
+    <string name="battery_current">የኤሌክትሪክ ፍሰት</string>
+    <string name="battery_charge">የቀረው የባትሪ ኃይል</string>
     <string name="battery_about">ስለእነዚህ ንባቦች</string>
     <string name="battery_about_summary">ዋጋዎች በAndroid ሪፖርት የተደረጉ እና በአሽከርካሪ ድጋፍ ላይ የተመሰረቱ ናቸው። አዎንታዊ ጅረት ማለት ኃይል መሙላት; አሉታዊ ጅረት ማለት መፍሰስ ማለት ነው። ቀሪው ክፍያ የባትሪው ሙሉ አቅም አይደለም። ጤና በ Android የተዘገበው ሁኔታ እንጂ የባትሪ መጥፋት መለኪያ አይደለም።</string>
     <string name="battery_unavailable">"አይገኝም"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">ስለ ትውስታ</string>
     <string name="memory_about_summary">ይገኛል RAM ማህደረ ትውስታን ያካትታል Android መልሶ ማግኘት ይችላል። Android የተሸጎጡ መተግበሪያዎችን በራስ-ሰር ያስተዳድራል። ስዋፕ እና zRAM ዝርዝሮች የሚታዩት ሲነበብ ብቻ ነው።</string>
     <string name="memory_background_apps">የተሸጎጡ የጀርባ መተግበሪያዎች</string>
-    <string name="memory_clean">የጀርባ መተግበሪያዎችን አጽዳ</string>
+    <string name="memory_clean">የጀርባ መተግበሪያዎችን አቁም</string>
     <string name="memory_clean_summary">አንድሮይድ ከዚህ በታች የተዘረዘሩትን የተሸጎጡ መተግበሪያዎች እንዲያቆም ይጠይቁ። ንቁ መተግበሪያዎች፣ የስርዓት መተግበሪያዎች፣ ቋሚ መተግበሪያዎች እና ዩአይዲ የሚጋሩ መተግበሪያዎች አይካተቱም።</string>
     <string name="memory_app_summary">%1$s\nየጀርባ ማቆሚያ ለመጠየቅ ነካ ያድርጉ</string>
     <string name="memory_apps_unavailable">የበስተጀርባ መተግበሪያ አስተዳደር አይገኝም</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU ከፍተኛ</string>
     <string name="temperature_gpu_max">GPU ከፍተኛ</string>
     <string name="temperature_battery">ባትሪ</string>
-    <string name="temperature_skin_max">ከፍተኛ የቆዳ</string>
+    <string name="temperature_skin_max">ከፍተኛው የስልክ አካል ሙቀት</string>
     <string name="temperature_loading">ያሉትን የሙቀት ዳሳሾች በማንበብ ላይ…</string>
     <string name="temperature_no_sensors">ምንም የሙቀት ንባቦች የሉም። የጠፉ ዳሳሾች እንደ ዜሮ አይታዩም።</string>
     <string name="temperature_framework">Android የሙቀት ዳሳሾች</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">የሙቀት መዘጋት ሁኔታ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ቆዳ</string>
+    <string name="temperature_type_skin">የስልክ አካል</string>
     <string name="temperature_type_usb">USB ወደብ</string>
     <string name="temperature_type_radio">የሬዲዮ ኃይል ማጉያ</string>
     <string name="temperature_type_npu">NPU</string>

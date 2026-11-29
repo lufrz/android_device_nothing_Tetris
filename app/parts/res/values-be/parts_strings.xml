@@ -8,8 +8,8 @@
     <string name="battery_health">Здароўе батарэі</string>
     <string name="battery_temperature">Тэмпература</string>
     <string name="battery_voltage">Напружанне</string>
-    <string name="battery_current">Ток</string>
-    <string name="battery_charge">Астатні зарад</string>
+    <string name="battery_current">Электрычны ток</string>
+    <string name="battery_charge">Астатні зарад батарэі</string>
     <string name="battery_about">Пра гэтыя чытанні</string>
     <string name="battery_about_summary">Значэнні пазначаюцца Android і залежаць ад падтрымкі драйвера. Станоўчы ток азначае зарадку; адмоўны ток азначае разрадку. Зарад, які застаўся, не адпавядае поўнай ёмістасці акумулятара. Здароўе - гэта стан, пра які паведамляе Android, а не вымярэнне зносу батарэі.</string>
     <string name="battery_unavailable">"Недаступна"</string>
@@ -36,7 +36,7 @@
     <string name="cpu_operation_title">Апошняя аперацыя</string>
     <string name="cpu_efficiency_cluster">Эфектыўныя ядра · Cortex-A55 (0–3)</string>
     <string name="cpu_performance_cluster">Ядра прадукцыйнасці · Cortex-A78 (4–7)</string>
-    <string name="cpu_current_frequency">Частата току</string>
+    <string name="cpu_current_frequency">Бягучая частата</string>
     <string name="cpu_minimum_frequency">Мінімальная частата</string>
     <string name="cpu_maximum_frequency">Максімальная частата</string>
     <string name="cpu_loading">Чытанне стану CPU...</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Пра памяць</string>
     <string name="memory_about_summary">Даступны RAM ўключае памяць Android, якую можна вярнуць. Android аўтаматычна кіруе кэшаванымі праграмамі. Дэталі своп і zRAM паказваюцца толькі тады, калі іх можна прачытаць.</string>
     <string name="memory_background_apps">Фонавыя праграмы ў кэшы</string>
-    <string name="memory_clean">Чыстыя фонавыя праграмы</string>
+    <string name="memory_clean">Спыніць фонавыя праграмы</string>
     <string name="memory_clean_summary">Запытайце Android спыніць кэшаваныя праграмы, пералічаныя ніжэй. Актыўныя праграмы, сістэмныя праграмы, пастаянныя праграмы і праграмы з агульным UID выключаны.</string>
     <string name="memory_app_summary">%1$s\nНацісніце, каб запытаць фонавую прыпынак</string>
     <string name="memory_apps_unavailable">Фонавае кіраванне праграмамі недаступнае</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU максімум</string>
     <string name="temperature_gpu_max">GPU максімум</string>
     <string name="temperature_battery">Акумулятар</string>
-    <string name="temperature_skin_max">Скурка максімум</string>
+    <string name="temperature_skin_max">Максімальная тэмпература корпуса</string>
     <string name="temperature_loading">Чытанне даступных датчыкаў тэмпературы...</string>
     <string name="temperature_no_sensors">Няма паказанняў тэмпературы. Адсутныя датчыкі ніколі не паказваюцца як нуль.</string>
     <string name="temperature_framework">Android цеплавыя датчыкі</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Статус цеплавога адключэння</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">скура</string>
+    <string name="temperature_type_skin">Корпус тэлефона</string>
     <string name="temperature_type_usb">USB порт</string>
     <string name="temperature_type_radio">Ўзмацняльнік магутнасці радыё</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">Akun kunto</string>
     <string name="battery_temperature">Lämpötila</string>
     <string name="battery_voltage">Jännite</string>
-    <string name="battery_current">Nykyinen</string>
-    <string name="battery_charge">Jäljellä oleva maksu</string>
+    <string name="battery_current">Sähkövirta</string>
+    <string name="battery_charge">Akun jäljellä oleva varaus</string>
     <string name="battery_about">Tietoja näistä lukemista</string>
     <string name="battery_about_summary">Arvot ilmoitetaan merkillä Android ja ne riippuvat ajurien tuesta. Positiivinen virta tarkoittaa latausta; negatiivinen virta tarkoittaa purkautumista. Jäljellä oleva lataus ei ole akun täyttä kapasiteettia. Terveys on Android ilmoittama tila, ei akun kulumisen mitta.</string>
     <string name="battery_unavailable">"Ei saatavilla"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Tietoja muistista</string>
     <string name="memory_about_summary">Saatavilla oleva RAM sisältää muistin Android, joka voidaan palauttaa. Android hallitsee välimuistissa olevia sovelluksia automaattisesti. Vaihto- ja zRAM-tiedot näytetään vain, kun ne ovat luettavissa.</string>
     <string name="memory_background_apps">Välimuistissa olevat taustasovellukset</string>
-    <string name="memory_clean">Puhtaat taustasovellukset</string>
+    <string name="memory_clean">Pysäytä taustasovellukset</string>
     <string name="memory_clean_summary">Pyydä Android pysäyttämään alla luetellut välimuistissa olevat sovellukset. Aktiiviset sovellukset, järjestelmäsovellukset, pysyvät sovellukset ja UID:n jakavat sovellukset eivät sisälly.</string>
     <string name="memory_app_summary">%1$s\nPyydä taustapysäytys napauttamalla</string>
     <string name="memory_apps_unavailable">Taustasovellusten hallinta ei ole käytettävissä</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimi</string>
     <string name="temperature_gpu_max">GPU maksimi</string>
     <string name="temperature_battery">Akku</string>
-    <string name="temperature_skin_max">Iho maksimissaan</string>
+    <string name="temperature_skin_max">Kotelon korkein lämpötila</string>
     <string name="temperature_loading">Luetaan saatavilla olevia lämpötila-antureita…</string>
     <string name="temperature_no_sensors">Lämpötilalukemia ei ole saatavilla. Puuttuvia antureita ei koskaan näytetä nollana.</string>
     <string name="temperature_framework">Android lämpöanturit</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Terminen sammutustila</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Iho</string>
+    <string name="temperature_type_skin">Puhelimen kotelo</string>
     <string name="temperature_type_usb">USB portti</string>
     <string name="temperature_type_radio">Radiotehovahvistin</string>
     <string name="temperature_type_npu">NPU</string>

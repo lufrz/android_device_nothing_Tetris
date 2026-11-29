@@ -8,8 +8,8 @@
     <string name="battery_health">Slàinte bataraidh</string>
     <string name="battery_temperature">Teòthachd</string>
     <string name="battery_voltage">Bholtaids</string>
-    <string name="battery_current">Gnàthach</string>
-    <string name="battery_charge">Cosgais air fhàgail</string>
+    <string name="battery_current">Sruth dealain</string>
+    <string name="battery_charge">Cosgais a’ bhataraidh a tha air fhàgail</string>
     <string name="battery_about">Mu na leughaidhean sin</string>
     <string name="battery_about_summary">Tha luachan air an aithris le Android agus tha iad an urra ri taic draibhearan. Tha sruth adhartach a’ ciallachadh cosgais; tha sruth àicheil a’ ciallachadh sgaoileadh. Chan e cosgais a tha air fhàgail làn chomas a’ bhataraidh. Is e slàinte an inbhe a chaidh aithris le Android, chan e tomhas de chaitheamh bataraidh.</string>
     <string name="battery_unavailable">Chan eil ri fhaighinn</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Mu dheidhinn cuimhne</string>
     <string name="memory_about_summary">Ri fhaighinn RAM a’ toirt a-steach cuimhne Android urrainn fhaighinn air ais. Android a’ riaghladh aplacaidean tasgadan gu fèin-ghluasadach. Chan eil mion-fhiosrachadh suaip agus zRAM air a shealltainn ach nuair a ghabhas a leughadh.</string>
     <string name="memory_background_apps">Aplacaidean cùl-fhiosrachaidh taisgte</string>
-    <string name="memory_clean">Glan na h-aplacaidean cùl-fhiosrachaidh</string>
+    <string name="memory_clean">Cuir stad air aplacaidean cùl-fhiosrachaidh</string>
     <string name="memory_clean_summary">Iarr gun cuir Android stad air na h-aplacaidean taisgte a tha air an liostadh gu h-ìosal. Tha aplacaidean gnìomhach, aplacaidean siostaim, aplacaidean leantainneach agus aplacaidean a tha a’ co-roinn UID air an dùnadh a-mach.</string>
     <string name="memory_app_summary">%1$s\n Tap air gus stad cùl-fhiosrachaidh iarraidh</string>
     <string name="memory_apps_unavailable">Chan eil stiùireadh cùl-aplacaid ri fhaighinn</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU aig a’ char as àirde</string>
     <string name="temperature_gpu_max">GPU aig a’ char as àirde</string>
     <string name="temperature_battery">Bataraidh</string>
-    <string name="temperature_skin_max">Craiceann as àirde</string>
+    <string name="temperature_skin_max">Teòthachd as àirde a’ chòmhdaich</string>
     <string name="temperature_loading">A’ leughadh na mothachairean teodhachd a tha rim faighinn…</string>
     <string name="temperature_no_sensors">Chan eil leughaidhean teòthachd ri fhaighinn. Chan eil mothachairean a tha a dhìth a-riamh air an sealltainn mar neoni.</string>
     <string name="temperature_framework">Android mothachairean teirmeach</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Inbhe dùnadh teirmeach</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Craiceann</string>
+    <string name="temperature_type_skin">Còmhdach an fhòn</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Amplifier cumhachd rèidio</string>
     <string name="temperature_type_npu">NPU</string>

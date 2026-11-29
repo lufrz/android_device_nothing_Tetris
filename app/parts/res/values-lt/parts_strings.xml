@@ -8,8 +8,8 @@
     <string name="battery_health">Baterijos sveikata</string>
     <string name="battery_temperature">Temperatūra</string>
     <string name="battery_voltage">Įtampa</string>
-    <string name="battery_current">Dabartinė</string>
-    <string name="battery_charge">Likęs mokestis</string>
+    <string name="battery_current">Elektros srovė</string>
+    <string name="battery_charge">Likęs akumuliatoriaus krūvis</string>
     <string name="battery_about">Apie šiuos skaitymus</string>
     <string name="battery_about_summary">Vertės nurodomos Android ir priklauso nuo tvarkyklės palaikymo. Teigiama srovė reiškia įkrovimą; neigiama srovė reiškia iškrovimą. Likusi įkrova nėra visa akumuliatoriaus talpa. Sveikata yra būsena, kurią nurodo Android, o ne akumuliatoriaus nusidėvėjimo matavimas.</string>
     <string name="battery_unavailable">"Nepasiekiamas"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Apie atmintį</string>
     <string name="memory_about_summary">Pasiekiama RAM apima atmintį Android, kurią galima susigrąžinti. Android automatiškai tvarko talpykloje esančias programas. Sukeitimo ir zRAM informacija rodoma tik tada, kai ją galima skaityti.</string>
     <string name="memory_background_apps">Talpykloje saugomos fono programos</string>
-    <string name="memory_clean">Švarios fono programos</string>
+    <string name="memory_clean">Sustabdykite fonines programas</string>
     <string name="memory_clean_summary">Prašyti Android sustabdyti toliau išvardytas talpykloje esančias programas. Aktyvios programos, sistemos programos, nuolatinės programos ir programos, kurios bendrina UID, neįtraukiamos.</string>
     <string name="memory_app_summary">%1$s\nPalieskite, kad pateiktumėte užklausą sustabdyti foną</string>
     <string name="memory_apps_unavailable">Foninių programų tvarkymas nepasiekiamas</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU daugiausiai</string>
     <string name="temperature_gpu_max">GPU daugiausiai</string>
     <string name="temperature_battery">Baterija</string>
-    <string name="temperature_skin_max">Maksimali oda</string>
+    <string name="temperature_skin_max">Didžiausia korpuso temperatūra</string>
     <string name="temperature_loading">Skaitomi galimi temperatūros jutikliai…</string>
     <string name="temperature_no_sensors">Temperatūros rodmenų nėra. Trūkstami jutikliai niekada nerodomi kaip nulis.</string>
     <string name="temperature_framework">Android šilumos jutikliai</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Šiluminio išjungimo būsena</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Oda</string>
+    <string name="temperature_type_skin">Telefono korpusas</string>
     <string name="temperature_type_usb">USB prievadas</string>
     <string name="temperature_type_radio">Radijo galios stiprintuvas</string>
     <string name="temperature_type_npu">NPU</string>

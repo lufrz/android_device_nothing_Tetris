@@ -8,8 +8,8 @@
     <string name="battery_health">Akumulatora veselība</string>
     <string name="battery_temperature">Temperatūra</string>
     <string name="battery_voltage">Spriegums</string>
-    <string name="battery_current">Pašreizējais</string>
-    <string name="battery_charge">Atlikusī maksa</string>
+    <string name="battery_current">Elektriskā strāva</string>
+    <string name="battery_charge">Atlikušais akumulatora lādiņš</string>
     <string name="battery_about">Par šiem lasījumiem</string>
     <string name="battery_about_summary">Vērtības tiek norādītas ar Android un ir atkarīgas no draivera atbalsta. Pozitīva strāva nozīmē uzlādi; negatīvā strāva nozīmē izlādi. Atlikušais uzlādes līmenis nav pilna akumulatora jauda. Veselība ir statuss, ko norāda Android, nevis akumulatora nolietojuma mērījums.</string>
     <string name="battery_unavailable">"Nav pieejama"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Par atmiņu</string>
     <string name="memory_about_summary">Pieejamā RAM ietver atmiņu Android, ko var atgūt. Android automātiski pārvalda kešatmiņā saglabātās lietotnes. Swap un zRAM informācija tiek rādīta tikai tad, ja ir lasāma.</string>
     <string name="memory_background_apps">Kešatmiņā saglabātās fona lietotnes</string>
-    <string name="memory_clean">Notīriet fona lietotnes</string>
+    <string name="memory_clean">Apturiet fona lietotnes</string>
     <string name="memory_clean_summary">Pieprasiet Android apturēt tālāk norādītās kešatmiņā saglabātās lietotnes. Nav iekļautas aktīvās lietotnes, sistēmas lietotnes, pastāvīgas lietotnes un lietotnes, kurām ir kopīgs UID.</string>
     <string name="memory_app_summary">%1$s\nPieskarieties, lai pieprasītu fona apturēšanu</string>
     <string name="memory_apps_unavailable">Fona lietotņu pārvaldība nav pieejama</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimums</string>
     <string name="temperature_gpu_max">GPU maksimums</string>
     <string name="temperature_battery">Akumulators</string>
-    <string name="temperature_skin_max">Ādas maksimums</string>
+    <string name="temperature_skin_max">Augstākā korpusa temperatūra</string>
     <string name="temperature_loading">Notiek pieejamo temperatūras sensoru nolasīšana…</string>
     <string name="temperature_no_sensors">Temperatūras rādījumi nav pieejami. Trūkstošie sensori nekad netiek rādīti kā nulle.</string>
     <string name="temperature_framework">Android siltuma sensori</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termiskās izslēgšanas statuss</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Āda</string>
+    <string name="temperature_type_skin">Tālruņa korpuss</string>
     <string name="temperature_type_usb">USB ports</string>
     <string name="temperature_type_radio">Radio jaudas pastiprinātājs</string>
     <string name="temperature_type_npu">NPU</string>

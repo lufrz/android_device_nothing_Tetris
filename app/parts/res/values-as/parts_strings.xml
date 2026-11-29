@@ -8,8 +8,8 @@
     <string name="battery_health">বেটাৰীৰ স্বাস্থ্য</string>
     <string name="battery_temperature">তাপমাত্ৰা</string>
     <string name="battery_voltage">ভল্টেজ</string>
-    <string name="battery_current">বৰ্তমান</string>
-    <string name="battery_charge">বাকী থকা চাৰ্জ</string>
+    <string name="battery_current">বৈদ্যুতিক প্ৰবাহ</string>
+    <string name="battery_charge">বেটাৰীৰ অৱশিষ্ট চাৰ্জ</string>
     <string name="battery_about">এই পঠনবোৰৰ বিষয়ে</string>
     <string name="battery_about_summary">মানসমূহ Android দ্বাৰা প্ৰতিবেদন কৰা হয় আৰু চালক সমৰ্থনৰ ওপৰত নিৰ্ভৰ কৰে। ধনাত্মক কাৰেণ্টৰ অৰ্থ হ’ল চাৰ্জিং; ঋণাত্মক কাৰেণ্টৰ অৰ্থ হ’ল ডিচাৰ্জিং। বাকী থকা চাৰ্জ বেটাৰীৰ সম্পূৰ্ণ ক্ষমতা নহয়। স্বাস্থ্য হৈছে Android দ্বাৰা ৰিপৰ্ট কৰা অৱস্থা, বেটাৰীৰ পৰিধানৰ জোখ নহয়।</string>
     <string name="battery_unavailable">"উপলব্ধ নহয়"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">স্মৃতিশক্তিৰ বিষয়ে</string>
     <string name="memory_about_summary">উপলব্ধ RAM মেমৰি অন্তৰ্ভুক্ত Android পুনৰ দাবী কৰিব পাৰে। Android কেচ কৰা এপসমূহ স্বয়ংক্ৰিয়ভাৱে পৰিচালনা কৰে। শ্বেপ আৰু zRAM বিৱৰণ পঢ়িব পৰা হ\'লেহে দেখুওৱা হয়।</string>
     <string name="memory_background_apps">কেচ কৰা পটভূমি এপসমূহ</string>
-    <string name="memory_clean">পটভূমি এপসমূহ পৰিষ্কাৰ কৰক</string>
+    <string name="memory_clean">পটভূমি এপসমূহ বন্ধ কৰক</string>
     <string name="memory_clean_summary">তলত উল্লেখ কৰা কেচ কৰা এপসমূহ এণ্ড্ৰইডে বন্ধ কৰিবলৈ অনুৰোধ কৰক। সক্ৰিয় এপসমূহ, চিস্টেম এপসমূহ, স্থায়ী এপসমূহ আৰু এটা UID অংশীদাৰী এপসমূহ বাদ দিয়া হৈছে।</string>
     <string name="memory_app_summary">%1$s\nএটা পটভূমি বন্ধ অনুৰোধ কৰিবলৈ টেপ কৰক</string>
     <string name="memory_apps_unavailable">পটভূমি এপ ব্যৱস্থাপনা উপলব্ধ নহয়</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU সৰ্বোচ্চ</string>
     <string name="temperature_gpu_max">GPU সৰ্বোচ্চ</string>
     <string name="temperature_battery">বেটাৰী</string>
-    <string name="temperature_skin_max">ছালৰ সৰ্বোচ্চ</string>
+    <string name="temperature_skin_max">ফোনৰ আৱৰণৰ সৰ্বোচ্চ উষ্ণতা</string>
     <string name="temperature_loading">উপলব্ধ উষ্ণতা সেন্সৰ পঢ়া...</string>
     <string name="temperature_no_sensors">কোনো উষ্ণতাৰ ৰিডিং উপলব্ধ নহয়। হেৰাই যোৱা চেন্সৰবোৰ কেতিয়াও শূন্য হিচাপে দেখুওৱা নহয়।</string>
     <string name="temperature_framework">Android তাপীয় চেন্সৰ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">থাৰ্মেল শ্বটডাউনৰ অৱস্থা</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ছাল</string>
+    <string name="temperature_type_skin">ফোনৰ আৱৰণ</string>
     <string name="temperature_type_usb">USB বন্দৰ</string>
     <string name="temperature_type_radio">ৰেডিঅ\' শক্তি এম্প্লিফায়াৰ</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">Здравје на батеријата</string>
     <string name="battery_temperature">Температура</string>
     <string name="battery_voltage">Напон</string>
-    <string name="battery_current">Актуелно</string>
-    <string name="battery_charge">Преостанат полнење</string>
+    <string name="battery_current">Електрична струја</string>
+    <string name="battery_charge">Преостанат полнеж на батеријата</string>
     <string name="battery_about">За овие читања</string>
     <string name="battery_about_summary">Вредностите се пријавени со Android и зависат од поддршката на возачот. Позитивна струја значи полнење; негативна струја значи празнење. Преостанатото полнење не е полн капацитет на батеријата. Здравјето е статусот пријавен од Android, а не мерење на истрошеноста на батеријата.</string>
     <string name="battery_unavailable">"Недостапна"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">За меморијата</string>
     <string name="memory_about_summary">Достапното RAM вклучува меморија Android може да се врати. Android автоматски управува со кешираните апликации. Деталите за размена и zRAM се прикажуваат само кога се читаат.</string>
     <string name="memory_background_apps">Кеширани апликации во заднина</string>
-    <string name="memory_clean">Исчистете ги апликациите во заднина</string>
+    <string name="memory_clean">Запрете ги апликациите во заднина</string>
     <string name="memory_clean_summary">Побарајте Android да ги запрете кешираните апликации наведени подолу. Активните апликации, системските апликации, постојаните апликации и апликациите што споделуваат UID се исклучени.</string>
     <string name="memory_app_summary">%1$s\nДопрете за да побарате запирање во заднина</string>
     <string name="memory_apps_unavailable">Управувањето со апликациите во заднина е недостапно</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU максимум</string>
     <string name="temperature_gpu_max">GPU максимум</string>
     <string name="temperature_battery">Батерија</string>
-    <string name="temperature_skin_max">Максимум на кожата</string>
+    <string name="temperature_skin_max">Највисока температура на куќиштето</string>
     <string name="temperature_loading">Читање на достапните сензори за температура…</string>
     <string name="temperature_no_sensors">Нема достапни отчитувања на температурата. Сензорите што недостасуваат никогаш не се прикажуваат како нула.</string>
     <string name="temperature_framework">Android термички сензори</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Статус на термичко исклучување</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Кожата</string>
+    <string name="temperature_type_skin">Куќиште на телефонот</string>
     <string name="temperature_type_usb">USB порта</string>
     <string name="temperature_type_radio">Радио засилувач за напојување</string>
     <string name="temperature_type_npu">NPU</string>

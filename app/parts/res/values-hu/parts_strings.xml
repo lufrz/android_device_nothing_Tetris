@@ -8,8 +8,8 @@
     <string name="battery_health">Az akkumulátor állapota</string>
     <string name="battery_temperature">Hőmérséklet</string>
     <string name="battery_voltage">Feszültség</string>
-    <string name="battery_current">Aktuális</string>
-    <string name="battery_charge">Fennmaradó töltés</string>
+    <string name="battery_current">Áramerősség</string>
+    <string name="battery_charge">Az akkumulátor maradék töltése</string>
     <string name="battery_about">Ezekről az olvasmányokról</string>
     <string name="battery_about_summary">Az értékeket Android jelenti, és az illesztőprogram-támogatástól függenek. A pozitív áram töltést jelent; negatív áram kisütést jelent. A fennmaradó töltés nem jelenti az akkumulátor teljes kapacitását. Az állapot az Android által jelentett állapot, nem pedig az akkumulátor kopásának mérése.</string>
     <string name="battery_unavailable">"Nem érhető el"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Az emlékezésről</string>
     <string name="memory_about_summary">Az elérhető RAM tartalmazza a visszaszerezhető Android memóriát. Android automatikusan kezeli a gyorsítótárazott alkalmazásokat. A csere és a zRAM részletek csak akkor jelennek meg, ha olvashatóak.</string>
     <string name="memory_background_apps">Gyorsítótárazott háttéralkalmazások</string>
-    <string name="memory_clean">Tiszta háttéralkalmazások</string>
+    <string name="memory_clean">Állítsa le a háttéralkalmazásokat</string>
     <string name="memory_clean_summary">Kérje, hogy Android állítsa le az alább felsorolt gyorsítótárazott alkalmazásokat. Az aktív alkalmazások, a rendszeralkalmazások, az állandó alkalmazások és az UID-t megosztó alkalmazások nem tartoznak ide.</string>
     <string name="memory_app_summary">%1$s\n Koppintson a háttérben történő leállítás kéréséhez</string>
     <string name="memory_apps_unavailable">A háttérben futó alkalmazáskezelés nem érhető el</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maximum</string>
     <string name="temperature_gpu_max">GPU maximum</string>
     <string name="temperature_battery">Akkumulátor</string>
-    <string name="temperature_skin_max">Bőr maximum</string>
+    <string name="temperature_skin_max">Legmagasabb burkolathőmérséklet</string>
     <string name="temperature_loading">Az elérhető hőmérséklet-érzékelők leolvasása…</string>
     <string name="temperature_no_sensors">Nem állnak rendelkezésre hőmérsékleti adatok. A hiányzó érzékelők soha nem jelennek meg nullaként.</string>
     <string name="temperature_framework">Android hőérzékelők</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termikus leállás állapota</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Bőr</string>
+    <string name="temperature_type_skin">Telefonburkolat</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Rádiós teljesítményerősítő</string>
     <string name="temperature_type_npu">NPU</string>

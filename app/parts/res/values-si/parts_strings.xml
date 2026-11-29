@@ -8,8 +8,8 @@
     <string name="battery_health">බැටරි සෞඛ්යය</string>
     <string name="battery_temperature">උෂ්ණත්වය</string>
     <string name="battery_voltage">වෝල්ටීයතාවය</string>
-    <string name="battery_current">වත්මන්</string>
-    <string name="battery_charge">ඉතිරි ගාස්තුව</string>
+    <string name="battery_current">විදුලි ධාරාව</string>
+    <string name="battery_charge">බැටරියේ ඉතිරි ආරෝපණය</string>
     <string name="battery_about">මෙම කියවීම් ගැන</string>
     <string name="battery_about_summary">අගයන් Android මගින් වාර්තා කර ඇති අතර රියදුරු සහාය මත රඳා පවතී. ධනාත්මක ධාරාව යනු ආරෝපණය; සෘණ ධාරාව යනු විසර්ජනයයි. ඉතිරි ආරෝපණය බැටරියේ සම්පූර්ණ ධාරිතාව නොවේ. සෞඛ්‍යය යනු Android මගින් වාර්තා කරන ලද තත්ත්වය මිස බැටරිය ගෙවී යාමේ මිනුමක් නොවේ.</string>
     <string name="battery_unavailable">"ලබාගත නොහැක"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">මතකය ගැන</string>
     <string name="memory_about_summary">ලබා ගත හැකි RAM මතකය Android නැවත ලබා ගත හැක. Android හැඹිලිගත යෙදුම් ස්වයංක්‍රීයව කළමනාකරණය කරයි. Swap සහ zRAM විස්තර පෙන්වනු ලබන්නේ කියවිය හැකි විට පමණි.</string>
     <string name="memory_background_apps">හැඹිලිගත පසුබිම් යෙදුම්</string>
-    <string name="memory_clean">පසුබිම් යෙදුම් පිරිසිදු කරන්න</string>
+    <string name="memory_clean">පසුබිම් යෙදුම් නවත්වන්න</string>
     <string name="memory_clean_summary">පහත ලැයිස්තුගත කර ඇති හැඹිලිගත යෙදුම් Android නවත්වන ලෙස ඉල්ලන්න. සක්‍රිය යෙදුම්, පද්ධති යෙදුම්, ස්ථීර යෙදුම් සහ UID බෙදා ගන්නා යෙදුම් බැහැර කර ඇත.</string>
     <string name="memory_app_summary">%1$s\n පසුබිම් නැවතුමක් ඉල්ලීමට තට්ටු කරන්න</string>
     <string name="memory_apps_unavailable">පසුබිම් යෙදුම් කළමනාකරණය නොමැත</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU උපරිම</string>
     <string name="temperature_gpu_max">GPU උපරිම</string>
     <string name="temperature_battery">බැටරි</string>
-    <string name="temperature_skin_max">සම උපරිම</string>
+    <string name="temperature_skin_max">ආවරණයේ උපරිම උෂ්ණත්වය</string>
     <string name="temperature_loading">පවතින උෂ්ණත්ව සංවේදක කියවීම...</string>
     <string name="temperature_no_sensors">උෂ්ණත්ව කියවීම් නොමැත. නැතිවූ සංවේදක කිසිවිටක ශුන්‍ය ලෙස නොපෙන්වයි.</string>
     <string name="temperature_framework">Android තාප සංවේදක</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">තාප වසා දැමීමේ තත්ත්වය</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">සම</string>
+    <string name="temperature_type_skin">දුරකථනයේ පිටත ආවරණය</string>
     <string name="temperature_type_usb">USB වරාය</string>
     <string name="temperature_type_radio">රේඩියෝ බල ඇම්ප්ලිෆයර්</string>
     <string name="temperature_type_npu">NPU</string>

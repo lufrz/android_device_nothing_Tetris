@@ -8,8 +8,8 @@
     <string name="battery_health">Sănătatea bateriei</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Tensiune</string>
-    <string name="battery_current">Curent</string>
-    <string name="battery_charge">Taxa rămasă</string>
+    <string name="battery_current">Curent electric</string>
+    <string name="battery_charge">Sarcină electrică rămasă</string>
     <string name="battery_about">Despre aceste lecturi</string>
     <string name="battery_about_summary">Valorile sunt raportate de Android și depind de suportul șoferului. Curentul pozitiv înseamnă încărcare; curent negativ înseamnă descărcare. Încărcarea rămasă nu este capacitatea completă a bateriei. Sănătatea este starea raportată de Android, nu o măsurătoare a uzurii bateriei.</string>
     <string name="battery_unavailable">"Indisponibil"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Despre memorie</string>
     <string name="memory_about_summary">Disponibil RAM include memorie Android poate recupera. Android gestionează automat aplicațiile stocate în cache. Detaliile Swap și zRAM sunt afișate numai atunci când pot fi citite.</string>
     <string name="memory_background_apps">Aplicații de fundal stocate în cache</string>
-    <string name="memory_clean">Curățați aplicațiile de fundal</string>
+    <string name="memory_clean">Opriți aplicațiile de fundal</string>
     <string name="memory_clean_summary">Solicitați ca Android să oprească aplicațiile stocate în cache enumerate mai jos. Sunt excluse aplicațiile active, aplicațiile de sistem, aplicațiile persistente și aplicațiile care partajează un UID.</string>
     <string name="memory_app_summary">%1$s\nAtingeți pentru a solicita o oprire în fundal</string>
     <string name="memory_apps_unavailable">Gestionarea aplicației în fundal nu este disponibilă</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maxim</string>
     <string name="temperature_gpu_max">GPU maxim</string>
     <string name="temperature_battery">Baterie</string>
-    <string name="temperature_skin_max">Maxim de piele</string>
+    <string name="temperature_skin_max">Temperatura maximă a carcasei</string>
     <string name="temperature_loading">Se citesc senzorii de temperatură disponibili...</string>
     <string name="temperature_no_sensors">Nu sunt disponibile valori de temperatură. Senzorii lipsă nu sunt niciodată afișați ca zero.</string>
     <string name="temperature_framework">Android senzori termici</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Starea opririi termice</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Pielea</string>
+    <string name="temperature_type_skin">Carcasa telefonului</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Amplificator de putere radio</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">బ్యాటరీ ఆరోగ్యం</string>
     <string name="battery_temperature">ఉష్ణోగ్రత</string>
     <string name="battery_voltage">వోల్టేజ్</string>
-    <string name="battery_current">ప్రస్తుత</string>
-    <string name="battery_charge">మిగిలిన ఛార్జ్</string>
+    <string name="battery_current">విద్యుత్ ప్రవాహం</string>
+    <string name="battery_charge">బ్యాటరీలో మిగిలిన ఛార్జ్</string>
     <string name="battery_about">ఈ రీడింగుల గురించి</string>
     <string name="battery_about_summary">విలువలు Android ద్వారా నివేదించబడ్డాయి మరియు డ్రైవర్ మద్దతుపై ఆధారపడి ఉంటాయి. పాసిటివ్ కరెంట్ చార్జింగ్ అర్థం; నెగటివ్ కరెంట్ అంటే డిశ్చార్జింగ్ అని అర్థం. మిగిలిన ఛార్జ్ బ్యాటరీ యొక్క పూర్తి సామర్థ్యం కాదు. ఆరోగ్యం అనేది Android ద్వారా నివేదించబడిన స్థితి, బ్యాటరీ వేర్‌ను కొలవడం కాదు.</string>
     <string name="battery_unavailable">"అందుబాటులో లేదు"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">జ్ఞాపకశక్తి గురించి</string>
     <string name="memory_about_summary">అందుబాటులో ఉన్న RAM మెమరీని కలిగి ఉంటుంది Androidని తిరిగి క్లెయిమ్ చేసుకోవచ్చు. Android కాష్ చేసిన యాప్‌లను స్వయంచాలకంగా నిర్వహిస్తుంది. స్వాప్ మరియు zRAM వివరాలు చదవగలిగేటప్పుడు మాత్రమే చూపబడతాయి.</string>
     <string name="memory_background_apps">కాష్ చేసిన బ్యాక్‌గ్రౌండ్ యాప్‌లు</string>
-    <string name="memory_clean">బ్యాక్‌గ్రౌండ్ యాప్‌లను క్లీన్ చేయండి</string>
+    <string name="memory_clean">బ్యాక్‌గ్రౌండ్ యాప్‌లను ఆపండి</string>
     <string name="memory_clean_summary">దిగువ జాబితా చేయబడిన కాష్ చేసిన యాప్‌లను Android ఆపమని అభ్యర్థించండి. యాక్టివ్ యాప్‌లు, సిస్టమ్ యాప్‌లు, నిరంతర యాప్‌లు మరియు UIDని షేర్ చేసే యాప్‌లు మినహాయించబడ్డాయి.</string>
     <string name="memory_app_summary">%1$s\n బ్యాక్‌గ్రౌండ్ స్టాప్‌ని అభ్యర్థించడానికి నొక్కండి</string>
     <string name="memory_apps_unavailable">నేపథ్య యాప్ నిర్వహణ అందుబాటులో లేదు</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">గరిష్టంగా CPU</string>
     <string name="temperature_gpu_max">గరిష్టంగా GPU</string>
     <string name="temperature_battery">బ్యాటరీ</string>
-    <string name="temperature_skin_max">చర్మం గరిష్టంగా</string>
+    <string name="temperature_skin_max">కవచం గరిష్ట ఉష్ణోగ్రత</string>
     <string name="temperature_loading">అందుబాటులో ఉన్న ఉష్ణోగ్రత సెన్సార్‌లను చదువుతోంది...</string>
     <string name="temperature_no_sensors">ఉష్ణోగ్రత రీడింగ్‌లు అందుబాటులో లేవు. మిస్సింగ్ సెన్సార్‌లు ఎప్పుడూ సున్నాగా చూపబడవు.</string>
     <string name="temperature_framework">Android థర్మల్ సెన్సార్లు</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">థర్మల్ షట్‌డౌన్ స్థితి</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">చర్మం</string>
+    <string name="temperature_type_skin">ఫోన్ బాహ్య కవచం</string>
     <string name="temperature_type_usb">USB పోర్ట్</string>
     <string name="temperature_type_radio">రేడియో పవర్ యాంప్లిఫైయర్</string>
     <string name="temperature_type_npu">NPU</string>

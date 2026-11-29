@@ -8,8 +8,8 @@
     <string name="battery_health">बैटरी स्वास्थ्य</string>
     <string name="battery_temperature">तापमान</string>
     <string name="battery_voltage">वोल्टेज</string>
-    <string name="battery_current">वर्तमान</string>
-    <string name="battery_charge">शेष प्रभार</string>
+    <string name="battery_current">विद्युत धारा</string>
+    <string name="battery_charge">बैटरी का शेष चार्ज</string>
     <string name="battery_about">इन रीडिंग के बारे में</string>
     <string name="battery_about_summary">मान Android द्वारा रिपोर्ट किए जाते हैं और ड्राइवर समर्थन पर निर्भर करते हैं। सकारात्मक धारा का अर्थ है चार्ज करना; ऋणात्मक धारा का अर्थ है निर्वहन। शेष चार्ज बैटरी की पूरी क्षमता नहीं है। स्वास्थ्य Android द्वारा रिपोर्ट की गई स्थिति है, बैटरी ख़राब होने का माप नहीं।</string>
     <string name="battery_unavailable">"मौजूद नहीं है"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">स्मृति के बारे में</string>
     <string name="memory_about_summary">उपलब्ध RAM में मेमोरी शामिल है Android को पुनः प्राप्त किया जा सकता है। Android कैश्ड ऐप्स को स्वचालित रूप से प्रबंधित करता है। स्वैप और zRAM विवरण केवल पढ़ने योग्य होने पर ही दिखाए जाते हैं।</string>
     <string name="memory_background_apps">कैश्ड पृष्ठभूमि ऐप्स</string>
-    <string name="memory_clean">बैकग्राउंड ऐप्स साफ़ करें</string>
+    <string name="memory_clean">बैकग्राउंड ऐप्स बंद करें</string>
     <string name="memory_clean_summary">अनुरोध है कि Android नीचे सूचीबद्ध कैश्ड ऐप्स को बंद कर दें। सक्रिय ऐप्स, सिस्टम ऐप्स, स्थायी ऐप्स और यूआईडी साझा करने वाले ऐप्स को बाहर रखा गया है।</string>
     <string name="memory_app_summary">%1$s\nबैकग्राउंड स्टॉप का अनुरोध करने के लिए टैप करें</string>
     <string name="memory_apps_unavailable">पृष्ठभूमि ऐप प्रबंधन अनुपलब्ध है</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU अधिकतम</string>
     <string name="temperature_gpu_max">GPU अधिकतम</string>
     <string name="temperature_battery">बैटरी</string>
-    <string name="temperature_skin_max">त्वचा अधिकतम</string>
+    <string name="temperature_skin_max">आवरण का अधिकतम तापमान</string>
     <string name="temperature_loading">उपलब्ध तापमान सेंसर पढ़ रहे हैं...</string>
     <string name="temperature_no_sensors">कोई तापमान रीडिंग उपलब्ध नहीं है। गुम सेंसर को कभी भी शून्य के रूप में नहीं दिखाया जाता है।</string>
     <string name="temperature_framework">Android थर्मल सेंसर</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">थर्मल शटडाउन स्थिति</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">त्वचा</string>
+    <string name="temperature_type_skin">फ़ोन का आवरण</string>
     <string name="temperature_type_usb">USB पोर्ट</string>
     <string name="temperature_type_radio">रेडियो पावर एम्पलीफायर</string>
     <string name="temperature_type_npu">NPU</string>

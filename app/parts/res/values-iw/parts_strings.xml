@@ -8,8 +8,8 @@
     <string name="battery_health">בריאות הסוללה</string>
     <string name="battery_temperature">טמפרטורה</string>
     <string name="battery_voltage">מתח</string>
-    <string name="battery_current">נוכחי</string>
-    <string name="battery_charge">תשלום שנותר</string>
+    <string name="battery_current">זרם חשמלי</string>
+    <string name="battery_charge">מטען הסוללה שנותר</string>
     <string name="battery_about">על הקריאות הללו</string>
     <string name="battery_about_summary">הערכים מדווחים לפי Android ותלויים בתמיכה בנהגים. זרם חיובי פירושו טעינה; זרם שלילי פירושו פריקה. הטעינה הנותרת אינה הקיבולת המלאה של הסוללה. בריאות היא המצב המדווח על ידי Android, לא מדידה של בלאי הסוללה.</string>
     <string name="battery_unavailable">"לא זמין"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">לגבי זיכרון</string>
     <string name="memory_about_summary">זמין RAM כולל זיכרון Android יכול להחזיר. Android מנהל אפליקציות שמורות באופן אוטומטי. פרטי החלפה וzRAM מוצגים רק כאשר הם ניתנים לקריאה.</string>
     <string name="memory_background_apps">אפליקציות רקע מאוחסנות במטמון</string>
-    <string name="memory_clean">נקה אפליקציות רקע</string>
+    <string name="memory_clean">עצור אפליקציות ברקע</string>
     <string name="memory_clean_summary">בקש Android לעצור את האפליקציות המאוחסנות במטמון המפורטות למטה. אפליקציות פעילות, אפליקציות מערכת, אפליקציות קבועות ואפליקציות החולקות UID אינן נכללות.</string>
     <string name="memory_app_summary">%1$s\nהקש כדי לבקש עצירה ברקע</string>
     <string name="memory_apps_unavailable">ניהול אפליקציות ברקע אינו זמין</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU מקסימום</string>
     <string name="temperature_gpu_max">GPU מקסימום</string>
     <string name="temperature_battery">סוללה</string>
-    <string name="temperature_skin_max">מקסימום עור</string>
+    <string name="temperature_skin_max">טמפרטורת מעטפת מרבית</string>
     <string name="temperature_loading">קורא את חיישני הטמפרטורה הזמינים...</string>
     <string name="temperature_no_sensors">אין קריאות טמפרטורה זמינות. חיישנים חסרים לעולם אינם מוצגים כאפס.</string>
     <string name="temperature_framework">Android חיישנים תרמיים</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">מצב כיבוי תרמי</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">עור</string>
+    <string name="temperature_type_skin">מעטפת הטלפון</string>
     <string name="temperature_type_usb">יציאת USB</string>
     <string name="temperature_type_radio">מגבר כוח רדיו</string>
     <string name="temperature_type_npu">NPU</string>

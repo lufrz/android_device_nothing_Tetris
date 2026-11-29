@@ -8,8 +8,8 @@
     <string name="battery_health">Iechyd batri</string>
     <string name="battery_temperature">Tymheredd</string>
     <string name="battery_voltage">Foltedd</string>
-    <string name="battery_current">Cyfredol</string>
-    <string name="battery_charge">Tâl sy\'n weddill</string>
+    <string name="battery_current">Cerrynt trydanol</string>
+    <string name="battery_charge">Gwefr y batri sy’n weddill</string>
     <string name="battery_about">Am y darlleniadau hyn</string>
     <string name="battery_about_summary">Mae gwerthoedd yn cael eu hadrodd gan Android ac yn dibynnu ar gefnogaeth gyrrwr. Mae cerrynt cadarnhaol yn golygu codi tâl; mae cerrynt negyddol yn golygu gollwng. Nid yw\'r tâl sy\'n weddill yn gapasiti llawn y batri. Iechyd yw\'r statws a adroddir gan Android, nid mesuriad o draul batri.</string>
     <string name="battery_unavailable">Ddim ar gael</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Am y cof</string>
     <string name="memory_about_summary">Ar gael RAM yn cynnwys cof Android gall adennill. Mae Android yn rheoli apiau wedi\'u storio yn awtomatig. Dim ond pan fyddant yn ddarllenadwy y dangosir manylion cyfnewid a zRAM.</string>
     <string name="memory_background_apps">Apiau cefndir wedi\'u storio</string>
-    <string name="memory_clean">Glanhau apiau cefndir</string>
+    <string name="memory_clean">Stopiwch apiau cefndir</string>
     <string name="memory_clean_summary">Gofynnwch i Android atal yr apiau sydd wedi\'u storio a restrir isod. Mae apiau gweithredol, apiau system, apiau parhaus ac apiau sy\'n rhannu UID wedi\'u heithrio.</string>
     <string name="memory_app_summary">%1$s\n Tapiwch i ofyn am stop cefndir</string>
     <string name="memory_apps_unavailable">Nid yw rheoli app cefndir ar gael</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU uchafswm</string>
     <string name="temperature_gpu_max">GPU uchafswm</string>
     <string name="temperature_battery">Batri</string>
-    <string name="temperature_skin_max">Uchafswm y croen</string>
+    <string name="temperature_skin_max">Tymheredd uchaf y casin</string>
     <string name="temperature_loading">Wrth ddarllen y synwyryddion tymheredd sydd ar gael…</string>
     <string name="temperature_no_sensors">Nid oes darlleniadau tymheredd ar gael. Nid yw synwyryddion coll byth yn cael eu dangos fel sero.</string>
     <string name="temperature_framework">Android synwyryddion thermol</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Statws cau i lawr thermol</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Croen</string>
+    <string name="temperature_type_skin">Casin y ffôn</string>
     <string name="temperature_type_usb">USB porthladd</string>
     <string name="temperature_type_radio">Mwyhadur pŵer radio</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">बॅटरी आरोग्य</string>
     <string name="battery_temperature">तापमान</string>
     <string name="battery_voltage">व्होल्टेज</string>
-    <string name="battery_current">चालू</string>
-    <string name="battery_charge">उर्वरित चार्ज</string>
+    <string name="battery_current">विद्युत प्रवाह</string>
+    <string name="battery_charge">बॅटरीचा उर्वरित चार्ज</string>
     <string name="battery_about">या वाचनांबद्दल</string>
     <string name="battery_about_summary">मूल्ये Android द्वारे नोंदवली जातात आणि ड्रायव्हर समर्थनावर अवलंबून असतात. पॉझिटिव्ह करंट म्हणजे चार्जिंग; नकारात्मक प्रवाह म्हणजे डिस्चार्ज करणे. उर्वरित चार्ज ही बॅटरीची पूर्ण क्षमता नाही. आरोग्य ही Android द्वारे नोंदवलेली स्थिती आहे, बॅटरी पोशाखचे मोजमाप नाही.</string>
     <string name="battery_unavailable">"उपलब्ध नाही"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">स्मृती बद्दल</string>
     <string name="memory_about_summary">उपलब्ध RAM मेमरी समाविष्ट आहे Android पुन्हा दावा करू शकते. Android कॅशे केलेले ॲप्स स्वयंचलितपणे व्यवस्थापित करते. स्वॅप आणि zRAM तपशील केवळ वाचनीय असतानाच दाखवले जातात.</string>
     <string name="memory_background_apps">कॅश्ड पार्श्वभूमी ॲप्स</string>
-    <string name="memory_clean">स्वच्छ पार्श्वभूमी ॲप्स</string>
+    <string name="memory_clean">पार्श्वभूमी ॲप्स थांबवा</string>
     <string name="memory_clean_summary">Android खाली सूचीबद्ध केलेले कॅश केलेले ॲप्स थांबवावे ही विनंती. सक्रिय ॲप्स, सिस्टम ॲप्स, पर्सिस्टंट ॲप्स आणि UID शेअर करणारी ॲप्स वगळण्यात आली आहेत.</string>
     <string name="memory_app_summary">%1$s\n पार्श्वभूमी थांबण्याची विनंती करण्यासाठी टॅप करा</string>
     <string name="memory_apps_unavailable">पार्श्वभूमी ॲप व्यवस्थापन अनुपलब्ध आहे</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU कमाल</string>
     <string name="temperature_gpu_max">GPU कमाल</string>
     <string name="temperature_battery">बॅटरी</string>
-    <string name="temperature_skin_max">त्वचा जास्तीत जास्त</string>
+    <string name="temperature_skin_max">आवरणाचे कमाल तापमान</string>
     <string name="temperature_loading">उपलब्ध तापमान सेन्सर वाचत आहे...</string>
     <string name="temperature_no_sensors">कोणतेही तापमान रीडिंग उपलब्ध नाही. गहाळ सेन्सर कधीही शून्य म्हणून दाखवले जात नाहीत.</string>
     <string name="temperature_framework">Android थर्मल सेन्सर्स</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">थर्मल शटडाउन स्थिती</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">त्वचा</string>
+    <string name="temperature_type_skin">फोनचे आवरण</string>
     <string name="temperature_type_usb">USB पोर्ट</string>
     <string name="temperature_type_radio">रेडिओ पॉवर ॲम्प्लीफायर</string>
     <string name="temperature_type_npu">NPU</string>

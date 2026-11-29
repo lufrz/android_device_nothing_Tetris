@@ -8,8 +8,8 @@
     <string name="battery_health">Tình trạng pin</string>
     <string name="battery_temperature">Nhiệt độ</string>
     <string name="battery_voltage">Điện áp</string>
-    <string name="battery_current">hiện tại</string>
-    <string name="battery_charge">Phí còn lại</string>
+    <string name="battery_current">Dòng điện</string>
+    <string name="battery_charge">Điện tích còn lại của pin</string>
     <string name="battery_about">Về những bài đọc này</string>
     <string name="battery_about_summary">Các giá trị được báo cáo theo Android và phụ thuộc vào sự hỗ trợ của trình điều khiển. Dòng điện dương có nghĩa là đang sạc; dòng điện âm có nghĩa là phóng điện. Lượng pin còn lại không phải là dung lượng tối đa của pin. Sức khỏe là trạng thái được báo cáo bởi Android, không phải là thước đo độ hao mòn của pin.</string>
     <string name="battery_unavailable">"Không có sẵn"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Về bộ nhớ</string>
     <string name="memory_about_summary">Có sẵn RAM bao gồm bộ nhớ Android có thể lấy lại. Android tự động quản lý các ứng dụng được lưu trong bộ nhớ đệm. Chi tiết hoán đổi và zRAM chỉ được hiển thị khi có thể đọc được.</string>
     <string name="memory_background_apps">Ứng dụng nền được lưu trong bộ nhớ đệm</string>
-    <string name="memory_clean">Làm sạch ứng dụng nền</string>
+    <string name="memory_clean">Dừng ứng dụng nền</string>
     <string name="memory_clean_summary">Yêu cầu Android dừng các ứng dụng được lưu trong bộ nhớ đệm được liệt kê bên dưới. Các ứng dụng đang hoạt động, ứng dụng hệ thống, ứng dụng liên tục và ứng dụng chia sẻ UID đều bị loại trừ.</string>
     <string name="memory_app_summary">%1$s\nNhấn để yêu cầu dừng ở chế độ nền</string>
     <string name="memory_apps_unavailable">Quản lý ứng dụng nền không khả dụng</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU tối đa</string>
     <string name="temperature_gpu_max">GPU tối đa</string>
     <string name="temperature_battery">Pin</string>
-    <string name="temperature_skin_max">Da tối đa</string>
+    <string name="temperature_skin_max">Nhiệt độ vỏ cao nhất</string>
     <string name="temperature_loading">Đọc các cảm biến nhiệt độ có sẵn…</string>
     <string name="temperature_no_sensors">Không có chỉ số nhiệt độ có sẵn. Cảm biến bị thiếu không bao giờ được hiển thị bằng 0.</string>
     <string name="temperature_framework">Android cảm biến nhiệt</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Trạng thái tắt nhiệt</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">da</string>
+    <string name="temperature_type_skin">Vỏ điện thoại</string>
     <string name="temperature_type_usb">cổng USB</string>
     <string name="temperature_type_radio">Bộ khuếch đại công suất vô tuyến</string>
     <string name="temperature_type_npu">NPU</string>

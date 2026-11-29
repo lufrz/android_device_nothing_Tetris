@@ -8,8 +8,8 @@
     <string name="battery_health">电池健康状况</string>
     <string name="battery_temperature">温度</string>
     <string name="battery_voltage">电压</string>
-    <string name="battery_current">当前</string>
-    <string name="battery_charge">剩余电量</string>
+    <string name="battery_current">电流</string>
+    <string name="battery_charge">电池剩余电荷量</string>
     <string name="battery_about">关于这些读物</string>
     <string name="battery_about_summary">值由 Android 报告并取决于驱动程序支持。正电流表示充电；负电流意味着放电。剩余电量并非电池的全部容量。健康状况是Android报告的状态，而不是电池磨损的衡量标准。</string>
     <string name="battery_unavailable">"无法使用"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">关于内存</string>
     <string name="memory_about_summary">可用的RAM包括可以回收的内存Android。 Android 自动管理缓存的应用程序。交换和zRAM详细信息仅在可读时显示。</string>
     <string name="memory_background_apps">缓存的后台应用程序</string>
-    <string name="memory_clean">清理后台应用程序</string>
+    <string name="memory_clean">停止后台应用程序</string>
     <string name="memory_clean_summary">请求Android停止下面列出的缓存应用程序。不包括活动应用程序、系统应用程序、持久性应用程序和共享 UID 的应用程序。</string>
     <string name="memory_app_summary">%1$s\n点击请求后台停止</string>
     <string name="memory_apps_unavailable">后台应用管理不可用</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU最大</string>
     <string name="temperature_gpu_max">GPU最大</string>
     <string name="temperature_battery">电池</string>
-    <string name="temperature_skin_max">皮肤最大</string>
+    <string name="temperature_skin_max">外壳最高温度</string>
     <string name="temperature_loading">读取可用的温度传感器...</string>
     <string name="temperature_no_sensors">没有可用的温度读数。丢失的传感器永远不会显示为零。</string>
     <string name="temperature_framework">Android 热传感器</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">热关断状态</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">皮肤</string>
+    <string name="temperature_type_skin">手机外壳</string>
     <string name="temperature_type_usb">USB端口</string>
     <string name="temperature_type_radio">无线电功率放大器</string>
     <string name="temperature_type_npu">NPU</string>

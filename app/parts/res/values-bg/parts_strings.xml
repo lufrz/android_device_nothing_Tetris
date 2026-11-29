@@ -8,8 +8,8 @@
     <string name="battery_health">Здраве на батерията</string>
     <string name="battery_temperature">Температура</string>
     <string name="battery_voltage">Напрежение</string>
-    <string name="battery_current">Текущ</string>
-    <string name="battery_charge">Оставащ заряд</string>
+    <string name="battery_current">Електрически ток</string>
+    <string name="battery_charge">Оставащ заряд на батерията</string>
     <string name="battery_about">За тези четения</string>
     <string name="battery_about_summary">Стойностите се отчитат с Android и зависят от поддръжката на драйвера. Положителен ток означава зареждане; отрицателен ток означава разреждане. Оставащият заряд не е пълният капацитет на батерията. Здравето е състоянието, докладвано от Android, а не измерване на износването на батерията.</string>
     <string name="battery_unavailable">"Не е налице"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">За паметта</string>
     <string name="memory_about_summary">Наличната RAM включва памет Android може да се възстанови. Android управлява автоматично кешираните приложения. Детайлите за размяна и zRAM се показват само когато са четливи.</string>
     <string name="memory_background_apps">Кеширани фонови приложения</string>
-    <string name="memory_clean">Изчистване на фонови приложения</string>
+    <string name="memory_clean">Спрете фоновите приложения</string>
     <string name="memory_clean_summary">Поискайте Android да спре кешираните приложения, изброени по-долу. Активните приложения, системните приложения, постоянните приложения и приложенията, споделящи UID, са изключени.</string>
     <string name="memory_app_summary">%1$s\nДокоснете, за да заявите спиране на заден план</string>
     <string name="memory_apps_unavailable">Управлението на фоновото приложение не е налично</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU максимум</string>
     <string name="temperature_gpu_max">GPU максимум</string>
     <string name="temperature_battery">Батерия</string>
-    <string name="temperature_skin_max">Максимална кожа</string>
+    <string name="temperature_skin_max">Максимална температура на корпуса</string>
     <string name="temperature_loading">Четене на наличните температурни сензори...</string>
     <string name="temperature_no_sensors">Няма налични температурни показания. Липсващите сензори никога не се показват като нула.</string>
     <string name="temperature_framework">Android термични сензори</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Статус на термично изключване</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">кожа</string>
+    <string name="temperature_type_skin">Корпус на телефона</string>
     <string name="temperature_type_usb">USB порт</string>
     <string name="temperature_type_radio">Радио усилвател на мощност</string>
     <string name="temperature_type_npu">NPU</string>

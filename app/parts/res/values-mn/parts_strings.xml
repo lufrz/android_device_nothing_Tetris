@@ -8,8 +8,8 @@
     <string name="battery_health">Батерейны эрүүл мэнд</string>
     <string name="battery_temperature">Температур</string>
     <string name="battery_voltage">Хүчдэл</string>
-    <string name="battery_current">Одоогийн</string>
-    <string name="battery_charge">Үлдсэн төлбөр</string>
+    <string name="battery_current">Цахилгаан гүйдэл</string>
+    <string name="battery_charge">Батарейн үлдсэн цэнэг</string>
     <string name="battery_about">Эдгээр уншлагын талаар</string>
     <string name="battery_about_summary">Утгыг Android-ээр мэдээлэх ба жолоочийн дэмжлэгээс хамаарна. Эерэг гүйдэл гэдэг нь цэнэглэх гэсэн үг; сөрөг гүйдэл гэдэг нь цэнэггүй гэсэн үг. Үлдсэн цэнэг нь батерейны бүрэн хүчин чадал биш юм. Эрүүл мэнд нь Android-ийн мэдээлсэн төлөв бөгөөд батерейны элэгдлийн хэмжүүр биш юм.</string>
     <string name="battery_unavailable">"Байхгүй"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Санах ойн тухай</string>
     <string name="memory_about_summary">Боломжтой RAM-д Android сэргээх боломжтой санах ой багтсан. Android нь кэшд хадгалагдсан програмуудыг автоматаар удирддаг. Swap болон zRAM дэлгэрэнгүй мэдээллийг унших боломжтой үед л харуулна.</string>
     <string name="memory_background_apps">Кэш хийсэн дэвсгэр програмууд</string>
-    <string name="memory_clean">Арын дэвсгэр програмуудыг цэвэрлэх</string>
+    <string name="memory_clean">Арын дэвсгэр програмуудыг зогсоо</string>
     <string name="memory_clean_summary">Android доор жагсаасан кэштэй програмуудыг зогсоохыг хүснэ үү. Идэвхтэй програмууд, системийн програмууд, байнгын програмууд болон UID-г хуваалцаж буй програмууд хамаарахгүй.</string>
     <string name="memory_app_summary">%1$s\nАрын зогсолтыг хүсэхийн тулд товшино уу</string>
     <string name="memory_apps_unavailable">Арын програмын менежмент боломжгүй байна</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU дээд тал нь</string>
     <string name="temperature_gpu_max">GPU дээд тал нь</string>
     <string name="temperature_battery">Батерей</string>
-    <string name="temperature_skin_max">Арьсны дээд хэмжээ</string>
+    <string name="temperature_skin_max">Их биеийн хамгийн өндөр температур</string>
     <string name="temperature_loading">Боломжтой температур мэдрэгчийг уншиж байна...</string>
     <string name="temperature_no_sensors">Температурын заалт байхгүй байна. Алга болсон мэдрэгчийг хэзээ ч тэг байдлаар харуулахгүй.</string>
     <string name="temperature_framework">Android дулаан мэдрэгч</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Дулааны унтрах байдал</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Арьс</string>
+    <string name="temperature_type_skin">Утасны их бие</string>
     <string name="temperature_type_usb">USB порт</string>
     <string name="temperature_type_radio">Радио цахилгаан өсгөгч</string>
     <string name="temperature_type_npu">NPU</string>

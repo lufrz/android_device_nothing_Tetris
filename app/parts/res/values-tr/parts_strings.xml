@@ -8,8 +8,8 @@
     <string name="battery_health">Pil sağlığı</string>
     <string name="battery_temperature">Sıcaklık</string>
     <string name="battery_voltage">Gerilim</string>
-    <string name="battery_current">Mevcut</string>
-    <string name="battery_charge">Kalan ücret</string>
+    <string name="battery_current">Elektrik akımı</string>
+    <string name="battery_charge">Kalan pil yükü</string>
     <string name="battery_about">Bu okumalar hakkında</string>
     <string name="battery_about_summary">Değerler Android ile raporlanır ve sürücü desteğine bağlıdır. Pozitif akım şarj anlamına gelir; Negatif akım boşaltma anlamına gelir. Kalan şarj pilin tam kapasitesi değildir. Sağlık, pil aşınmasının ölçümü değil, Android tarafından bildirilen durumdur.</string>
     <string name="battery_unavailable">"Kullanılamıyor"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Bellek hakkında</string>
     <string name="memory_about_summary">Mevcut RAM, Android\'in geri kazanabileceği hafızayı içerir. Android önbelleğe alınan uygulamaları otomatik olarak yönetir. Değiştirme ve zRAM ayrıntıları yalnızca okunabilir olduğunda gösterilir.</string>
     <string name="memory_background_apps">Önbelleğe alınmış arka plan uygulamaları</string>
-    <string name="memory_clean">Arka plan uygulamalarını temizleyin</string>
+    <string name="memory_clean">Arka plan uygulamalarını durdur</string>
     <string name="memory_clean_summary">Aşağıda listelenen önbelleğe alınmış uygulamaları Android durdurmasını isteyin. Etkin uygulamalar, sistem uygulamaları, kalıcı uygulamalar ve UID\'yi paylaşan uygulamalar hariç tutulur.</string>
     <string name="memory_app_summary">%1$s\nArka planda durdurma istemek için dokunun</string>
     <string name="memory_apps_unavailable">Arka planda uygulama yönetimi kullanılamıyor</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimum</string>
     <string name="temperature_gpu_max">GPU maksimum</string>
     <string name="temperature_battery">Pil</string>
-    <string name="temperature_skin_max">Maksimum cilt</string>
+    <string name="temperature_skin_max">En yüksek kasa sıcaklığı</string>
     <string name="temperature_loading">Mevcut sıcaklık sensörleri okunuyor…</string>
     <string name="temperature_no_sensors">Sıcaklık okuması mevcut değil. Eksik sensörler hiçbir zaman sıfır olarak gösterilmez.</string>
     <string name="temperature_framework">Android termal sensörler</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termal kapatma durumu</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Cilt</string>
+    <string name="temperature_type_skin">Telefon kasası</string>
     <string name="temperature_type_usb">USB bağlantı noktası</string>
     <string name="temperature_type_radio">Radyo güç amplifikatörü</string>
     <string name="temperature_type_npu">NPU</string>

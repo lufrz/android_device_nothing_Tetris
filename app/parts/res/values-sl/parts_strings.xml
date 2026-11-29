@@ -8,8 +8,8 @@
     <string name="battery_health">Zdravje baterije</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Napetost</string>
-    <string name="battery_current">Trenutno</string>
-    <string name="battery_charge">Preostala polnitev</string>
+    <string name="battery_current">Električni tok</string>
+    <string name="battery_charge">Preostali naboj baterije</string>
     <string name="battery_about">O teh branjih</string>
     <string name="battery_about_summary">Vrednosti so prikazane z Android in so odvisne od podpore gonilnika. Pozitivni tok pomeni polnjenje; negativni tok pomeni praznjenje. Preostala napolnjenost ni polna zmogljivost baterije. Zdravje je stanje, ki ga poroča Android, in ne meritev obrabe baterije.</string>
     <string name="battery_unavailable">"Ni na voljo"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">O spominu</string>
     <string name="memory_about_summary">Razpoložljivo RAM vključuje pomnilnik Android, ki ga je mogoče pridobiti nazaj. Android samodejno upravlja predpomnjene aplikacije. Zamenjaj in podrobnosti zRAM so prikazane le, če so berljive.</string>
     <string name="memory_background_apps">Predpomnjene aplikacije v ozadju</string>
-    <string name="memory_clean">Očistite aplikacije v ozadju</string>
+    <string name="memory_clean">Ustavi aplikacije v ozadju</string>
     <string name="memory_clean_summary">Zahtevajte, da Android zaustavi predpomnjene aplikacije, navedene spodaj. Aktivne aplikacije, sistemske aplikacije, obstojne aplikacije in aplikacije, ki si delijo UID, so izključene.</string>
     <string name="memory_app_summary">%1$s\nTapnite, če želite zahtevati postanek v ozadju</string>
     <string name="memory_apps_unavailable">Upravljanje aplikacij v ozadju ni na voljo</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU največ</string>
     <string name="temperature_gpu_max">GPU največ</string>
     <string name="temperature_battery">Baterija</string>
-    <string name="temperature_skin_max">Maksimalna koža</string>
+    <string name="temperature_skin_max">Najvišja temperatura ohišja</string>
     <string name="temperature_loading">Branje razpoložljivih temperaturnih senzorjev ...</string>
     <string name="temperature_no_sensors">Odčitki temperature niso na voljo. Manjkajoči senzorji niso nikoli prikazani kot nič.</string>
     <string name="temperature_framework">Android toplotni senzorji</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Stanje toplotne zaustavitve</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">koža</string>
+    <string name="temperature_type_skin">Ohišje telefona</string>
     <string name="temperature_type_usb">vrata USB</string>
     <string name="temperature_type_radio">Radijski ojačevalnik moči</string>
     <string name="temperature_type_npu">NPU</string>

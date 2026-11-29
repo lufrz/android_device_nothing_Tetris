@@ -8,8 +8,8 @@
     <string name="battery_health">பேட்டரி ஆரோக்கியம்</string>
     <string name="battery_temperature">வெப்பநிலை</string>
     <string name="battery_voltage">மின்னழுத்தம்</string>
-    <string name="battery_current">தற்போதைய</string>
-    <string name="battery_charge">மீதமுள்ள கட்டணம்</string>
+    <string name="battery_current">மின்னோட்டம்</string>
+    <string name="battery_charge">மீதமுள்ள பேட்டரி மின்னூட்டம்</string>
     <string name="battery_about">இந்த வாசிப்புகளைப் பற்றி</string>
     <string name="battery_about_summary">மதிப்புகள் Android ஆல் தெரிவிக்கப்படுகின்றன மற்றும் இயக்கி ஆதரவைப் பொறுத்தது. பாசிடிவ் கரண்ட் என்றால் சார்ஜிங்; எதிர்மறை மின்னோட்டம் என்பது வெளியேற்றம். மீதமுள்ள சார்ஜ் பேட்டரியின் முழு திறன் அல்ல. ஆரோக்கியம் என்பது Android ஆல் அறிக்கையிடப்பட்ட நிலை, பேட்டரி தேய்மானத்தின் அளவீடு அல்ல.</string>
     <string name="battery_unavailable">"கிடைக்கவில்லை"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">நினைவகம் பற்றி</string>
     <string name="memory_about_summary">கிடைக்கும் RAM நினைவகத்தை உள்ளடக்கியது Android மீட்டெடுக்க முடியும். Android தற்காலிக சேமிப்பில் உள்ள பயன்பாடுகளை தானாகவே நிர்வகிக்கிறது. ஸ்வாப் மற்றும் zRAM விவரங்கள் படிக்கக்கூடிய போது மட்டுமே காட்டப்படும்.</string>
     <string name="memory_background_apps">கேச் செய்யப்பட்ட பின்னணி பயன்பாடுகள்</string>
-    <string name="memory_clean">பின்னணி பயன்பாடுகளை சுத்தம் செய்யவும்</string>
+    <string name="memory_clean">பின்னணி பயன்பாடுகளை நிறுத்து</string>
     <string name="memory_clean_summary">கீழே பட்டியலிடப்பட்டுள்ள தற்காலிகச் சேமிப்பு பயன்பாடுகளை Android நிறுத்துமாறு கோரவும். செயலில் உள்ள ஆப்ஸ், சிஸ்டம் ஆப்ஸ், நிரந்தர ஆப்ஸ் மற்றும் யுஐடியைப் பகிரும் ஆப்ஸ் ஆகியவை விலக்கப்பட்டுள்ளன.</string>
     <string name="memory_app_summary">%1$s\nபின்னணி நிறுத்தத்தைக் கோர, தட்டவும்</string>
     <string name="memory_apps_unavailable">பின்னணி ஆப்ஸ் நிர்வாகம் கிடைக்கவில்லை</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU அதிகபட்சம்</string>
     <string name="temperature_gpu_max">GPU அதிகபட்சம்</string>
     <string name="temperature_battery">பேட்டரி</string>
-    <string name="temperature_skin_max">தோல் அதிகபட்சம்</string>
+    <string name="temperature_skin_max">உறையின் அதிகபட்ச வெப்பநிலை</string>
     <string name="temperature_loading">கிடைக்கக்கூடிய வெப்பநிலை உணரிகளைப் படிக்கிறது…</string>
     <string name="temperature_no_sensors">வெப்பநிலை அளவீடுகள் எதுவும் இல்லை. விடுபட்ட சென்சார்கள் பூஜ்ஜியமாகக் காட்டப்படாது.</string>
     <string name="temperature_framework">Android வெப்ப உணரிகள்</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">வெப்ப பணிநிறுத்தம் நிலை</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">தோல்</string>
+    <string name="temperature_type_skin">தொலைபேசி உறை</string>
     <string name="temperature_type_usb">USB போர்ட்</string>
     <string name="temperature_type_radio">ரேடியோ பவர் பெருக்கி</string>
     <string name="temperature_type_npu">NPU</string>

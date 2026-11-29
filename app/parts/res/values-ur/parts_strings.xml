@@ -8,8 +8,8 @@
     <string name="battery_health">بیٹری کی صحت</string>
     <string name="battery_temperature">درجہ حرارت</string>
     <string name="battery_voltage">وولٹیج</string>
-    <string name="battery_current">کرنٹ</string>
-    <string name="battery_charge">باقی چارج</string>
+    <string name="battery_current">برقی رو</string>
+    <string name="battery_charge">بیٹری کا باقی چارج</string>
     <string name="battery_about">ان ریڈنگز کے بارے میں</string>
     <string name="battery_about_summary">قدریں Android کے حساب سے رپورٹ کی جاتی ہیں اور ڈرائیور سپورٹ پر منحصر ہوتی ہیں۔ مثبت کرنٹ کا مطلب ہے چارج کرنا۔ منفی کرنٹ کا مطلب ہے خارج ہونا۔ باقی چارج بیٹری کی پوری صلاحیت نہیں ہے۔ صحت Android کے ذریعے رپورٹ کی گئی حیثیت ہے، بیٹری کے پہننے کی پیمائش نہیں۔</string>
     <string name="battery_unavailable">"غیر دستیاب"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">یادداشت کے بارے میں</string>
     <string name="memory_about_summary">دستیاب RAM میں میموری شامل ہے Android دوبارہ دعوی کر سکتے ہیں۔ Android کیش کردہ ایپس کا خود بخود انتظام کرتا ہے۔ تبادلہ اور zRAM تفصیلات صرف پڑھنے کے قابل ہونے پر دکھائی جاتی ہیں۔</string>
     <string name="memory_background_apps">کیشڈ بیک گراؤنڈ ایپس</string>
-    <string name="memory_clean">پس منظر کی ایپس کو صاف کریں۔</string>
+    <string name="memory_clean">بیک گراؤنڈ ایپس کو روکیں۔</string>
     <string name="memory_clean_summary">درخواست کریں کہ Android نیچے درج کیش کردہ ایپس کو روک دیں۔ فعال ایپس، سسٹم ایپس، مستقل ایپس اور UID کا اشتراک کرنے والی ایپس کو خارج کر دیا گیا ہے۔</string>
     <string name="memory_app_summary">%1$s\n بیک گراؤنڈ اسٹاپ کی درخواست کرنے کے لیے تھپتھپائیں۔</string>
     <string name="memory_apps_unavailable">پس منظر ایپ کا انتظام دستیاب نہیں ہے۔</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU زیادہ سے زیادہ</string>
     <string name="temperature_gpu_max">GPU زیادہ سے زیادہ</string>
     <string name="temperature_battery">بیٹری</string>
-    <string name="temperature_skin_max">جلد زیادہ سے زیادہ</string>
+    <string name="temperature_skin_max">بیرونی خول کا زیادہ سے زیادہ درجۂ حرارت</string>
     <string name="temperature_loading">دستیاب درجہ حرارت کے سینسر پڑھ رہے ہیں…</string>
     <string name="temperature_no_sensors">درجہ حرارت کی کوئی ریڈنگ دستیاب نہیں ہے۔ غائب سینسرز کو کبھی بھی صفر کے طور پر نہیں دکھایا جاتا ہے۔</string>
     <string name="temperature_framework">Android تھرمل سینسرز</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">تھرمل بند کی حیثیت</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">جلد</string>
+    <string name="temperature_type_skin">فون کا بیرونی خول</string>
     <string name="temperature_type_usb">USB پورٹ</string>
     <string name="temperature_type_radio">ریڈیو پاور یمپلیفائر</string>
     <string name="temperature_type_npu">NPU</string>

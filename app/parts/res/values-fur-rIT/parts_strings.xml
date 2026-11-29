@@ -8,8 +8,8 @@
     <string name="battery_health">Salût de baterie</string>
     <string name="battery_temperature">Temperadure</string>
     <string name="battery_voltage">Tension</string>
-    <string name="battery_current">Corint</string>
-    <string name="battery_charge">Cjarie che e reste</string>
+    <string name="battery_current">Corint eletriche</string>
+    <string name="battery_charge">Cjarie de batarie che e reste</string>
     <string name="battery_about">A rivuart di chestis leturis</string>
     <string name="battery_about_summary">I valôrs a son segnalâts di Android e a dipendin dal supuart dal condutôr. Corint positive e vûl dî cjaricâ; corint negative e vûl dî discharge. La cjarie che e reste no je la capacitât plene de baterie. La salût e je il stât segnalât di Android, no une misure dal consum de baterie.</string>
     <string name="battery_unavailable">No disponibil</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">A rivuart de memorie</string>
     <string name="memory_about_summary">Disponibil RAM al inclût memorie Android si pues recuperâ. Android al gjestis lis aplicazions memorizadis in mût automatic. I detais Swap e zRAM a son mostrâts dome cuant che a son lesibii.</string>
     <string name="memory_background_apps">Aplicazions di sfont memorizadis</string>
-    <string name="memory_clean">Netâ lis aplicazions di sfont</string>
+    <string name="memory_clean">Fermâ lis aplicazions di sfont</string>
     <string name="memory_clean_summary">Domandi che Android al fermi lis aplicazions cache elencadis sot. Lis aplicazions ativis, lis aplicazions dal sisteme, lis aplicazions persistentis e lis aplicazions che a condividin un UID a son esclududis.</string>
     <string name="memory_app_summary">%1$s\nTocje par domandâ une fermade di sfont</string>
     <string name="memory_apps_unavailable">La gjestion des aplicazions di sfont no je disponibile</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU massim</string>
     <string name="temperature_gpu_max">GPU massim</string>
     <string name="temperature_battery">Batarie</string>
-    <string name="temperature_skin_max">Massim de piel</string>
+    <string name="temperature_skin_max">Temperadure massime de scocje</string>
     <string name="temperature_loading">Leint i sensôrs di temperadure disponibii...</string>
     <string name="temperature_no_sensors">Nissune leture de temperadure e je disponibile. I sensôrs mancjants no son mai mostrâts come zero.</string>
     <string name="temperature_framework">Android sensôrs termics</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Stat di arrêt termic</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Piel</string>
+    <string name="temperature_type_skin">Scocje dal telefon</string>
     <string name="temperature_type_usb">USB puarte</string>
     <string name="temperature_type_radio">Amplificadôr di fuarce radio</string>
     <string name="temperature_type_npu">NPU</string>

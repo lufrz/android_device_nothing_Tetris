@@ -8,8 +8,8 @@
     <string name="battery_health">ბატარეის ჯანმრთელობა</string>
     <string name="battery_temperature">ტემპერატურა</string>
     <string name="battery_voltage">ძაბვა</string>
-    <string name="battery_current">მიმდინარე</string>
-    <string name="battery_charge">დარჩენილი გადასახადი</string>
+    <string name="battery_current">ელექტრული დენი</string>
+    <string name="battery_charge">ბატარეის დარჩენილი მუხტი</string>
     <string name="battery_about">ამ წაკითხვის შესახებ</string>
     <string name="battery_about_summary">მნიშვნელობები მოხსენებულია Android-ით და დამოკიდებულია მძღოლის მხარდაჭერაზე. დადებითი დენი ნიშნავს დატენვას; უარყოფითი დენი ნიშნავს გამონადენს. დარჩენილი დამუხტვა არ არის ბატარეის სრული სიმძლავრე. ჯანმრთელობა არის Android მიერ მოხსენებული სტატუსი და არა ბატარეის ცვეთა გაზომვა.</string>
     <string name="battery_unavailable">"მიუწვდომელი"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">მეხსიერების შესახებ</string>
     <string name="memory_about_summary">ხელმისაწვდომია RAM მოიცავს მეხსიერებას, Android შეიძლება დაიბრუნოს. Android ავტომატურად მართავს ქეშ აპებს. Swap და zRAM დეტალები ნაჩვენებია მხოლოდ წაკითხვის შემთხვევაში.</string>
     <string name="memory_background_apps">ქეშირებული ფონური აპები</string>
-    <string name="memory_clean">გაასუფთავეთ ფონის აპლიკაციები</string>
+    <string name="memory_clean">შეაჩერე ფონური აპლიკაციები</string>
     <string name="memory_clean_summary">მოითხოვეთ, რომ Android შეაჩეროთ ქვემოთ ჩამოთვლილი ქეშირებული აპები. აქტიური აპები, სისტემური აპები, მუდმივი აპები და UID-ის გაზიარების აპები გამორიცხულია.</string>
     <string name="memory_app_summary">%1$s\nშეეხეთ ფონური გაჩერების მოთხოვნით</string>
     <string name="memory_apps_unavailable">ფონური აპების მართვა მიუწვდომელია</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU მაქსიმუმ</string>
     <string name="temperature_gpu_max">GPU მაქსიმუმ</string>
     <string name="temperature_battery">ბატარეა</string>
-    <string name="temperature_skin_max">კანის მაქსიმუმი</string>
+    <string name="temperature_skin_max">კორპუსის მაქსიმალური ტემპერატურა</string>
     <string name="temperature_loading">ხელმისაწვდომი ტემპერატურის სენსორების კითხვა…</string>
     <string name="temperature_no_sensors">ტემპერატურის მაჩვენებლები ხელმისაწვდომი არ არის. დაკარგული სენსორები არასოდეს არის ნაჩვენები როგორც ნული.</string>
     <string name="temperature_framework">Android თერმული სენსორები</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">თერმული გამორთვის სტატუსი</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">კანი</string>
+    <string name="temperature_type_skin">ტელეფონის კორპუსი</string>
     <string name="temperature_type_usb">USB პორტი</string>
     <string name="temperature_type_radio">რადიო დენის გამაძლიერებელი</string>
     <string name="temperature_type_npu">NPU</string>

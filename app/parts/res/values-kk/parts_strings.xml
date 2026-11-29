@@ -8,8 +8,8 @@
     <string name="battery_health">Батарея денсаулығы</string>
     <string name="battery_temperature">Температура</string>
     <string name="battery_voltage">Кернеу</string>
-    <string name="battery_current">Ағымдағы</string>
-    <string name="battery_charge">Қалған заряд</string>
+    <string name="battery_current">Электр тогы</string>
+    <string name="battery_charge">Батареяның қалған заряды</string>
     <string name="battery_about">Бұл оқулар туралы</string>
     <string name="battery_about_summary">Мәндер Android арқылы хабарланады және драйвер қолдауына байланысты. Оң ток зарядтауды білдіреді; теріс ток разрядты білдіреді. Қалған заряд батареяның толық сыйымдылығы емес. Денсаулық - батареяның тозуының өлшемі емес, Android хабарлаған күй.</string>
     <string name="battery_unavailable">"Қолжетімсіз"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Есте сақтау туралы</string>
     <string name="memory_about_summary">Қолжетімді RAM жадты қамтиды Android қалпына келтіруге болады. Android кэштелген қолданбаларды автоматты түрде басқарады. Ауыстыру және zRAM мәліметтері оқуға болатын кезде ғана көрсетіледі.</string>
     <string name="memory_background_apps">Кэштелген фондық қолданбалар</string>
-    <string name="memory_clean">Фондық қолданбаларды тазалау</string>
+    <string name="memory_clean">Фондық қолданбаларды тоқтату</string>
     <string name="memory_clean_summary">Төменде тізімделген кэштелген қолданбаларды Android тоқтатуды сұраңыз. Белсенді қолданбалар, жүйелік қолданбалар, тұрақты қолданбалар және UID кодын бөлісетін қолданбалар қосылмайды.</string>
     <string name="memory_app_summary">%1$s\n Фондық тоқтатуды сұрау үшін түртіңіз</string>
     <string name="memory_apps_unavailable">Қолданбаны фондық басқару қолжетімсіз</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU максимум</string>
     <string name="temperature_gpu_max">GPU максимум</string>
     <string name="temperature_battery">Батарея</string>
-    <string name="temperature_skin_max">Тері максимум</string>
+    <string name="temperature_skin_max">Корпустың ең жоғары температурасы</string>
     <string name="temperature_loading">Қол жетімді температура сенсорлары оқылуда…</string>
     <string name="temperature_no_sensors">Температура көрсеткіштері жоқ. Жетіспейтін сенсорлар ешқашан нөл ретінде көрсетілмейді.</string>
     <string name="temperature_framework">Android жылу сенсорлары</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Термиялық өшіру күйі</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Тері</string>
+    <string name="temperature_type_skin">Телефон корпусы</string>
     <string name="temperature_type_usb">USB порты</string>
     <string name="temperature_type_radio">Радио қуат күшейткіші</string>
     <string name="temperature_type_npu">NPU</string>

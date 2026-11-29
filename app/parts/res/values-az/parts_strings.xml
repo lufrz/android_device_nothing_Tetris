@@ -8,8 +8,8 @@
     <string name="battery_health">Batareyanın sağlamlığı</string>
     <string name="battery_temperature">Temperatur</string>
     <string name="battery_voltage">Gərginlik</string>
-    <string name="battery_current">Cari</string>
-    <string name="battery_charge">Qalan ödəniş</string>
+    <string name="battery_current">Elektrik cərəyanı</string>
+    <string name="battery_charge">Batareyanın qalan yükü</string>
     <string name="battery_about">Bu oxunuşlar haqqında</string>
     <string name="battery_about_summary">Dəyərlər Android tərəfindən bildirilir və sürücü dəstəyindən asılıdır. Müsbət cərəyan doldurma deməkdir; mənfi cərəyan boşalma deməkdir. Qalan şarj batareyanın tam gücü deyil. Sağlamlıq Android tərəfindən bildirilən statusdur, batareyanın aşınmasının ölçülməsi deyil.</string>
     <string name="battery_unavailable">"Əlçatmaz"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Yaddaş haqqında</string>
     <string name="memory_about_summary">Mövcud RAM yaddaş daxildir Android bərpa edə bilər. Android keşlənmiş proqramları avtomatik idarə edir. Mübadilə və zRAM təfərrüatları yalnız oxuna bilən zaman göstərilir.</string>
     <string name="memory_background_apps">Keşlənmiş fon proqramları</string>
-    <string name="memory_clean">Təmiz fon proqramları</string>
+    <string name="memory_clean">Fon proqramlarını dayandırın</string>
     <string name="memory_clean_summary">Aşağıda sadalanan keşlənmiş tətbiqləri Android dayandırmağı tələb edin. Aktiv proqramlar, sistem proqramları, davamlı proqramlar və UID paylaşan proqramlar istisna edilir.</string>
     <string name="memory_app_summary">%1$s\nArxa fonda dayanma tələb etmək üçün toxunun</string>
     <string name="memory_apps_unavailable">Arxa fon tətbiqi idarəetməsi əlçatan deyil</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimum</string>
     <string name="temperature_gpu_max">GPU maksimum</string>
     <string name="temperature_battery">Batareya</string>
-    <string name="temperature_skin_max">Dəri maksimum</string>
+    <string name="temperature_skin_max">Korpusun maksimum temperaturu</string>
     <string name="temperature_loading">Mövcud temperatur sensorları oxunur...</string>
     <string name="temperature_no_sensors">Temperatur göstəriciləri mövcud deyil. Çatışmayan sensorlar heç vaxt sıfır olaraq göstərilmir.</string>
     <string name="temperature_framework">Android istilik sensorları</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termal bağlanma vəziyyəti</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Dəri</string>
+    <string name="temperature_type_skin">Telefonun korpusu</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Radio gücləndirici</string>
     <string name="temperature_type_npu">NPU</string>

@@ -4,10 +4,10 @@
     <string name="temperature_title">Temperature</string>
     <string name="temperature_system_status">Stato termico di Android</string>
     <string name="temperature_live">Temperature attuali</string>
-    <string name="temperature_cpu_max">Massima CPU</string>
-    <string name="temperature_gpu_max">Massima GPU</string>
+    <string name="temperature_cpu_max">Temperatura massima CPU</string>
+    <string name="temperature_gpu_max">Temperatura massima GPU</string>
     <string name="temperature_battery">Batteria</string>
-    <string name="temperature_skin_max">Massima scocca</string>
+    <string name="temperature_skin_max">Temperatura massima della scocca</string>
     <string name="temperature_loading">Lettura dei sensori di temperatura disponibili…</string>
     <string name="temperature_no_sensors">Nessuna temperatura disponibile. I sensori mancanti non vengono indicati come zero.</string>
     <string name="temperature_framework">Sensori termici di Android</string>
@@ -31,7 +31,7 @@
     <string name="temperature_severity_shutdown">Stato di spegnimento termico</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Scocca</string>
+    <string name="temperature_type_skin">Scocca del telefono</string>
     <string name="temperature_type_usb">Porta USB</string>
     <string name="temperature_type_radio">Amplificatore radio</string>
     <string name="temperature_type_npu">NPU</string>

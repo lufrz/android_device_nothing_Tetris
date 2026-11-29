@@ -8,8 +8,8 @@
     <string name="battery_health">Մարտկոցի առողջություն</string>
     <string name="battery_temperature">Ջերմաստիճանը</string>
     <string name="battery_voltage">Լարման</string>
-    <string name="battery_current">Ընթացիկ</string>
-    <string name="battery_charge">Մնացած լիցքավորումը</string>
+    <string name="battery_current">Էլեկտրական հոսանք</string>
+    <string name="battery_charge">Մարտկոցի մնացած լիցքը</string>
     <string name="battery_about">Այս ընթերցումների մասին</string>
     <string name="battery_about_summary">Արժեքները հաղորդվում են Android-ով և կախված են վարորդի աջակցությունից: Դրական հոսանքը նշանակում է լիցքավորում; բացասական հոսանքը նշանակում է լիցքաթափում: Մնացած լիցքը մարտկոցի ամբողջ հզորությունը չէ: Առողջությունը Android-ով հաղորդված կարգավիճակն է, այլ ոչ թե մարտկոցի մաշվածության չափումը:</string>
     <string name="battery_unavailable">"Անհասանելի է"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Հիշողության մասին</string>
     <string name="memory_about_summary">Հասանելի RAM ներառում է հիշողություն Android կարող է վերականգնել: Android ինքնաբերաբար կառավարում է քեշավորված հավելվածները: Փոխանակում և zRAM մանրամասները ցուցադրվում են միայն այն դեպքում, երբ ընթեռնելի է:</string>
     <string name="memory_background_apps">Քեշավորված ֆոնային հավելվածներ</string>
-    <string name="memory_clean">Մաքրել ֆոնային հավելվածները</string>
+    <string name="memory_clean">Դադարեցրեք ֆոնային հավելվածները</string>
     <string name="memory_clean_summary">Խնդրեք Android դադարեցնել ստորև թվարկված քեշավորված հավելվածները: Ակտիվ հավելվածները, համակարգի հավելվածները, մշտական ​​հավելվածները և UID-ով համօգտագործվող հավելվածները բացառված են:</string>
     <string name="memory_app_summary">%1$s\nՀպեք՝ ֆոնային կանգառ պահանջելու համար</string>
     <string name="memory_apps_unavailable">Ֆոնային հավելվածների կառավարումն անհասանելի է</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU առավելագույնը</string>
     <string name="temperature_gpu_max">GPU առավելագույնը</string>
     <string name="temperature_battery">Մարտկոց</string>
-    <string name="temperature_skin_max">Մաշկի առավելագույնը</string>
+    <string name="temperature_skin_max">Պատյանի առավելագույն ջերմաստիճան</string>
     <string name="temperature_loading">Ջերմաստիճանի առկա սենսորների ընթերցում…</string>
     <string name="temperature_no_sensors">Ջերմաստիճանի ցուցումներ չկան: Բացակայող սենսորները երբեք չեն ցուցադրվում որպես զրո:</string>
     <string name="temperature_framework">Android ջերմային տվիչներ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Ջերմային անջատման կարգավիճակը</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Մաշկ</string>
+    <string name="temperature_type_skin">Հեռախոսի պատյան</string>
     <string name="temperature_type_usb">USB նավահանգիստ</string>
     <string name="temperature_type_radio">Ռադիո էներգիայի ուժեղացուցիչ</string>
     <string name="temperature_type_npu">NPU</string>

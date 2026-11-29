@@ -8,8 +8,8 @@
     <string name="battery_health">صحة البطارية</string>
     <string name="battery_temperature">درجة الحرارة</string>
     <string name="battery_voltage">الجهد</string>
-    <string name="battery_current">الحالي</string>
-    <string name="battery_charge">التهمة المتبقية</string>
+    <string name="battery_current">التيار الكهربائي</string>
+    <string name="battery_charge">شحنة البطارية المتبقية</string>
     <string name="battery_about">عن هذه القراءات</string>
     <string name="battery_about_summary">يتم الإبلاغ عن القيم بواسطة Android وتعتمد على دعم السائق. التيار الموجب يعني الشحن؛ التيار السلبي يعني التفريغ. الشحنة المتبقية لا تمثل السعة الكاملة للبطارية. الصحة هي الحالة التي تم الإبلاغ عنها بواسطة Android، وليست قياسًا لتآكل البطارية.</string>
     <string name="battery_unavailable">"غير متاح"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">عن الذاكرة</string>
     <string name="memory_about_summary">متوفر RAM يشمل الذاكرة Android يمكن استعادتها. Android يدير التطبيقات المخزنة مؤقتًا تلقائيًا. تظهر تفاصيل المبادلة وzRAM فقط عندما تكون قابلة للقراءة.</string>
     <string name="memory_background_apps">تطبيقات الخلفية المخزنة مؤقتًا</string>
-    <string name="memory_clean">تطبيقات الخلفية النظيفة</string>
+    <string name="memory_clean">إيقاف تطبيقات الخلفية</string>
     <string name="memory_clean_summary">اطلب Android إيقاف التطبيقات المخزنة مؤقتًا المدرجة أدناه. يتم استبعاد التطبيقات النشطة وتطبيقات النظام والتطبيقات الدائمة والتطبيقات التي تشترك في UID.</string>
     <string name="memory_app_summary">%1$s\nانقر لطلب إيقاف الخلفية</string>
     <string name="memory_apps_unavailable">إدارة التطبيقات في الخلفية غير متاحة</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU الحد الأقصى</string>
     <string name="temperature_gpu_max">GPU الحد الأقصى</string>
     <string name="temperature_battery">البطارية</string>
-    <string name="temperature_skin_max">الجلد الأقصى</string>
+    <string name="temperature_skin_max">أعلى درجة حرارة لهيكل الهاتف</string>
     <string name="temperature_loading">قراءة أجهزة استشعار درجة الحرارة المتاحة…</string>
     <string name="temperature_no_sensors">لا تتوفر قراءات لدرجة الحرارة. لا تظهر المستشعرات المفقودة أبدًا على أنها صفر.</string>
     <string name="temperature_framework">Android حساسات حرارية</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">حالة الاغلاق الحراري</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">الجلد</string>
+    <string name="temperature_type_skin">هيكل الهاتف</string>
     <string name="temperature_type_usb">USB المنفذ</string>
     <string name="temperature_type_radio">مضخم طاقة الراديو</string>
     <string name="temperature_type_npu">NPU</string>

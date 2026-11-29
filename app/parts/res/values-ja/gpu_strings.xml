@@ -4,7 +4,7 @@
 <resources>
     <string name="gpu_settings_title">GPU コントロール</string>
     <string name="gpu_home_summary">GPU の周波数、最小値と最大値の制限、自動制御。</string>
-    <string name="gpu_current_frequency">電流周波数</string>
+    <string name="gpu_current_frequency">現在の周波数</string>
     <string name="gpu_requested_frequency">固定周波数設定</string>
     <string name="gpu_loading">GPU 状態を読み取り中…</string>
     <string name="gpu_unavailable">"ご利用いただけません"</string>

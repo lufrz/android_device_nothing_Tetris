@@ -8,8 +8,8 @@
     <string name="battery_health">Afya ya betri</string>
     <string name="battery_temperature">Halijoto</string>
     <string name="battery_voltage">Voltage</string>
-    <string name="battery_current">Ya sasa</string>
-    <string name="battery_charge">Malipo yaliyosalia</string>
+    <string name="battery_current">Mkondo wa umeme</string>
+    <string name="battery_charge">Chaji iliyobaki ya betri</string>
     <string name="battery_about">Kuhusu masomo haya</string>
     <string name="battery_about_summary">Thamani zinaripotiwa na Android na zinategemea usaidizi wa madereva. Chanya ya sasa ina maana ya malipo; mkondo hasi unamaanisha kutokwa. Chaji iliyosalia sio uwezo kamili wa betri. Afya ni hali iliyoripotiwa na Android, si kipimo cha uchakavu wa betri.</string>
     <string name="battery_unavailable">"Hakipatikani"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Kuhusu kumbukumbu</string>
     <string name="memory_about_summary">Inapatikana RAM inajumuisha kumbukumbu Android inaweza kudai tena. Android inadhibiti programu zilizohifadhiwa kiotomatiki. Maelezo ya kubadilishana na zRAM yanaonyeshwa yanaposomeka pekee.</string>
     <string name="memory_background_apps">Programu za mandharinyuma zilizoakibishwa</string>
-    <string name="memory_clean">Safisha programu za usuli</string>
+    <string name="memory_clean">Komesha programu za usuli</string>
     <string name="memory_clean_summary">Omba Android kusimamisha programu zilizoakibishwa zilizoorodheshwa hapa chini. Programu zinazotumika, programu za mfumo, programu zinazoendelea na programu zinazoshiriki UID hazijajumuishwa.</string>
     <string name="memory_app_summary">%1$s\nGonga ili kuomba kusimamishwa chinichini</string>
     <string name="memory_apps_unavailable">Udhibiti wa programu ya usuli haupatikani</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU upeo</string>
     <string name="temperature_gpu_max">GPU upeo</string>
     <string name="temperature_battery">Betri</string>
-    <string name="temperature_skin_max">Upeo wa ngozi</string>
+    <string name="temperature_skin_max">Joto la juu zaidi la ganda</string>
     <string name="temperature_loading">Inasoma vitambuzi vinavyopatikana...</string>
     <string name="temperature_no_sensors">Hakuna viwango vya joto vinavyopatikana. Vihisi vinavyokosekana havionyeshwi kama sifuri.</string>
     <string name="temperature_framework">Android vitambuzi vya joto</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Hali ya kuzima kwa joto</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Ngozi</string>
+    <string name="temperature_type_skin">Ganda la simu</string>
     <string name="temperature_type_usb">USB bandari</string>
     <string name="temperature_type_radio">Amplifier ya nguvu ya redio</string>
     <string name="temperature_type_npu">NPU</string>

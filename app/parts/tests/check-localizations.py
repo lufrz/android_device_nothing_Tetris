@@ -156,6 +156,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--json-report", type=Path, help="Write full errors and review warnings")
     parser.add_argument("--show-warnings", action="store_true", help="Print all review warnings")
+    parser.add_argument("--allow-fallback", action="store_true",
+                        help="Report missing translations as English fallbacks; keep other checks strict")
     args = parser.parse_args()
     scope = json.loads((TESTS / "localization-expectations.json").read_text())
     problems, warnings = [], []
@@ -168,6 +170,11 @@ def main():
     natural = product - pseudo
     resources = PARTS / "res"
     base = read_strings(resources / "values", problems)
+    nontranslatable = {
+        item.get("name") for path in (resources / "values").glob("*.xml")
+        for item in ET.parse(path).getroot()
+        if item.tag == "string" and item.get("translatable") == "false"
+    }
     for name in scope["required_string_ids"]:
         if name not in base:
             problems.append(f"Base resources lack required string {name}")
@@ -179,8 +186,11 @@ def main():
     for qualifier in qualifiers:
         directory = resources / ("values-" + qualifier)
         localized = read_strings(directory, problems)
-        missing, extra = set(base) - set(localized), set(localized) - set(base)
-        if missing or extra:
+        missing = set(base) - set(localized) - nontranslatable
+        extra = set(localized) - set(base)
+        if missing and args.allow_fallback:
+            warnings.append(f"{directory.name}: English fallback for {len(missing)} strings: {sorted(missing)}")
+        if extra or (missing and not args.allow_fallback):
             problems.append(f"{directory.name}: {len(localized)}/{len(base)} strings; "
                             f"missing={sorted(missing)}, extra={sorted(extra)}")
         for name in sorted(set(base) & set(localized)):
@@ -225,7 +235,7 @@ def main():
             print("REVIEW " + warning)
     print(f"{'FAIL' if problems else 'PASS'} {len(base)} base strings, {len(qualifiers)} "
           f"translation qualifiers, {len(natural)} natural + {len(pseudo)} pseudo locales; "
-          f"{len(problems)} errors, {len(warnings)} English phrase review warnings.")
+          f"{len(problems)} errors, {len(warnings)} review warnings.")
     raise SystemExit(bool(problems))
 
 

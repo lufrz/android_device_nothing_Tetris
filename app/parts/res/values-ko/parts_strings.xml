@@ -8,8 +8,8 @@
     <string name="battery_health">배터리 상태</string>
     <string name="battery_temperature">온도</string>
     <string name="battery_voltage">전압</string>
-    <string name="battery_current">현재</string>
-    <string name="battery_charge">남은 요금</string>
+    <string name="battery_current">전류</string>
+    <string name="battery_charge">배터리 잔여 전하량</string>
     <string name="battery_about">측정값 정보</string>
     <string name="battery_about_summary">값은 Android로 보고되며 드라이버 지원에 따라 달라집니다. 양의 전류는 충전을 의미합니다. 음전류는 방전을 의미합니다. 남은 충전량은 배터리의 전체 용량이 아닙니다. 상태는 배터리 마모를 측정한 것이 아니라 Android에서 보고한 상태입니다.</string>
     <string name="battery_unavailable">"사용할 수 없음"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">메모리에 대하여</string>
     <string name="memory_about_summary">사용 가능 RAM에는 메모리 Android을 포함하여 회수할 수 있습니다. Android 캐시된 앱을 자동으로 관리합니다. 스왑 및 zRAM 세부정보는 읽을 수 있는 경우에만 표시됩니다.</string>
     <string name="memory_background_apps">캐시된 백그라운드 앱</string>
-    <string name="memory_clean">백그라운드 앱 정리</string>
+    <string name="memory_clean">백그라운드 앱 중지</string>
     <string name="memory_clean_summary">아래 나열된 캐시된 앱을 Android 중지하도록 요청하세요. 활성 앱, 시스템 앱, 영구 앱 및 UID를 공유하는 앱은 제외됩니다.</string>
     <string name="memory_app_summary">%1$s\n탭하여 백그라운드 중지를 요청하세요.</string>
     <string name="memory_apps_unavailable">백그라운드 앱 관리를 사용할 수 없습니다.</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU 최대</string>
     <string name="temperature_gpu_max">GPU 최대</string>
     <string name="temperature_battery">배터리</string>
-    <string name="temperature_skin_max">피부 최대</string>
+    <string name="temperature_skin_max">외장 최고 온도</string>
     <string name="temperature_loading">사용 가능한 온도 센서를 읽는 중…</string>
     <string name="temperature_no_sensors">온도 측정값이 없습니다. 누락된 센서는 0으로 표시되지 않습니다.</string>
     <string name="temperature_framework">Android 열 센서</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">열 차단 상태</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">피부</string>
+    <string name="temperature_type_skin">휴대전화 외장</string>
     <string name="temperature_type_usb">USB 포트</string>
     <string name="temperature_type_radio">무선 전력 증폭기</string>
     <string name="temperature_type_npu">NPU</string>

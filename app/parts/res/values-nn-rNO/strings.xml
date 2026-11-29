@@ -3,10 +3,10 @@
     <string name="battery_about">Om desse målingane</string>
     <string name="battery_about_summary">Verdiane vert melde av Android og avheng av drivarstøtte. Positiv straum tyder lading; negativ straum tyder utlading. Attverande lading er ikkje den fulle kapasiteten til batteriet. Helse er statusen som Android melder, ikkje eit mål på batterislitasje.</string>
     <string name="battery_celsius">%1$.1f °C</string>
-    <string name="battery_charge">Attverande lading</string>
+    <string name="battery_charge">Attverande batterilading</string>
     <string name="battery_charging">Ladar</string>
     <string name="battery_condition_section">Batteritilstand</string>
-    <string name="battery_current">Straum</string>
+    <string name="battery_current">Elektrisk straum</string>
     <string name="battery_discharging">Ladar ut</string>
     <string name="battery_full">Fullt</string>
     <string name="battery_health">Batterihelse</string>
@@ -85,7 +85,7 @@
     <string name="memory_apps_unavailable">Handtering av bakgrunnsappar er ikkje tilgjengeleg</string>
     <string name="memory_available">Tilgjengeleg RAM</string>
     <string name="memory_background_apps">Mellomlagra bakgrunnsappar</string>
-    <string name="memory_clean">Rydd bakgrunnsappar</string>
+    <string name="memory_clean">Stopp bakgrunnsappar</string>
     <string name="memory_clean_summary">Be Android om å stoppe dei mellomlagra appane nedanfor. Aktive appar, systemappar, vedvarande appar og appar som deler ein UID, er haldne utanfor.</string>
     <string name="memory_confirm_many">Be Android om å stoppe %1$d mellomlagra appar? Ulagra bakgrunnsarbeid kan gå tapt. Appane kan starte på nytt automatisk. Appar som har vorte aktive, vert hoppa over.</string>
     <string name="memory_confirm_one">Be Android om å stoppe %1$s i bakgrunnen? Ulagra bakgrunnsarbeid kan gå tapt. Appen kan starte på nytt automatisk. Appar som har vorte aktive, vert hoppa over.</string>
@@ -151,7 +151,7 @@
     <string name="temperature_severity_none">Inga struping meldt</string>
     <string name="temperature_severity_severe">Kraftig termisk struping</string>
     <string name="temperature_severity_shutdown">Termisk avslåingsstatus</string>
-    <string name="temperature_skin_max">Høgaste overflatetemperatur</string>
+    <string name="temperature_skin_max">Høgaste dekseltemperatur</string>
     <string name="temperature_sources_summary">Sensornamna kjem frå Android og kjernen. HAL-en til Tetris melder same høgaste SoC-temperatur som CPU, GPU, NPU, TPU og SoC; dette er ikkje separate målingar. CPU- og GPU-korta føretrekkjer identifiserte kjernesoner når dei er tilgjengelege. Den termiske Android-statusen er statusen som systemet melder, ikkje ein uavhengig tryggleikskontroll, og kan unnlate å spegle overstyrte termiske kontrollar.</string>
     <string name="temperature_sources_title">Om desse målingane</string>
     <string name="temperature_system_status">Termisk status i Android</string>
@@ -166,7 +166,7 @@
     <string name="temperature_type_npu">NPU</string>
     <string name="temperature_type_pogo">Tilbehøyrskontakt</string>
     <string name="temperature_type_radio">Radioeffektforsterkar</string>
-    <string name="temperature_type_skin">Overflate</string>
+    <string name="temperature_type_skin">Telefondeksel</string>
     <string name="temperature_type_soc">SoC</string>
     <string name="temperature_type_speaker">Høgtalar</string>
     <string name="temperature_type_tpu">TPU</string>
@@ -203,9 +203,9 @@
     <string name="thermal_unknown_retry">Den aktive profilen er ukjend. Prøv å slå av struping igjen, eller gjenopprett den førre profilen nedanfor.</string>
     <string name="display_title">Display</string>
     <string name="display_brightness_section">Brightness</string>
-    <string name="display_legacy_curve_title">Use legacy brightness curve</string>
-    <string name="display_legacy_curve_summary">Restore the previous brightness response curve</string>
-    <string name="display_about_title">About display controls</string>
+    <string name="display_legacy_curve_title">Bruk den tidlegare lysstyrkekurva</string>
+    <string name="display_legacy_curve_summary">Gjenopprett den tidlegare lysstyrkekurva</string>
+    <string name="display_about_title">Om skjermkontrollane</string>
     <string name="parts_display_title">Display</string>
     <string name="parts_display_summary">Brightness</string>
 </resources>

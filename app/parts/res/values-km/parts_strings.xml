@@ -8,8 +8,8 @@
     <string name="battery_health">សុខភាពថ្ម</string>
     <string name="battery_temperature">សីតុណ្ហភាព</string>
     <string name="battery_voltage">វ៉ុល</string>
-    <string name="battery_current">បច្ចុប្បន្ន</string>
-    <string name="battery_charge">បន្ទុកដែលនៅសល់</string>
+    <string name="battery_current">ចរន្តអគ្គិសនី</string>
+    <string name="battery_charge">បន្ទុកថ្មនៅសល់</string>
     <string name="battery_about">អំពីការអានទាំងនេះ</string>
     <string name="battery_about_summary">តម្លៃត្រូវបានរាយការណ៍ដោយ Android និងអាស្រ័យលើការគាំទ្ររបស់អ្នកបើកបរ។ ចរន្តវិជ្ជមានមានន័យថាសាកថ្ម; ចរន្តអវិជ្ជមានមានន័យថាការបញ្ចេញ។ ការសាកថ្មដែលនៅសល់មិនមែនជាសមត្ថភាពពេញរបស់ថ្មទេ។ សុខភាពគឺជាស្ថានភាពដែលត្រូវបានរាយការណ៍ដោយ Android មិនមែនជាការវាស់វែងនៃការពាក់ថ្មនោះទេ។</string>
     <string name="battery_unavailable">"មិន​អាច​ប្រើ​បាន"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">អំពីការចងចាំ</string>
     <string name="memory_about_summary">មាន RAM រួមបញ្ចូលអង្គចងចាំ Android អាចយកមកវិញបាន។ Android គ្រប់គ្រងកម្មវិធីក្នុងឃ្លាំងសម្ងាត់ដោយស្វ័យប្រវត្តិ។ ការផ្លាស់ប្តូរ និង zRAM ព័ត៌មានលម្អិតត្រូវបានបង្ហាញតែនៅពេលដែលអាចអានបាន។</string>
     <string name="memory_background_apps">ឃ្លាំងសម្ងាត់កម្មវិធីផ្ទៃខាងក្រោយ</string>
-    <string name="memory_clean">សម្អាតកម្មវិធីផ្ទៃខាងក្រោយ</string>
+    <string name="memory_clean">បញ្ឈប់កម្មវិធីផ្ទៃខាងក្រោយ</string>
     <string name="memory_clean_summary">ស្នើសុំឱ្យ Android បញ្ឈប់កម្មវិធីដែលបានរក្សាទុកក្នុងបញ្ជីខាងក្រោម។ កម្មវិធីសកម្ម កម្មវិធីប្រព័ន្ធ កម្មវិធីជាប់លាប់ និងកម្មវិធីចែករំលែក UID មិនត្រូវបានរាប់បញ្ចូលទេ។</string>
     <string name="memory_app_summary">%1$s\nប៉ះដើម្បីស្នើសុំការបញ្ឈប់ផ្ទៃខាងក្រោយ</string>
     <string name="memory_apps_unavailable">ការគ្រប់គ្រងកម្មវិធីផ្ទៃខាងក្រោយមិនអាចប្រើបានទេ។</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU អតិបរមា</string>
     <string name="temperature_gpu_max">GPU អតិបរមា</string>
     <string name="temperature_battery">ថ្ម</string>
-    <string name="temperature_skin_max">ស្បែកអតិបរមា</string>
+    <string name="temperature_skin_max">សីតុណ្ហភាពអតិបរមានៃតួទូរសព្ទ</string>
     <string name="temperature_loading">កំពុងអានឧបករណ៍ចាប់សញ្ញាសីតុណ្ហភាពដែលមាន...</string>
     <string name="temperature_no_sensors">មិនមានការអានសីតុណ្ហភាពទេ។ ឧបករណ៍ចាប់សញ្ញាដែលបាត់មិនត្រូវបានបង្ហាញជាសូន្យទេ។</string>
     <string name="temperature_framework">Androidឧបករណ៍ចាប់សញ្ញាកម្ដៅ</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">ស្ថានភាពបិទកម្តៅ</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ស្បែក</string>
+    <string name="temperature_type_skin">តួទូរសព្ទ</string>
     <string name="temperature_type_usb">ច្រកUSB</string>
     <string name="temperature_type_radio">ឧបករណ៍បំពងសម្លេងវិទ្យុ</string>
     <string name="temperature_type_npu">NPU</string>

@@ -8,8 +8,8 @@
     <string name="battery_health">Heilsa rafhlöðunnar</string>
     <string name="battery_temperature">Hitastig</string>
     <string name="battery_voltage">Spenna</string>
-    <string name="battery_current">Núverandi</string>
-    <string name="battery_charge">Eftirstöðvar gjald</string>
+    <string name="battery_current">Rafstraumur</string>
+    <string name="battery_charge">Hleðsla sem eftir er</string>
     <string name="battery_about">Um þessa lestur</string>
     <string name="battery_about_summary">Gildin eru tilkynnt af Android og eru háð stuðningi ökumanns. Jákvæður straumur þýðir hleðsla; neikvæður straumur þýðir losun. Hleðsla sem eftir er er ekki full getu rafhlöðunnar. Heilsa er staðan sem Android greinir frá, ekki mæling á sliti rafhlöðunnar.</string>
     <string name="battery_unavailable">"Ekki tiltækt"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Um minni</string>
     <string name="memory_about_summary">Í boði RAM inniheldur minni Android getur endurheimt. Android stjórnar öppum í skyndiminni sjálfkrafa. Upplýsingar um skipti og zRAM eru aðeins sýndar þegar þær eru læsilegar.</string>
     <string name="memory_background_apps">Bakgrunnsforrit í skyndiminni</string>
-    <string name="memory_clean">Hreinsaðu bakgrunnsforrit</string>
+    <string name="memory_clean">Stöðva bakgrunnsforrit</string>
     <string name="memory_clean_summary">Biddu um að Android stöðvi skyndiminni forritin sem talin eru upp hér að neðan. Virk öpp, kerfisforrit, viðvarandi öpp og öpp sem deila UID eru útilokuð.</string>
     <string name="memory_app_summary">%1$s\nPikkaðu til að biðja um stöðvun í bakgrunni</string>
     <string name="memory_apps_unavailable">Bakgrunnsforritastjórnun er ekki tiltæk</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU hámark</string>
     <string name="temperature_gpu_max">GPU hámark</string>
     <string name="temperature_battery">Rafhlaða</string>
-    <string name="temperature_skin_max">Húð hámark</string>
+    <string name="temperature_skin_max">Hæsta hitastig hulsturs</string>
     <string name="temperature_loading">Að lesa tiltæka hitaskynjara...</string>
     <string name="temperature_no_sensors">Engar hitamælingar eru tiltækar. Skynjarar sem vantar eru aldrei sýndir sem núll.</string>
     <string name="temperature_framework">Android hitaskynjarar</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Staða hitauppstreymis</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Húð</string>
+    <string name="temperature_type_skin">Símahulstur</string>
     <string name="temperature_type_usb">USB tengi</string>
     <string name="temperature_type_radio">Útvarpsaflsmagnari</string>
     <string name="temperature_type_npu">NPU</string>

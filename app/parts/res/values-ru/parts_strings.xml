@@ -8,8 +8,8 @@
     <string name="battery_health">Состояние батареи</string>
     <string name="battery_temperature">Температура</string>
     <string name="battery_voltage">Напряжение</string>
-    <string name="battery_current">Текущий</string>
-    <string name="battery_charge">Оставшийся заряд</string>
+    <string name="battery_current">Сила тока</string>
+    <string name="battery_charge">Оставшийся заряд аккумулятора</string>
     <string name="battery_about">Об этих чтениях</string>
     <string name="battery_about_summary">Значения обозначаются Android и зависят от поддержки драйвера. Положительный ток означает зарядку; отрицательный ток означает разрядку. Оставшийся заряд не соответствует полной емкости аккумулятора. Здоровье — это статус, о котором сообщает Android, а не показатель износа батареи.</string>
     <string name="battery_unavailable">"Недоступен"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">О памяти</string>
     <string name="memory_about_summary">Доступный RAM включает память, Android которую можно освободить. Android автоматически управляет кэшированными приложениями. Детали обмена и zRAM отображаются только тогда, когда они доступны для чтения.</string>
     <string name="memory_background_apps">Кэшированные фоновые приложения</string>
-    <string name="memory_clean">Очистить фоновые приложения</string>
+    <string name="memory_clean">Остановить фоновые приложения</string>
     <string name="memory_clean_summary">Попросите Android остановить кэшированные приложения, перечисленные ниже. Активные приложения, системные приложения, постоянные приложения и приложения, использующие UID, исключаются.</string>
     <string name="memory_app_summary">%1$s\nНажмите, чтобы запросить фоновую остановку.</string>
     <string name="memory_apps_unavailable">Фоновое управление приложениями недоступно.</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU максимум</string>
     <string name="temperature_gpu_max">GPU максимум</string>
     <string name="temperature_battery">Батарея</string>
-    <string name="temperature_skin_max">Скин максимум</string>
+    <string name="temperature_skin_max">Максимальная температура корпуса</string>
     <string name="temperature_loading">Чтение доступных датчиков температуры…</string>
     <string name="temperature_no_sensors">Показания температуры отсутствуют. Отсутствующие датчики никогда не отображаются как ноль.</string>
     <string name="temperature_framework">Android термодатчики</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Статус теплового отключения</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Кожа</string>
+    <string name="temperature_type_skin">Корпус телефона</string>
     <string name="temperature_type_usb">USB порт</string>
     <string name="temperature_type_radio">Радиоусилитель мощности</string>
     <string name="temperature_type_npu">NPU</string>

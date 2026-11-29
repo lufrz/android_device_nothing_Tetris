@@ -8,8 +8,8 @@
     <string name="battery_health">สุขภาพแบตเตอรี่</string>
     <string name="battery_temperature">อุณหภูมิ</string>
     <string name="battery_voltage">แรงดันไฟฟ้า</string>
-    <string name="battery_current">ปัจจุบัน</string>
-    <string name="battery_charge">ยอดคงเหลือ</string>
+    <string name="battery_current">กระแสไฟฟ้า</string>
+    <string name="battery_charge">ประจุแบตเตอรี่ที่เหลือ</string>
     <string name="battery_about">เกี่ยวกับการอ่านเหล่านี้</string>
     <string name="battery_about_summary">ค่าต่างๆ จะรายงานโดย Android และขึ้นอยู่กับการสนับสนุนของไดรเวอร์ กระแสบวกหมายถึงการชาร์จ กระแสลบหมายถึงการคายประจุ ประจุที่เหลืออยู่ไม่ใช่ความจุเต็มของแบตเตอรี่ สุขภาพคือสถานะที่รายงานโดย Android ไม่ใช่การวัดการสึกหรอของแบตเตอรี่</string>
     <string name="battery_unavailable">"ไม่พร้อมใช้งาน"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">เกี่ยวกับความทรงจำ</string>
     <string name="memory_about_summary">มี RAM รวมหน่วยความจำ Android สามารถเรียกคืนได้ Android จัดการแอปที่แคชไว้โดยอัตโนมัติ รายละเอียด Swap และ zRAM จะแสดงเมื่ออ่านได้เท่านั้น</string>
     <string name="memory_background_apps">แอปพื้นหลังที่แคชไว้</string>
-    <string name="memory_clean">ทำความสะอาดแอปพื้นหลัง</string>
+    <string name="memory_clean">หยุดแอปพื้นหลัง</string>
     <string name="memory_clean_summary">ขอให้ Android หยุดแอปที่แคชไว้ด้านล่าง ไม่รวมแอปที่ใช้งานอยู่ แอประบบ แอปถาวร และแอปที่แชร์ UID</string>
     <string name="memory_app_summary">%1$s\nแตะเพื่อขอหยุดในเบื้องหลัง</string>
     <string name="memory_apps_unavailable">การจัดการแอปพื้นหลังไม่พร้อมใช้งาน</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU สูงสุด</string>
     <string name="temperature_gpu_max">GPU สูงสุด</string>
     <string name="temperature_battery">แบตเตอรี่</string>
-    <string name="temperature_skin_max">ผิวสูงสุด</string>
+    <string name="temperature_skin_max">อุณหภูมิตัวเครื่องสูงสุด</string>
     <string name="temperature_loading">กำลังอ่านเซ็นเซอร์อุณหภูมิที่มีอยู่...</string>
     <string name="temperature_no_sensors">ไม่มีการอ่านค่าอุณหภูมิ เซ็นเซอร์ที่หายไปจะไม่แสดงเป็นศูนย์</string>
     <string name="temperature_framework">Android เซ็นเซอร์ความร้อน</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">สถานะการปิดระบบระบายความร้อน</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">ผิว</string>
+    <string name="temperature_type_skin">ตัวเครื่องโทรศัพท์</string>
     <string name="temperature_type_usb">USB พอร์ต</string>
     <string name="temperature_type_radio">เพาเวอร์แอมป์วิทยุ</string>
     <string name="temperature_type_npu">NPU</string>

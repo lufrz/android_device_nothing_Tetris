@@ -8,8 +8,8 @@
     <string name="battery_health">تەندروستی پاتری</string>
     <string name="battery_temperature">پلەی گەرمی</string>
     <string name="battery_voltage">ڤۆڵتیە</string>
-    <string name="battery_current">ئێستا</string>
-    <string name="battery_charge">مانەوەی بارگاویکردنەوە</string>
+    <string name="battery_current">ڕەوتی کارەبا</string>
+    <string name="battery_charge">باری ماوەی پاتری</string>
     <string name="battery_about">سەبارەت بەم خوێندنەوانە</string>
     <string name="battery_about_summary">بەهاکان بە Android ڕاپۆرت دەکرێن و بەندە بە پشتگیری شۆفێر. کارەبای ئەرێنی واتە شەحنکردنەوە؛ کارەبای نەرێنی واتە دەرچوون. مانەوەی بارگاویکردنەوە توانای تەواوی پاترییەکە نییە. تەندروستی ئەو دۆخەیە کە Android ڕاپۆرتی کردووە، نەک پێوانەکردنی لەبەرکردنی پاتری.</string>
     <string name="battery_unavailable">بەردەست نییە</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">دەربارەی بیرەوەری</string>
     <string name="memory_about_summary">بەردەستە RAM بیرگەی لەخۆدەگرێت Android دەتوانێت وەریبگرێتەوە. Android بە شێوەیەکی ئۆتۆماتیکی ئەپەکانی کاشکراو بەڕێوەدەبات. وردەکارییەکانی سواپ و zRAM تەنها کاتێک نیشان دەدرێن کە بخوێنرێتەوە.</string>
     <string name="memory_background_apps">ئەپەکانی پاشبنەمای کاش کراو</string>
-    <string name="memory_clean">ئەپەکانی پاشبنەما پاک بکەرەوە</string>
+    <string name="memory_clean">ئەپەکانی پاشبنەما بوەستێنە</string>
     <string name="memory_clean_summary">داوا بکە کە Android ئەو ئەپانەی کە لە خوارەوە ئاماژەیان پێکراوە کە کاش کراون بوەستێنن. ئەپەکانی چالاک، ئەپەکانی سیستەم، ئەپەکانی بەردەوام و ئەپەکانی هاوبەشی UID لەم بابەتەدا بەشدار نین.</string>
     <string name="memory_app_summary">%1$s\nبۆ داوای وەستانی پاشبنەما پەنجە بنێ</string>
     <string name="memory_apps_unavailable">بەڕێوەبردنی ئەپی پاشبنەما بەردەست نییە</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU زۆرترین</string>
     <string name="temperature_gpu_max">GPU زۆرترین</string>
     <string name="temperature_battery">پاتری</string>
-    <string name="temperature_skin_max">زۆرترین پێست</string>
+    <string name="temperature_skin_max">بەرزترین پلەی گەرمی جەستەی تەلەفۆن</string>
     <string name="temperature_loading">خوێندنەوەی هەستەوەرەکانی پلەی گەرمی بەردەست...</string>
     <string name="temperature_no_sensors">هیچ خوێندنەوەیەکی پلەی گەرمی لەبەردەستدا نییە. هەستەوەرە ونبووەکان هەرگیز وەک سفر نیشان نادرێن.</string>
     <string name="temperature_framework">Android هەستەوەری گەرمی</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">دۆخی کوژانەوەی گەرمی</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">پێست</string>
+    <string name="temperature_type_skin">جەستەی تەلەفۆن</string>
     <string name="temperature_type_usb">USB دەروازە</string>
     <string name="temperature_type_radio">ئامێری گەورەکەری هێزی ڕادیۆیی</string>
     <string name="temperature_type_npu">NPU</string>

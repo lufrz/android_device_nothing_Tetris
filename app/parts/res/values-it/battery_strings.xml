@@ -7,7 +7,7 @@
     <string name="battery_health">Stato della batteria</string>
     <string name="battery_temperature">Temperatura</string>
     <string name="battery_voltage">Tensione</string>
-    <string name="battery_current">Corrente</string>
+    <string name="battery_current">Corrente elettrica</string>
     <string name="battery_charge">Carica residua</string>
     <string name="battery_about">Informazioni sulle letture</string>
     <string name="battery_about_summary">I valori sono forniti da Android e dipendono dal supporto del driver. La corrente positiva indica la ricarica; quella negativa indica la scarica. La carica residua non è la capacità totale della batteria. Lo stato è quello segnalato da Android, non una misura dell\'usura della batteria.</string>

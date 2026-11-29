@@ -4,7 +4,7 @@
 <resources>
     <string name="gpu_settings_title">Керування GPU</string>
     <string name="gpu_home_summary">Частота GPU, мінімальна й максимальна межі та автоматичне керування.</string>
-    <string name="gpu_current_frequency">Частота струму</string>
+    <string name="gpu_current_frequency">Поточна частота</string>
     <string name="gpu_requested_frequency">Задана фіксована частота</string>
     <string name="gpu_loading">Зчитування стану GPU…</string>
     <string name="gpu_unavailable">"Недоступно"</string>

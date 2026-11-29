@@ -8,8 +8,8 @@
     <string name="battery_health">Batareya salomatligi</string>
     <string name="battery_temperature">Harorat</string>
     <string name="battery_voltage">kuchlanish</string>
-    <string name="battery_current">Hozirgi</string>
-    <string name="battery_charge">Qolgan to\'lov</string>
+    <string name="battery_current">Elektr toki</string>
+    <string name="battery_charge">Batareyaning qolgan zaryadi</string>
     <string name="battery_about">Ushbu o\'qishlar haqida</string>
     <string name="battery_about_summary">Qiymatlar Android tomonidan xabar qilinadi va haydovchi yordamiga bog\'liq. Ijobiy oqim zaryadlashni anglatadi; salbiy oqim zaryadsizlanishni anglatadi. Qolgan zaryad batareyaning to\'liq quvvati emas. Salomatlik Android tomonidan bildirilgan holat, batareyaning eskirishi emas.</string>
     <string name="battery_unavailable">"Mavjud emas"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">Xotira haqida</string>
     <string name="memory_about_summary">Mavjud RAM Android qayta tiklash mumkin bo\'lgan xotirani o\'z ichiga oladi. Android keshlangan ilovalarni avtomatik boshqaradi. Almashtirish va zRAM tafsilotlari faqat o\'qilishi mumkin bo\'lganda ko\'rsatiladi.</string>
     <string name="memory_background_apps">Keshlangan fon ilovalari</string>
-    <string name="memory_clean">Fon ilovalarini tozalang</string>
+    <string name="memory_clean">Fon ilovalarini to\\\'xtating</string>
     <string name="memory_clean_summary">Android quyida keltirilgan keshlangan ilovalarni toʻxtatishni soʻrang. Faol ilovalar, tizim ilovalari, doimiy ilovalar va UIDni ulashgan ilovalar bundan mustasno.</string>
     <string name="memory_app_summary">%1$s\nFon toʻxtashini soʻrash uchun bosing</string>
     <string name="memory_apps_unavailable">Fondagi ilovalarni boshqarish imkonsiz</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU maksimal</string>
     <string name="temperature_gpu_max">GPU maksimal</string>
     <string name="temperature_battery">Batareya</string>
-    <string name="temperature_skin_max">Teri maksimal</string>
+    <string name="temperature_skin_max">Korpusning eng yuqori harorati</string>
     <string name="temperature_loading">Mavjud harorat sensorlari o\'qilmoqda…</string>
     <string name="temperature_no_sensors">Harorat ko\'rsatkichlari mavjud emas. Yo\'qolgan sensorlar hech qachon nol sifatida ko\'rsatilmaydi.</string>
     <string name="temperature_framework">Android termal sensorlar</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">Termal o\'chirish holati</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">Teri</string>
+    <string name="temperature_type_skin">Telefon korpusi</string>
     <string name="temperature_type_usb">USB port</string>
     <string name="temperature_type_radio">Radio quvvat kuchaytirgichi</string>
     <string name="temperature_type_npu">NPU</string>

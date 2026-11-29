@@ -8,8 +8,8 @@
     <string name="battery_health">ব্যাটারি স্বাস্থ্য</string>
     <string name="battery_temperature">তাপমাত্রা</string>
     <string name="battery_voltage">ভোল্টেজ</string>
-    <string name="battery_current">কারেন্ট</string>
-    <string name="battery_charge">বাকি চার্জ</string>
+    <string name="battery_current">বিদ্যুৎ প্রবাহ</string>
+    <string name="battery_charge">ব্যাটারির অবশিষ্ট চার্জ</string>
     <string name="battery_about">এই রিডিং সম্পর্কে</string>
     <string name="battery_about_summary">মান Android দ্বারা রিপোর্ট করা হয় এবং ড্রাইভার সমর্থনের উপর নির্ভর করে। পজিটিভ কারেন্ট মানে চার্জিং; ঋণাত্মক কারেন্ট মানে স্রাব। বাকি চার্জ ব্যাটারির পূর্ণ ক্ষমতা নয়। স্বাস্থ্য হল Android দ্বারা রিপোর্ট করা স্ট্যাটাস, ব্যাটারি পরিধানের পরিমাপ নয়।</string>
     <string name="battery_unavailable">"অনুপলভ্য"</string>
@@ -94,7 +94,7 @@
     <string name="memory_about">স্মৃতি সম্পর্কে</string>
     <string name="memory_about_summary">উপলব্ধ RAM মেমরি অন্তর্ভুক্ত Android পুনরায় দাবি করতে পারে৷ Android স্বয়ংক্রিয়ভাবে ক্যাশে করা অ্যাপ পরিচালনা করে। অদলবদল এবং zRAM বিবরণ শুধুমাত্র পঠনযোগ্য হলে দেখানো হয়।</string>
     <string name="memory_background_apps">ক্যাশে করা ব্যাকগ্রাউন্ড অ্যাপ</string>
-    <string name="memory_clean">পরিষ্কার ব্যাকগ্রাউন্ড অ্যাপ্লিকেশন</string>
+    <string name="memory_clean">ব্যাকগ্রাউন্ড অ্যাপস বন্ধ করুন</string>
     <string name="memory_clean_summary">অনুরোধ করুন যে Android নীচে তালিকাভুক্ত ক্যাশে করা অ্যাপগুলি বন্ধ করুন৷ সক্রিয় অ্যাপ, সিস্টেম অ্যাপ, স্থায়ী অ্যাপ এবং ইউআইডি শেয়ার করা অ্যাপ বাদ দেওয়া হয়েছে।</string>
     <string name="memory_app_summary">%1$s\nব্যাকগ্রাউন্ড স্টপের অনুরোধ করতে ট্যাপ করুন</string>
     <string name="memory_apps_unavailable">ব্যাকগ্রাউন্ড অ্যাপ ম্যানেজমেন্ট অনুপলব্ধ</string>
@@ -137,7 +137,7 @@
     <string name="temperature_cpu_max">CPU সর্বাধিক</string>
     <string name="temperature_gpu_max">GPU সর্বাধিক</string>
     <string name="temperature_battery">ব্যাটারি</string>
-    <string name="temperature_skin_max">ত্বক সর্বোচ্চ</string>
+    <string name="temperature_skin_max">ফোনের আবরণের সর্বোচ্চ তাপমাত্রা</string>
     <string name="temperature_loading">উপলব্ধ তাপমাত্রা সেন্সর পড়া হচ্ছে...</string>
     <string name="temperature_no_sensors">কোন তাপমাত্রা রিডিং উপলব্ধ. অনুপস্থিত সেন্সর শূন্য হিসাবে দেখানো হয় না.</string>
     <string name="temperature_framework">Android তাপ সেন্সর</string>
@@ -161,7 +161,7 @@
     <string name="temperature_severity_shutdown">থার্মাল শাটডাউন অবস্থা</string>
     <string name="temperature_type_cpu">CPU</string>
     <string name="temperature_type_gpu">GPU</string>
-    <string name="temperature_type_skin">চামড়া</string>
+    <string name="temperature_type_skin">ফোনের আবরণ</string>
     <string name="temperature_type_usb">USB পোর্ট</string>
     <string name="temperature_type_radio">রেডিও পাওয়ার এম্প্লিফায়ার</string>
     <string name="temperature_type_npu">NPU</string>
