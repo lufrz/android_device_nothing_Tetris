@@ -60,7 +60,7 @@ class TermsActivity : ComponentActivity() {
             }
         }
         lifecycleScope.launch {
-            val failures = withContext(Dispatchers.IO) { PartsFeatureReset.disable(applicationContext) }
+            val failures = withContext(Dispatchers.IO) { PartsFeatureReset.disable() }
             error = error || failures.isNotEmpty()
             preparing = false
         }

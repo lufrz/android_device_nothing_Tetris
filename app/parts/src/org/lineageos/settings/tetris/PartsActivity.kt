@@ -12,12 +12,7 @@ import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.setValue
 import com.google.android.material.color.DynamicColors
-import org.lineageos.settings.tetris.adaptive.AdaptiveScreen
-import org.lineageos.settings.tetris.adaptive.AdaptiveService
 import org.lineageos.settings.tetris.battery.BatteryScreen
 import org.lineageos.settings.tetris.cpu.CpuScreen
 import org.lineageos.settings.tetris.display.DisplayScreen
@@ -56,9 +51,6 @@ class PartsActivity : ComponentActivity() {
                 }
             }
         }
-        // Android restores the child Activity itself. Replaying the notification here
-        // would open it twice after rotation or process recreation.
-        if (savedInstanceState == null) openAdaptiveRequest(intent)
     }
 
     override fun onResume() {
@@ -67,36 +59,11 @@ class PartsActivity : ComponentActivity() {
         pageLaunchPending = false
     }
 
-    override fun onNewIntent(intent: Intent) {
-        super.onNewIntent(intent)
-        setIntent(intent)
-        if (UserHandle.myUserId() == UserHandle.USER_SYSTEM && requireConsent()) openAdaptiveRequest(intent)
-    }
-
-    private fun openAdaptiveRequest(request: Intent) {
-        if (request.action != ACTION_OPEN_ADAPTIVE) return
-        openPage(PartsPage.ADAPTIVE, request.getStringExtra(AdaptiveService.EXTRA_PROPOSAL_ID))
-        // Keep the notification's identity and flags out of the internal page Intent.
-        // Only the requested proposal ID is forwarded, never an approval or action.
-        setIntent(Intent(request).apply {
-            action = null
-            data = null
-            removeExtra(AdaptiveService.EXTRA_PROPOSAL_ID)
-        })
-    }
-
-    private fun openPage(page: PartsPage, proposalId: String? = null) {
+    private fun openPage(page: PartsPage) {
         if (!requireConsent()) return
         startActivity(Intent(this, PartsSubActivity::class.java).apply {
             putExtra(EXTRA_PAGE, page.route)
-            if (page == PartsPage.ADAPTIVE && proposalId != null) {
-                putExtra(AdaptiveService.EXTRA_PROPOSAL_ID, proposalId)
-            }
         })
-    }
-
-    companion object {
-        const val ACTION_OPEN_ADAPTIVE = "org.lineageos.settings.tetris.OPEN_ADAPTIVE"
     }
 }
 
@@ -107,7 +74,6 @@ class PartsActivity : ComponentActivity() {
  */
 class PartsSubActivity : ComponentActivity() {
     private var page: PartsPage? = null
-    private var proposalToReview by mutableStateOf<String?>(null)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -119,11 +85,6 @@ class PartsSubActivity : ComponentActivity() {
             return
         }
         page = destination
-        if (destination == PartsPage.ADAPTIVE) {
-            proposalToReview = if (savedInstanceState == null) {
-                intent.getStringExtra(AdaptiveService.EXTRA_PROPOSAL_ID)
-            } else savedInstanceState.getString(STATE_PENDING_REVIEW)
-        }
         enableEdgeToEdge()
         setContent {
             TetrisPartsTheme {
@@ -135,11 +96,6 @@ class PartsSubActivity : ComponentActivity() {
                     PartsPage.MEMORY -> MemoryScreen(::finish)
                     PartsPage.BATTERY -> BatteryScreen(::finish)
                     PartsPage.TEMPERATURE -> TemperatureScreen(::finish)
-                    PartsPage.ADAPTIVE -> AdaptiveScreen(
-                        onBack = ::finish,
-                        proposalToReview = proposalToReview,
-                        onReviewRequestConsumed = { proposalToReview = null },
-                    )
                 }
             }
         }
@@ -152,7 +108,6 @@ class PartsSubActivity : ComponentActivity() {
 
     override fun onSaveInstanceState(outState: Bundle) {
         outState.putString(EXTRA_PAGE, page?.route)
-        outState.putString(STATE_PENDING_REVIEW, proposalToReview)
         super.onSaveInstanceState(outState)
     }
 }
@@ -173,7 +128,7 @@ private fun ComponentActivity.requireDeviceOwner(): Boolean {
 
 private enum class PartsPage(val route: String) {
     CPU("cpu"), GPU("gpu"), MEMORY("memory"), BATTERY("battery"),
-    TEMPERATURE("temperature"), ADAPTIVE("adaptive"), NETWORK("network"), DISPLAY("display");
+    TEMPERATURE("temperature"), NETWORK("network"), DISPLAY("display");
 
     companion object {
         fun fromRoute(route: String?): PartsPage? = entries.firstOrNull { it.route == route }
@@ -181,4 +136,3 @@ private enum class PartsPage(val route: String) {
 }
 
 private const val EXTRA_PAGE = "org.lineageos.settings.tetris.PAGE"
-private const val STATE_PENDING_REVIEW = "pending_review"

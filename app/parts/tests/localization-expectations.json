@@ -116,7 +116,9 @@
     "nn-NO": "nn-rNO"
   },
   "required_string_ids": [
-    "adaptive_tab_controls",
-    "adaptive_tab_history"
+    "parts_title",
+    "gpu_current_frequency",
+    "battery_current",
+    "temperature_type_skin"
   ]
 }

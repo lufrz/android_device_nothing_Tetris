@@ -14,13 +14,3 @@ allow tetris_parts_app vendor_tetris_gpu_range:file { getattr open read write };
 # continue to apply without broadening the app domain.
 allow hal_power_default { vendor_tetris_gpu_status vendor_tetris_gpu_control vendor_tetris_gpu_range }:file rw_file_perms;
 allow thermal_core { vendor_tetris_gpu_status vendor_tetris_gpu_control vendor_tetris_gpu_range }:file r_file_perms;
-
-# gpu_utilization_show is KOBJ_ATTR_RO (0444), with no store callback.
-# Only traverse the parent and read this exact file for adaptive GPU telemetry.
-type vendor_tetris_gpu_utilization, fs_type, sysfs_type;
-allow tetris_parts_app sysfs_ged:dir search;
-allow tetris_parts_app vendor_tetris_gpu_utilization:file { getattr open read };
-
-# Preserve the pre-existing vendor grants when this one sysfs_ged file is relabelled.
-allow { hal_power_default mtk_hal_power } vendor_tetris_gpu_utilization:file rw_file_perms;
-allow magt vendor_tetris_gpu_utilization:file r_file_perms;

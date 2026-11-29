@@ -85,6 +85,3 @@ genfscon proc /gpufreqv2/gpu_working_opp_table u:object_r:vendor_tetris_gpu_stat
 genfscon proc /gpufreqv2/fix_target_opp_index u:object_r:vendor_tetris_gpu_control:s0
 
 genfscon proc /gpufreqv2/limit_table u:object_r:vendor_tetris_gpu_range:s0
-
-# Exact read-only GPU load counter; no access to GED tuning controls.
-genfscon sysfs /kernel/ged/hal/gpu_utilization u:object_r:vendor_tetris_gpu_utilization:s0

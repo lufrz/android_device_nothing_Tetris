@@ -34,7 +34,7 @@ object PartsFeatureReset {
     @Volatile var failures = emptyList<String>()
     @Volatile var calls = 0
     @Volatile var gate: CountDownLatch? = null
-    fun disable(context: Context): List<String> {
+    fun disable(): List<String> {
         calls++
         gate?.await()
         return failures

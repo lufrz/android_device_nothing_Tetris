@@ -161,7 +161,7 @@ internal fun TermsScreen(
             item("performance") {
                 TermsSection(R.string.terms_performance_title, R.string.terms_performance_body)
             }
-            item("memory_adaptive") {
+            item("memory") {
                 TermsSection(R.string.terms_memory_title, R.string.terms_memory_body)
             }
             item("network") {

@@ -3,8 +3,8 @@
 CMF Phone 1 controls under **Settings → System → Tetris Parts**. The interface
 now uses Rodin’s Compose components directly: large collapsing headers, grouped
 rounded cards, dynamic Settings colours, animated navigation, live metric tiles,
-a battery gauge and a RAM usage bar. CPU, GPU, RAM, battery, temperatures and optional
-adaptive control each have their own page.
+a battery gauge and a RAM usage bar. CPU, GPU, RAM, battery, temperatures,
+network and display controls each have their own page.
 
 ## Languages and navigation
 
@@ -24,17 +24,6 @@ string completeness, formatting placeholders, units, brands and XML structure;
 it cannot establish linguistic accuracy. Its companion
 `tests/localization-expectations.json` records the product-to-resource mapping.
 
-Adaptive control has separate **Controls** and **Activity log** tabs. Controls contains
-the switch, objective, restoration action and current readings. Activity log contains
-all retained events, bounded to 120 by the controller. Each tab retains its own
-scroll position, and the selected tab uses saved state.
-
-The recovery countdown starts once per continuous episode of unavailable data,
-charging, heat or memory pressure. Five-second readings do not restart it. At
-zero, the controller still waits for the blocking condition to clear and then
-collects a complete fresh baseline; zero never authorizes a change. A new episode
-starts a new recovery interval. The timer is hidden while Adaptive is off.
-
 Page navigation uses a separate internal **PartsSubActivity**, matching Settings'
 **SubSettings** window navigation. Android handles the transition between the
 Home and detail windows, including predictive gesture progress, cancellation,
@@ -43,14 +32,6 @@ The theme uses the framework `Animation.Activity` window style; the manifest
 enables predictive back and RTL. There is no NavHost page animation or general
 app back callback. The old NavHost default scaled the page to 70% in the centre,
 which did not match Settings' native gesture animation.
-
-Notification links still open Adaptive with the exact proposal ID and never
-approve a change. The Home-to-Adaptive stack is retained within the selected
-task, and restored Activities do not replay consumed notification requests.
-A notification can open a separate Parts task from the one hosted by Settings.
-Host tests cover routing, repeated taps, ownership and request restoration;
-gesture completion, cancellation, both edges, toolbar Back and return to
-Settings still require visual verification on the phone.
 
 English temperature labels use **Phone casing** for the external surface. Metric
 labels wrap to keep the full description visible with longer text or larger fonts.
@@ -203,101 +184,13 @@ The 12 new strings are currently translated into Italian; other locales use Engl
 fallback. The product-wide localization checker remains unchanged and reports
 these gaps alongside the pre-existing audio, network, terms and other gaps.
 
-## Temperatures and adaptive control
+## Temperatures
 
 The Temperatures page combines the Android thermal service, readable kernel
 thermal zones and battery temperature. It preserves sensor names and unavailable
 values, distinguishes thermal status from a guessed threshold, and shows recent
 readings. Tetris’s HAL exposes its shared SoC maximum under several hardware
 labels; those are not independent measurements.
-
-Adaptive control is an original local feedback feature, not MaxManager’s
-proprietary engine or an LLM. The public [Max AI description](https://github.com/nader295/Max-Manger#max-ai)
-was the user’s feature reference; no MaxManager code, graphics, data or private
-components are included. The UI follows Rodin, as the other pages do.
-
-It is off until enabled and shows a foreground notification while running.
-Performance, balanced and battery objectives guide proposals for one supported
-CPU-ceiling step on one unlocked cluster or one GPU-ceiling step, using measured
-load, temperature, battery, memory and classified app-frame observations. **New changes require explicit approval.**
-A separate notification opens a review dialog showing the proposed before/after
-limit, objective, reason and original readings. Apply starts the measured trial;
-Reject leaves the CPU/GPU limits untouched. The same review is available on the
-Controls tab if proposal notifications are disabled.
-
-Readings refresh about every **5 seconds**, while the Activity log adds at most
-one periodic status card every **60 seconds**. Proposal decisions also have a
-60-second minimum interval; actual actions and state changes are recorded when
-they happen. There is at most one pending proposal, expiring after 120 seconds.
-Its ID is single-use, and approval rechecks conditions and ownership. Changing
-the objective, stopping, or incompatible manual/external changes cancel it.
-Rejected targets have a ten-minute backoff. A service restart clears proposals;
-a notification cannot recreate or approve an old proposal.
-
-Opening Parts to review a proposal preserves the original workload's baseline.
-The trial waits for that workload to return before comparing measurements; it
-never reports the reduction in load caused merely by opening Parts as a benefit.
-It compares observation windows of roughly thirty seconds while discharging,
-and abandons an unmeasurable trial after its deadline. Incomparable or missing
-telemetry is not a claimed benefit. The journal records measured current,
-temperature and frame-jank differences, rejected proposals, trial results and
-restorations. It does not claim a proven battery-life gain or infer a workload
-from long-term user habits.
-
-CPU and GPU manual writes have priority, including no-op manual requests.
-Locked CPU clusters and manually selected GPU ranges/fixed frequencies are
-observation-only. A shared GPU coordinator serializes manual and adaptive
-transactions, validates the raw controls and OPP table before writing, and tracks
-exact ownership. GPU trials change only the maximum by one advertised step;
-the minimum remains untouched. Failed trials restore the previous raw settings;
-Stop releases a retained adaptive ceiling back to the original automatic
-`-1/-1` mode. Temporary gaps between transactions preserve previously verified ownership.
-If a new write cannot be verified at all, no successful change is claimed; the
-GPU page's explicit automatic-mode action remains available for manual recovery.
-The controller does not change the thermal profile or terminate apps. A trial can
-restore its prior limit automatically when its evaluation fails; it does not
-apply another optimization without approval. No network/model API or boot
-autoactivation is involved. Normal Stop attempts to restore values it still
-owns; a killed/crashed process cannot guarantee cleanup of CPU/GPU limits. A new
-process does not take ownership of an existing GPU range.
-
-### GPU load and frame smoothness
-
-GPU utilization comes from the driver's existing read-only
-`/sys/kernel/ged/hal/gpu_utilization` counter. It is unavailable when the GPU is
-inactive or the driver data cannot be read. CPU utilization is never used as a
-substitute for GPU load. The SELinux policy permits only this exact file and
-parent traversal, with no additional GED tuning access. No kernel change is
-needed for this telemetry.
-
-The foreground app's classified frame history comes from the existing
-SurfaceFlinger `--frametimeline -all` Binder dump. No tracing session is enabled,
-statistics are not reset and no shell process is launched. The app's existing
-system UID and compositor Binder permissions already permit that read; no new
-`android.permission.DUMP` grant or SurfaceFlinger policy rule is added. The read
-has a one-second budget and two-MiB cap. PID, layer names and package identities
-are used transiently for selection/comparison and are not stored in the journal.
-
-The compositor keeps a finite history (normally 64 display frames), so five-second
-polls cover only samples of recent rendering. The UI explicitly labels that
-partial coverage. It shows observed frame counts, late/dropped percentage, dropped
-count, target rendering FPS, display Hz and the 95th percentile of measured
-present-to-present intervals when available. Target FPS is not a claim about
-achieved FPS. A 30-FPS game on a 120-Hz display is not considered laggy merely
-because those rates differ. One identifiable rendering surface is selected;
-SurfaceView and surrounding app UI are not added together. Duplicate, expired,
-unclassified, stale or ambiguous data cannot be treated as smooth frames.
-Network latency, input latency and every possible game/rendering path are not
-measured by this feature.
-
-An increase requires sustained high load on the proposed CPU/GPU and actual
-app-attributed missed-frame deadlines. Compositor-only jank does not justify an
-app-frequency boost. The trial is kept only if comparable frame samples improve
-within temperature and discharge-current budgets. A reduction requires low load
-and stable frames, and is retained only with a measured current reduction and
-no frame regression. Missing or incomparable frames keep the controller in
-observation or roll back the current trial. CPU and GPU share one proposal/trial
-at a time; each new optimization still requires Apply in the review dialog.
 
 ## Integration and validation
 
@@ -315,23 +208,14 @@ keys. `tests/check-volume-key-access.py` checks the compiled policy, including
 the denied lookup in the baseline and the new permission without service
 registration rights. Both keys still need on-device verification.
 
-The app also has the scoped `notification_service` lookup needed to create its
-foreground and proposal notifications. A denied lookup previously exposed a
-null-service path during controller startup. `tests/check-notification-access.py`
-checks the compiled policy, the baseline denial and preserved service registration
-restrictions. The review remains accessible in the app if notifications are blocked.
-
 Host checks include Compose compilation against Android/AndroidX/SettingsLib;
 resource compilation and product-wide locale checks; CPU transaction/lock tests;
 GPU OPP parsing, acknowledgement, idle-state, coordinator and exact rollback tests;
-frame parser/deduplication/cadence tests; adaptive CPU/GPU decision, approval
-and ownership tests; temperature conversion/source tests; kernel logic
+temperature conversion/source tests; kernel logic
 checks; simulated thermal daemon tests; full current-device SELinux neverallow
 checks and init/property access checks. `tests/run-gpu-tests.sh` covers GPU driver
 transactions; `tests/check-gpu-access.py` checks the compiled labels, narrow GPU
-permissions and preserved system-service access. `tests/check-frame-gpu-access.py`
-checks the exact read-only GPU counter, untouched GED siblings and existing
-compositor Binder/socket permissions. Runnable tests are under `tests/`.
+permissions and preserved system-service access. Runnable tests are under `tests/`.
 
 The full kernel/module build and 495-file import are complete. The imported
 kernel embeds epoch `1790624405` (`Mon Sep 28 19:40:05 UTC 2026`) and the actual
@@ -352,13 +236,4 @@ both edges, tab scroll positions after switching, RTL and translated layouts,
 light/dark themes, both volume keys on each page, RAM app termination and battery
 measurements. For GPU control, check a supported min/max range while active,
 requested versus effective limits, equal bounds, migration from an old fixed
-selection, idle display, automatic restoration and reboot behavior. For adaptive
-control, verify five-second readings and one periodic log card per minute; open
-a proposal from its notification, reject and approve separate proposals, return
-to the original workload for measurement, and check expired or duplicate taps.
-Also check the in-app review when its notification channel is disabled. For frame
-telemetry, compare a supported game's smooth and visibly stuttering workloads,
-verify the correct target FPS/refresh rate, unavailable data and surface/app
-changes. Verify CPU and GPU proposals independently, measured results after
-returning from review, manual overrides during trials, and Stop's exact return
-to automatic GPU control. Host fixtures do not replace these device checks.
+selection, idle display, automatic restoration and reboot behavior. Host fixtures do not replace these device checks.

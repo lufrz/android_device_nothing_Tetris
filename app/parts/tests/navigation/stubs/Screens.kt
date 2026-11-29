@@ -6,9 +6,7 @@ object ScreenProbe {
     var page: String? = null
     var navigate: ((String) -> Unit)? = null
     var back: (() -> Unit)? = null
-    var reviewId: String? = null
-    var consumeReview: (() -> Unit)? = null
-    fun reset() { page = null; navigate = null; back = null; reviewId = null; consumeReview = null }
+    fun reset() { page = null; navigate = null; back = null }
     fun showPage(name: String, onBack: () -> Unit) { page = name; back = onBack }
 }
 fun PartsHomeScreen(onBack: () -> Unit, onNavigate: (String) -> Unit) {

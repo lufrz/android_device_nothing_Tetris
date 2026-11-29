@@ -14,7 +14,6 @@ internal enum class GpuFailure {
 internal data class GpuResult(
     val failure: GpuFailure? = null,
     val rollbackFailed: Boolean = false,
-    val controlWriteAttempted: Boolean = false,
 ) {
     val successful: Boolean get() = failure == null
 }
@@ -35,15 +34,11 @@ internal data class GpuState(
 )
 
 /** Raw proc values are retained: -1 is an absent constraint, not the lowest/highest OPP. */
-internal data class GpuRawControls(val ceilingIndex: Int, val floorIndex: Int, val fixedIndex: Int) {
-    val automatic: Boolean get() = ceilingIndex == -1 && floorIndex == -1 && fixedIndex == -1
-}
-internal data class GpuUtilization(val loadingPercent: Int, val blockedPercent: Int, val idlePercent: Int)
+internal data class GpuRawControls(val ceilingIndex: Int, val floorIndex: Int, val fixedIndex: Int)
 internal data class GpuControlSnapshot(
     val state: GpuState,
     val controls: GpuRawControls?,
     val operatingPoints: Map<Int, Long>,
-    val utilization: GpuUtilization?,
 )
 
 /**
@@ -55,7 +50,6 @@ internal class GpuControlManager(
     private val root: File = File("/proc/gpufreqv2"),
     private val writer: (File, String) -> Unit = { file, value -> file.writeText(value) },
     private val pause: (Long) -> Unit = { Thread.sleep(it) },
-    private val utilizationFile: File = File("/sys/kernel/ged/hal/gpu_utilization"),
 ) {
     private data class Status(
         val currentKHz: Long?, val active: Boolean, val singleDomain: Boolean,
@@ -106,30 +100,7 @@ internal class GpuControlManager(
     @Synchronized fun readControlSnapshot(): GpuControlSnapshot = readDriver().let { driver ->
         GpuControlSnapshot(driver.state, driver.settings?.let {
             GpuRawControls(it.limits.ceiling, it.limits.floor, it.fixed)
-        }, driver.table.toMap(), if (driver.state.active == true) readUtilization() else null)
-    }
-
-    /** One guarded DEBUG ceiling write. Only the coordinator decides who owns this range. */
-    @Synchronized fun compareAndSetAdaptive(
-        expected: GpuControlSnapshot, target: GpuRawControls,
-    ): GpuResult {
-        val before = readDriver()
-        val controls = before.settings?.let { GpuRawControls(it.limits.ceiling, it.limits.floor, it.fixed) }
-        if (controls != expected.controls || before.table != expected.operatingPoints)
-            return GpuResult(GpuFailure.CONFLICT)
-        if (controls == null || !before.state.writable ||
-            before.state.controlMode !in listOf(GpuMode.AUTOMATIC, GpuMode.RANGE))
-            return GpuResult(before.state.unavailableReason ?: GpuFailure.UNAVAILABLE)
-        // Adaptive work never fixes an OPP, changes the minimum, or normalizes -1 to an endpoint.
-        if (target.fixedIndex != -1 || controls.fixedIndex != -1 || target.floorIndex != controls.floorIndex)
-            return GpuResult(GpuFailure.INVALID_RANGE)
-        if (target.ceilingIndex != -1 && target.ceilingIndex !in before.table)
-            return GpuResult(GpuFailure.INVALID_FREQUENCY)
-        if (target.ceilingIndex.coerceAtLeast(0) >
-            (target.floorIndex.takeIf { it >= 0 } ?: before.table.size - 1))
-            return GpuResult(GpuFailure.INVALID_RANGE)
-        return apply(Settings(Limits(target.ceilingIndex, target.floorIndex), -1), before,
-            expected.operatingPoints)
+        }, driver.table.toMap())
     }
 
     /** Consent cleanup restores only an exact control/table snapshot owned by Parts. */
@@ -143,18 +114,6 @@ internal class GpuControlManager(
             return GpuResult(GpuFailure.INVALID_FREQUENCY)
         return apply(Settings(Limits(target.ceilingIndex, target.floorIndex), target.fixedIndex), before, before.table)
     }
-
-    private fun readUtilization(): GpuUtilization? = try {
-        // ged_hal.c prints loading, blocked, idle as unsigned percentages. It is
-        // a driver observation without a timestamp/window, not an FPS or jank estimate.
-        val text = utilizationFile.readText().trim()
-        val values = text.split(Regex("\\s+"))
-        if (values.size != 3 || values.any { !it.matches(Regex("[0-9]+")) }) null
-        else values.map { it.toIntOrNull() }.let { percentages ->
-            if (percentages.any { it == null || it !in 0..100 }) null
-            else GpuUtilization(percentages[0]!!, percentages[1]!!, percentages[2]!!)
-        }
-    } catch (_: IOException) { null } catch (_: SecurityException) { null }
 
     @Synchronized fun setFrequencyRange(minimumKHz: Long, maximumKHz: Long): GpuResult {
         if (minimumKHz > maximumKHz) return GpuResult(GpuFailure.INVALID_RANGE)
@@ -181,13 +140,11 @@ internal class GpuControlManager(
         val original = before.settings ?: return GpuResult(GpuFailure.UNAVAILABLE)
         val owned = mutableSetOf(original)
         var expected = original
-        var controlWriteAttempted = false
         return try {
             if (expected.limits != target.limits) {
                 requireUnchanged(expected, guardedTable)
                 val next = expected.copy(limits = target.limits)
                 owned += next
-                controlWriteAttempted = true
                 writeLimits(next.limits)
                 if (!awaitSettings(next, guardedTable)) throw ReadbackFailure()
                 expected = next
@@ -196,13 +153,12 @@ internal class GpuControlManager(
                 requireUnchanged(expected, guardedTable)
                 val next = expected.copy(fixed = target.fixed)
                 owned += next
-                controlWriteAttempted = true
                 writer(fixedControl, "${next.fixed}\n")
                 if (!awaitSettings(next, guardedTable)) throw ReadbackFailure()
                 expected = next
             }
             if (!awaitApplied(target, guardedTable)) throw ReadbackFailure()
-            GpuResult(controlWriteAttempted = controlWriteAttempted)
+            GpuResult()
         } catch (error: Exception) {
             val observed = readDriver()
             // The proc API has no compare-and-swap. Recheck both manual controls immediately
@@ -214,7 +170,7 @@ internal class GpuControlManager(
                 is ConflictFailure -> GpuFailure.CONFLICT
                 is ReadbackFailure -> GpuFailure.READBACK_FAILED
                 else -> GpuFailure.WRITE_FAILED
-            }, rollbackFailed = !restored, controlWriteAttempted = controlWriteAttempted)
+            }, rollbackFailed = !restored)
         }
     }
 

@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Brightness6
 import androidx.compose.material.icons.filled.DeviceThermostat
 import androidx.compose.material.icons.filled.DeveloperBoard
@@ -67,12 +66,6 @@ fun PartsHomeScreen(onBack: () -> Unit, onNavigate: (String) -> Unit) {
                         summary = stringResource(R.string.gpu_home_summary),
                         icon = Icons.Filled.DeveloperBoard,
                         onClick = { onNavigate("gpu") },
-                    )
-                    PartsPreference(
-                        title = stringResource(R.string.parts_adaptive_title),
-                        summary = stringResource(R.string.parts_adaptive_summary),
-                        icon = Icons.Filled.AutoAwesome,
-                        onClick = { onNavigate("adaptive") },
                     )
                     PartsPreference(
                         title = stringResource(R.string.parts_display_title),

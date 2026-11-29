@@ -14,8 +14,6 @@ allow tetris_parts_app {
     legacy_permission_service
     # PhoneWindow dispatches hardware volume keys through MediaSessionManager.
     media_session_service
-    # Adaptive foreground/proposal notifications use NotificationManager.
-    notification_service
     sensitive_content_protection_service
     uimode_service
     vibrator_manager_service
