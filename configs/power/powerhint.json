@@ -4,89 +4,18 @@
       "Name": "MemFreq",
       "Path": "/sys/devices/platform/soc/1c00f000.dvfsrc/mtk-dvfsrc-devfreq/devfreq/mtk-dvfsrc-devfreq/userspace/set_freq",
       "Values": [
-        "4212000000",
-        "3094000000",
-        "2054000000",
-        "1534000000",
+        "4266000000",
+        "3200000000",
+        "2133000000",
+        "1866000000",
+        "1600000000",
+        "800000000",
         "0"
       ],
       "ResetOnInit": true,
       "Comments": [
         "It is userspace gov, powerhal will have exclusive and direct control of the freq"
       ]
-    },
-    {
-      "Name": "GpuPwrLevel",
-      "Path": "/proc/gpufreqv2/fix_target_opp_index",
-      "Values": [
-        "-1"
-      ],
-      "ResetOnInit": true,
-      "DefaultIndex": 0,
-      "Comments": [
-        "Release the previous GPU constraint at startup; let DVFS select the operating frequency."
-      ]
-    },
-    {
-      "Name": "GpuMinFreq",
-      "Path": "/sys/kernel/ged/hal/custom_boost_gpu_freq",
-      "Values": [
-        "-1"
-      ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true,
-      "Comments": [
-        "Release the previous GPU constraint at startup; let DVFS select the operating frequency."
-      ]
-    },
-    {
-      "Name": "GpuUiMinFreq",
-      "Path": "/proc/gpufreqv2/limit_table",
-      "Values": [
-        "boost 1000000",
-        "boost 0"
-      ],
-      "DefaultIndex": 1,
-      "ResetOnInit": true,
-      "Comments": [
-        "Request a 1 GHz minimum using the lowest supported working OPP at or above 1000000 kHz.",
-        "The matching gpufreq module suspends this UI floor while a manual DEBUG range is active.",
-        "Release the UI request when the last hint ends; preserve other controllers and frequency ceilings."
-      ]
-    },
-    {
-      "Name": "CPUEfficiencyClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy0/scaling_max_freq",
-      "Values": [
-        "2000000",
-        "1950000",
-        "1900000",
-        "1850000",
-        "1800000",
-        "1750000",
-        "1700000",
-        "1650000",
-        "1600000",
-        "1550000",
-        "1500000",
-        "1450000",
-        "1400000",
-        "1350000",
-        "1300000",
-        "1250000",
-        "1200000",
-        "1150000",
-        "1100000",
-        "1050000",
-        "950000",
-        "850000",
-        "750000",
-        "650000",
-        "550000",
-        "480000"
-      ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
     },
     {
       "Name": "CPUEfficiencyClusterMinFreq",
@@ -122,36 +51,6 @@
       "ResetOnInit": true
     },
     {
-      "Name": "CPUSuperClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpufreq/policy4/scaling_max_freq",
-      "Values": [
-        "2500000",
-        "2400000",
-        "2300000",
-        "2200000",
-        "2100000",
-        "2000000",
-        "1900000",
-        "1800000",
-        "1700000",
-        "1600000",
-        "1500000",
-        "1400000",
-        "1300000",
-        "1200000",
-        "1100000",
-        "1000000",
-        "900000",
-        "800000",
-        "700000",
-        "600000",
-        "500000",
-        "400000"
-      ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
-    },
-    {
       "Name": "CPUSuperClusterMinFreq",
       "Path": "/sys/devices/system/cpu/cpufreq/policy4/scaling_min_freq",
       "Values": [
@@ -181,26 +80,73 @@
       "ResetOnInit": true
     },
     {
+      "Name": "GpuPwrLevel",
+      "Path": "/proc/gpufreqv2/fix_target_opp_index",
+      "Values": [
+        "-1"
+      ],
+      "ResetOnInit": true,
+      "DefaultIndex": 0,
+      "Comments": [
+        "Release the previous GPU constraint at startup; let DVFS select the operating frequency."
+      ]
+    },
+    {
+      "Name": "GpuMinFreq",
+      "Path": "/sys/kernel/ged/hal/custom_boost_gpu_freq",
+      "Values": [
+        "-1"
+      ],
+      "DefaultIndex": 0,
+      "ResetOnInit": true,
+      "Comments": [
+        "Release the previous GPU constraint at startup; let DVFS select the operating frequency."
+      ]
+    },
+    {
+      "Name": "GpuUiMinFreq",
+      "Path": "/proc/gpufreqv2/limit_table",
+      "Values": [
+        "boost 700000",
+        "boost 0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true,
+      "Comments": [
+        "Request a 700 MHz minimum using the lowest supported OPP at or above 700000 kHz.",
+        "The matching gpufreq module combines this request with APIBOOST and releases it when all UI hints end.",
+        "Manual DEBUG ranges suspend this floor; frequency ceilings and driver arbitration remain in effect."
+      ]
+    },
+    {
       "Name": "GpuBaseDvfsMargin",
       "Path": "/sys/kernel/ged/hal/timer_base_dvfs_margin",
       "Values": [
-        "30",
-        "50",
-        "18743356"
+        "70",
+        "57",
+        "53",
+        "48",
+        "30"
       ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
+      "DefaultIndex": 4,
+      "ResetOnInit": true,
+      "Comments": [
+        "Loading-based upshift thresholds: 43% during launch, 47% during rendering, 52% during interaction, 70% at idle.",
+        "Each interaction hint also requests a 30% threshold for 120 ms through GPU_INTERACTION_START, independently of the parent timeout override.",
+        "Hints restore the idle margin when released without changing GPU frequency limits."
+      ]
     },
     {
       "Name": "GpuBaseDvfsStep",
       "Path": "/sys/kernel/ged/hal/loading_base_dvfs_step",
       "Values": [
-        "103",
-        "16",
-        "771"
+        "259"
       ],
       "DefaultIndex": 0,
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "Comments": [
+        "Default ultra-high/ultra-low step encoding 0x103 (3/1); MT6878's platform step table takes precedence. The store parses bare numbers as decimal."
+      ]
     },
     {
       "Name": "PMQoSCpuDmaLatency",
@@ -246,82 +192,107 @@
       "Name": "UclampFGMin",
       "Path": "/dev/cpuctl/foreground/cpu.uclamp.min",
       "Values": [
-        "0",
-        "30"
+        "30",
+        "0"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
       "Name": "UclampTALatency",
       "Path": "/dev/cpuctl/top-app/cpu.uclamp.latency_sensitive",
       "Values": [
-        "0",
-        "1"
+        "1",
+        "0"
       ],
-      "DefaultIndex": 0,
+      "DefaultIndex": 1,
       "ResetOnInit": true
     },
     {
       "Name": "UclampTAMin",
       "Path": "/dev/cpuctl/top-app/cpu.uclamp.min",
       "Values": [
-        "0",
         "60",
-        "100"
+        "40",
+        "30",
+        "0"
       ],
-      "DefaultIndex": 0,
-      "ResetOnInit": true
+      "DefaultIndex": 3,
+      "ResetOnInit": true,
+      "Comments": [
+        "libperfmgr selects the first active value; keep the strongest request first.",
+        "INTERACTION is released by the display-idle handler; its fallback overrides all zero durations with a bounded timeout."
+      ]
     },
     {
       "Name": "PowerHALAudioState",
       "Path": "vendor.powerhal.audio",
-      "Values": ["AUDIO_STREAMING_LOW_LATENCY", ""],
+      "Values": [
+        "AUDIO_STREAMING_LOW_LATENCY",
+        ""
+      ],
       "Type": "Property"
     }
   ],
   "Actions": [
     {
       "PowerHint": "INTERACTION",
-      "Node": "GpuUiMinFreq",
+      "Node": "CPUSuperClusterMinFreq",
       "Duration": 0,
-      "Value": "boost 1000000"
-    },
-    {
-      "PowerHint": "INTERACTION",
-      "Node": "CPUSuperClusterMaxFreq",
-      "Duration": 1500,
-      "Value": "2500000"
+      "Value": "1700000"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "CPUEfficiencyClusterMinFreq",
-      "Duration": 1500,
+      "Duration": 0,
       "Value": "1500000"
     },
     {
       "PowerHint": "INTERACTION",
-      "Node": "CPUEfficiencyClusterMaxFreq",
-      "Duration": 1500,
-      "Value": "2000000"
+      "Node": "MemFreq",
+      "Duration": 0,
+      "Value": "4266000000"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "GpuUiMinFreq",
+      "Duration": 0,
+      "Value": "boost 700000"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "GpuBaseDvfsMargin",
+      "Duration": 0,
+      "Value": "48"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "UclampFGMin",
-      "Duration": 3000,
+      "Duration": 0,
       "Value": "30"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "UclampTAMin",
-      "Duration": 5000,
-      "Value": "60"
+      "Duration": 0,
+      "Value": "40"
     },
     {
       "PowerHint": "INTERACTION",
       "Node": "UclampTALatency",
-      "Duration": 5000,
+      "Duration": 0,
       "Value": "1"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Type": "DoHint",
+      "Value": "GPU_INTERACTION_START"
+    },
+    {
+      "PowerHint": "GPU_INTERACTION_START",
+      "Node": "GpuBaseDvfsMargin",
+      "Duration": 120,
+      "Value": "70"
     },
     {
       "PowerHint": "LAUNCH",
@@ -333,37 +304,31 @@
       "PowerHint": "LAUNCH",
       "Node": "CPUSuperClusterMinFreq",
       "Duration": 1500,
-      "Value": "2500000"
+      "Value": "2000000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "CPUEfficiencyClusterMinFreq",
       "Duration": 1500,
-      "Value": "2000000"
+      "Value": "1500000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "MemFreq",
       "Duration": 1500,
-      "Value": "4212000000"
+      "Value": "4266000000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "GpuUiMinFreq",
       "Duration": 1500,
-      "Value": "boost 1000000"
+      "Value": "boost 700000"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "GpuBaseDvfsMargin",
       "Duration": 1500,
-      "Value": "18743356"
-    },
-    {
-      "PowerHint": "LAUNCH",
-      "Node": "GpuBaseDvfsStep",
-      "Duration": 1500,
-      "Value": "771"
+      "Value": "57"
     },
     {
       "PowerHint": "LAUNCH",
@@ -374,14 +339,14 @@
     {
       "PowerHint": "LAUNCH",
       "Node": "UclampTALatency",
-      "Duration": 3000,
-      "Value": "0"
+      "Duration": 1500,
+      "Value": "1"
     },
     {
       "PowerHint": "LAUNCH",
       "Node": "UclampTAMin",
       "Duration": 1500,
-      "Value": "100"
+      "Value": "60"
     },
     {
       "PowerHint": "AUDIO_STREAMING_LOW_LATENCY",
@@ -411,31 +376,31 @@
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "MemFreq",
       "Duration": 0,
-      "Value": "3094000000"
+      "Value": "4266000000"
+    },
+    {
+      "PowerHint": "EXPENSIVE_RENDERING",
+      "Node": "CPUSuperClusterMinFreq",
+      "Duration": 0,
+      "Value": "1800000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "CPUEfficiencyClusterMinFreq",
       "Duration": 0,
-      "Value": "1400000"
+      "Value": "1200000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "GpuUiMinFreq",
       "Duration": 0,
-      "Value": "boost 1000000"
+      "Value": "boost 700000"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "GpuBaseDvfsMargin",
       "Duration": 0,
-      "Value": "50"
-    },
-    {
-      "PowerHint": "EXPENSIVE_RENDERING",
-      "Node": "GpuBaseDvfsStep",
-      "Duration": 0,
-      "Value": "16"
+      "Value": "53"
     },
     {
       "PowerHint": "EXPENSIVE_RENDERING",
@@ -453,7 +418,7 @@
       "PowerHint": "EXPENSIVE_RENDERING",
       "Node": "UclampTAMin",
       "Duration": 0,
-      "Value": "100"
+      "Value": "30"
     },
     {
       "PowerHint": "DOUBLE_TAP_TO_WAKE",

@@ -91,17 +91,25 @@ an atomic compare-and-swap against external writers. Other limiters can narrow
 the result or resolve a conflicting range according to driver priorities. A
 powered-down GPU shows idle, rather than presenting a stale clock as active.
 
-PowerHAL requests a 1 GHz minimum during interaction, app launch and expensive
+PowerHAL requests a 700 MHz minimum during interaction, app launch and expensive
 rendering through `GpuUiMinFreq`. Launch requests last 1500 ms; rendering follows
 the hint's lifetime, and interaction follows the display-idle handler with a
-bounded timeout fallback. GED's launch/rendering margin and step requests remain
-separate from this minimum.
+bounded timeout fallback. Each interaction also starts an independent 120 ms GED
+hint with a 30% loading threshold for an upshift. The regular loading thresholds
+are 52% during interaction, 43% during launch, 47% during expensive rendering and
+70% at idle. These requests affect DVFS responsiveness separately from the floor.
 
-The kernel maps 1000000 kHz to the lowest supported working
+The kernel maps 700000 kHz to the lowest supported working
 OPP at or above that value, rather than assuming an OPP index or changing the
 frequency table. Overlapping hints share one floor; the final release writes
 `boost 0`, and PowerHAL
-initialization releases any stale UI request.
+initialization releases any stale UI request, fixed OPP and legacy GED floor.
+
+Interaction restores CPU minimums of 1.7 GHz on the performance cluster and
+1.5 GHz on the efficiency cluster. Launch requests 2.0/1.5 GHz for 1500 ms;
+expensive rendering requests 1.8/1.2 GHz for the hint's lifetime. All three hints
+request 4266000000 from the memory devfreq interface. The custom ADPF profile is
+unchanged and continues to adjust CPU uclamp requests independently.
 
 The matching `mtk_gpufreq_wrapper.ko` implements the `boost <kHz>` command in
 `/proc/gpufreqv2/limit_table`. It combines the UI request with existing APIBOOST
@@ -118,7 +126,7 @@ The manual GPU controls in Parts use the existing GPUEB firmware interface.
 Their settings are not reapplied at boot. The dialog scrolls its explanation and
 controls together for long translations and large fonts. The exact proc node has
 a dedicated SELinux label; app code limits writes to DEBUG, while SELinux limits
-file access, not individual rows. CPU and memory hints are unchanged.
+file access, not individual rows.
 
 ## Thermal fix
 
